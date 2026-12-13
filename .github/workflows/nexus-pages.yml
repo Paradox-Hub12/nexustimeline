@@ -1,0 +1,139 @@
+name: Nexus Timeline Deployment
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - '.github/workflows/nexus-pages.yml'
+      - 'Nexus-Timeline-Comic-Pop-GitHub-Pages.zip'
+
+concurrency:
+  group: nexus-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Extract Milestone 22 website
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [ ! -f docs/index.html ]; then
+
+            if [ -e docs ]; then
+              echo "Existing docs folder is incomplete."
+              exit 1
+            fi
+
+            python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import shutil
+          import stat
+          import zipfile
+
+          archive = "Nexus-Timeline-Comic-Pop-GitHub-Pages.zip"
+
+          with zipfile.ZipFile(archive) as z:
+              entries = z.infolist()
+
+              roots = {
+                  PurePosixPath(i.filename).parent
+                  for i in entries
+                  if PurePosixPath(i.filename).name == "index.html"
+                  and PurePosixPath(i.filename).parent.name == "docs"
+              }
+
+              if len(roots) != 1:
+                  raise ValueError("Expected one docs/index.html")
+
+              root = roots.pop()
+
+              for i in entries:
+                  p = PurePosixPath(i.filename)
+
+                  if p.is_absolute() or ".." in p.parts or "\\" in i.filename:
+                      raise ValueError("Unsafe archive path")
+
+                  if not p.is_relative_to(root):
+                      continue
+
+                  if stat.S_ISLNK(i.external_attr >> 16):
+                      raise ValueError("Symlink not permitted")
+
+                  rel = p.relative_to(root)
+
+                  if not rel.parts:
+                      continue
+
+                  dest = Path("docs").joinpath(*rel.parts)
+
+                  if i.is_dir():
+                      dest.mkdir(parents=True, exist_ok=True)
+                  else:
+                      dest.parent.mkdir(parents=True, exist_ok=True)
+                      with z.open(i) as src, dest.open("wb") as dst:
+                          shutil.copyfileobj(src, dst)
+
+          print("Website extracted successfully")
+          PY
+
+            test -s docs/index.html
+            touch docs/.nojekyll
+
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            git add -f docs
+            git commit -m "Import Nexus Timeline Milestone 22"
+            git push origin HEAD:main
+
+          else
+            echo "Website already extracted."
+          fi
+
+      - name: Verify website files
+        run: |
+          test -s docs/index.html
+          echo "HTML pages:"
+          find docs -type f -name '*.html' | wc -l
+          echo "Total website files:"
+          find docs -type f | wc -l
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy Nexus Timeline
+        id: deployment
+        uses: actions/deploy-pages@v4
