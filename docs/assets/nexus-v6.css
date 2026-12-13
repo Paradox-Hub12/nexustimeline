@@ -1,0 +1,8 @@
+/* M6 editorial imagery, article hierarchy and reviewed viewing paths */
+.n8-hero-art{margin:0 0 22px;border:1px solid #ffffff17;border-radius:15px;overflow:hidden;background:#0a1321}
+.n8-hero-art img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.n8-hero-art figcaption{padding:9px 13px;font-size:12px;color:var(--muted);line-height:1.45}
+.detail>.n8-hero-art,.detail>.n8-reading{margin:16px 22px}
+.n8-reading{border:1px solid #a9c6f426;border-left:3px solid #ffc18a;border-radius:12px;padding:18px;margin:0 0 24px;background:#152030;color:#f4f2ed;line-height:1.65}
+.n8-reading h2{font-size:clamp(23px,4vw,32px);line-height:1.1;margin:9px 0 12px}.n8-reading p{margin:0 0 12px}.n8-reading a{color:#ffce9f;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.n8-reading details{border-top:1px solid #ffffff20;margin-top:12px;padding-top:8px}.n8-reading summary{padding:8px 0;cursor:pointer;min-height:44px;font-weight:700}.n8-reading ol,.n8-reading ul{padding-left:22px}.n8-reading li{margin:9px 0}.n8-reading .n8-note{font-size:13px;color:#b5c2d2}.n8-reading details:focus-within{outline-offset:3px}.n8-hero-art+ .n8-reading{margin-top:0}
+@media(max-width:600px){.detail>.n8-hero-art,.detail>.n8-reading{margin:12px}.n8-reading{padding:14px}.n8-hero-art{border-radius:10px}.n8-hero-art figcaption{font-size:11px}}

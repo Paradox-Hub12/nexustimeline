@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nexus Timeline releases
+BEGIN:VEVENT
+UID:3344fad8da2b155d@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Avengers: Secret Wars — reported schedule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://ew.com/avengers-secret-
+ wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231
+URL:https://nexustimeline.com/movies/avengers-secret-wars/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:doomsday-uk@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Avengers: Doomsday — UK theatrical release
+DESCRIPTION:UK schedule checked December 12\, 2026. Check local listings. h
+ ttps://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-dooms
+ day-are-here
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+END:VCALENDAR

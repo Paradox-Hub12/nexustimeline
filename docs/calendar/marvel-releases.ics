@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nexus Timeline releases
+BEGIN:VEVENT
+UID:f78c8bbdb3d9a4ef@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Avengers: Doomsday — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://movies.disney.com/aveng
+ ers-doomsday
+URL:https://nexustimeline.com/movies/avengers-doomsday/
+END:VEVENT
+BEGIN:VEVENT
+UID:7562aa3bc3c716fb@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Your Friendly Neighborhood Spider-Man (Season 2) — reported sched
+ ule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://abcnews.com/Entertainme
+ nt/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026/story?id=13712974
+ 4
+URL:https://nexustimeline.com/shows/your-friendly-neighborhood-spider-man-s
+ eason-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d91f93d45d5b133@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Spider-Man: Beyond the Spider-Verse — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://www.sonypicturesanimati
+ on.com/projects/films/spider-man-beyond-spider-verse
+URL:https://nexustimeline.com/movies/spider-man-beyond-the-spider-verse/
+END:VEVENT
+BEGIN:VEVENT
+UID:3344fad8da2b155d@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Avengers: Secret Wars — reported schedule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://ew.com/avengers-secret-
+ wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231
+URL:https://nexustimeline.com/movies/avengers-secret-wars/
+END:VEVENT
+BEGIN:VEVENT
+UID:db09cf91d77e54f5@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Untitled X-Men film — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://thewaltdisneycompany.co
+ m/news/d23-2026-disney-entertainment-showcase/
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:f14bedd8aa82d190@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280728
+DTEND;VALUE=DATE:20280729
+SUMMARY:Ghost Rider — reported schedule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://au.variety.com/2026/fil
+ m/news/ghost-rider-release-date-marvel-ryan-gosling-39479/
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:89bd62cdef7d5089@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:Black Panther 3 — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://thewaltdisneycompany.co
+ m/news/marvel-studios-comic-con-2026/
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:4930ee7a09e59511@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20291109
+DTEND;VALUE=DATE:20291110
+SUMMARY:Untitled Marvel film (2029 slot) — reported schedule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://www.screendaily.com/new
+ s/ryan-gosling-ghost-rider-joins-blockbuster-2028-disney-slate/5219463.art
+ icle
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+END:VCALENDAR

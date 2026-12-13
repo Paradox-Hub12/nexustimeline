@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nexus Timeline releases
+BEGIN:VEVENT
+UID:1d91f93d45d5b133@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Spider-Man: Beyond the Spider-Verse — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://www.sonypicturesanimati
+ on.com/projects/films/spider-man-beyond-spider-verse
+URL:https://nexustimeline.com/movies/spider-man-beyond-the-spider-verse/
+END:VEVENT
+END:VCALENDAR

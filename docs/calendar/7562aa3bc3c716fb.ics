@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nexus Timeline releases
+BEGIN:VEVENT
+UID:7562aa3bc3c716fb@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Your Friendly Neighborhood Spider-Man (Season 2) — reported sched
+ ule
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: reported. Dates may ch
+ ange and vary by region. Check the source: https://abcnews.com/Entertainme
+ nt/zodiac-marvel-zombies-marvel-studios-showed-nycc-2026/story?id=13712974
+ 4
+URL:https://nexustimeline.com/shows/your-friendly-neighborhood-spider-man-s
+ eason-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexus Timeline//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nexus Timeline releases
+BEGIN:VEVENT
+UID:db09cf91d77e54f5@nexustimeline.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Untitled X-Men film — scheduled release
+DESCRIPTION:Schedule reviewed 2026-12-12\; evidence: official. Dates may ch
+ ange and vary by region. Check the source: https://thewaltdisneycompany.co
+ m/news/d23-2026-disney-entertainment-showcase/
+URL:https://nexustimeline.com/release-calendar/
+END:VEVENT
+END:VCALENDAR
