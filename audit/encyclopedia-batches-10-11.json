@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "ada126dfb41e99d664b965481de525b284d2bfb8",
+  "scope": "Combined incremental release: reuse Atlas geography, add magic dossiers, upgrade Doomsday guide",
+  "dossiers": [
+    {
+      "id": "chaos-magic",
+      "name": "Chaos Magic",
+      "screen": [
+        "shows/wandavision/",
+        "shows/agatha-all-along/"
+      ],
+      "related": [
+        "characters/scarlet-witch/",
+        "characters/wiccan/",
+        "encyclopedia/darkhold/",
+        "encyclopedia/witchcraft-runes/",
+        "places/westview/",
+        "places/witches-road/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WandaVision",
+        "https://www.theringer.com/2024/11/01/marvel/agatha-all-along-finale-witches-road-billy-maximoff-tommy-agatha-harkness-magic"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "witchcraft-runes",
+      "name": "Witchcraft runes",
+      "screen": [
+        "shows/wandavision/"
+      ],
+      "related": [
+        "characters/agatha-harkness/",
+        "characters/scarlet-witch/",
+        "encyclopedia/chaos-magic/",
+        "places/westview/"
+      ],
+      "sources": [
+        "https://reactormag.com/wandavision-brings-one-chapter-to-a-close-in-the-series-finale/",
+        "https://en.wikipedia.org/wiki/WandaVision"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "sorcerer-supreme",
+      "name": "Sorcerer Supreme",
+      "screen": [
+        "movies/doctor-strange/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "characters/the-ancient-one/",
+        "characters/doctor-strange/",
+        "characters/wong/",
+        "encyclopedia/masters-of-the-mystic-arts/",
+        "places/kamar-taj/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
+        "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "astral-projection",
+      "name": "Astral projection",
+      "screen": [
+        "movies/doctor-strange/"
+      ],
+      "related": [
+        "characters/doctor-strange/",
+        "characters/the-ancient-one/",
+        "places/astral-dimension/",
+        "encyclopedia/dreamwalking/",
+        "places/mirror-dimension/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "dormammu",
+      "name": "Dormammu",
+      "screen": [
+        "movies/doctor-strange/"
+      ],
+      "related": [
+        "places/dark-dimension/",
+        "characters/doctor-strange/",
+        "encyclopedia/eye-of-agamotto/",
+        "encyclopedia/masters-of-the-mystic-arts/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "witch-covens",
+      "name": "Witch covens",
+      "screen": [
+        "shows/agatha-all-along/"
+      ],
+      "related": [
+        "characters/agatha-harkness/",
+        "characters/wiccan/",
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/latverian-witches/",
+        "places/witches-road/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-tv-shows/agatha-all-along-finale-explained-spoilers/",
+        "https://www.theringer.com/2024/11/01/marvel/agatha-all-along-finale-witches-road-billy-maximoff-tommy-agatha-harkness-magic"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "ennead",
+      "name": "Ennead",
+      "screen": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "encyclopedia/divine-avatars/",
+        "encyclopedia/ushabti/",
+        "encyclopedia/khonshu/",
+        "encyclopedia/ammit/",
+        "places/the-duat/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+        "https://www.theringer.com/2022/04/13/marvel/moon-knight-marvel-episode-3-khonshu-pyramid"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "divine-avatars",
+      "name": "Divine avatars",
+      "screen": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "characters/moon-knight/",
+        "encyclopedia/ennead/",
+        "encyclopedia/khonshu/",
+        "encyclopedia/ammit/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+        "https://en.wikipedia.org/wiki/Gods_and_Monsters_%28Moon_Knight%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "ushabti",
+      "name": "Ushabti",
+      "screen": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "encyclopedia/ennead/",
+        "encyclopedia/khonshu/",
+        "encyclopedia/ammit/",
+        "encyclopedia/divine-avatars/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+        "https://en.wikipedia.org/wiki/Gods_and_Monsters_%28Moon_Knight%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "khonshu",
+      "name": "Khonshu",
+      "screen": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "characters/moon-knight/",
+        "encyclopedia/ennead/",
+        "encyclopedia/divine-avatars/",
+        "encyclopedia/ushabti/",
+        "encyclopedia/ammit/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+        "https://en.wikipedia.org/wiki/Gods_and_Monsters_%28Moon_Knight%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "ammit",
+      "name": "Ammit",
+      "screen": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "encyclopedia/khonshu/",
+        "encyclopedia/ennead/",
+        "encyclopedia/divine-avatars/",
+        "encyclopedia/ushabti/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+        "https://en.wikipedia.org/wiki/Gods_and_Monsters_%28Moon_Knight%29"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "great-protector",
+      "name": "Great Protector",
+      "screen": [
+        "movies/shang-chi-and-the-legend-of-the-ten-rings/"
+      ],
+      "related": [
+        "characters/shang-chi/",
+        "places/ta-lo/",
+        "encyclopedia/ten-rings-artifact/",
+        "encyclopedia/dweller-in-darkness/"
+      ],
+      "sources": [
+        "https://www.gamespot.com/articles/shang-chi-and-the-legend-of-the-ten-rings-ending-explained-what-does-it-mean-for-phase-4/1100-6495941/"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "dweller-in-darkness",
+      "name": "Dweller-in-Darkness",
+      "screen": [
+        "movies/shang-chi-and-the-legend-of-the-ten-rings/"
+      ],
+      "related": [
+        "characters/shang-chi/",
+        "places/ta-lo/",
+        "encyclopedia/great-protector/",
+        "encyclopedia/ten-rings-artifact/"
+      ],
+      "sources": [
+        "https://www.gamespot.com/articles/shang-chi-and-the-legend-of-the-ten-rings-ending-explained-what-does-it-mean-for-phase-4/1100-6495941/"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    },
+    {
+      "id": "divine-pantheons",
+      "name": "Divine pantheons",
+      "screen": [
+        "movies/thor-love-and-thunder/",
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "places/omnipotence-city/",
+        "places/valhalla/",
+        "places/the-duat/",
+        "encyclopedia/ennead/",
+        "encyclopedia/eternity/"
+      ],
+      "sources": [
+        "https://www.gamespot.com/articles/thor-love-and-thunder-ending-and-post-credits-scenes-explained/1100-6505251/",
+        "https://www.theringer.com/2022/04/13/marvel/moon-knight-marvel-episode-3-khonshu-pyramid"
+      ],
+      "verification": "starter dossier; selected screen recaps; full claim-level audit pending"
+    }
+  ],
+  "atlas": [
+    {
+      "id": "witches-road",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-tv-shows/agatha-all-along-finale-explained-spoilers/",
+        "https://www.theringer.com/2024/11/01/marvel/agatha-all-along-finale-witches-road-billy-maximoff-tommy-agatha-harkness-magic"
+      ],
+      "change": "The Road visited by Agatha’s coven is a reality created by Billy. The legend and ballad existed earlier, but the finale reveals why the particular trials became real. This distinguishes a magical construct from a fixed geographical location."
+    },
+    {
+      "id": "westview",
+      "sources": [
+        "https://reactormag.com/wandavision-brings-one-chapter-to-a-close-in-the-series-finale/",
+        "https://en.wikipedia.org/wiki/WandaVision"
+      ],
+      "change": "The town and Wanda’s Hex are distinct. Westview is an inhabited location; the Hex is the magical alteration of it during WandaVision. Its collapse does not erase the town itself."
+    },
+    {
+      "id": "dark-dimension",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "change": "Dormammu’s domain is distinct from an alternate Earth. Strange introduces a repeating moment using the Time Stone, resulting in a bargain rather than the destruction of the dimension."
+    },
+    {
+      "id": "mirror-dimension",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "change": "Sorcerers use the Mirror Dimension as a separate space for training and confrontation. It is distinct from the astral state and from possession of an alternate self through dreamwalking."
+    },
+    {
+      "id": "astral-dimension",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "change": "The Ancient One demonstrates the separation of consciousness and body to Strange. Treat astral projection as a technique and the astral realm as its context, not proof of travel to an alternate Earth."
+    },
+    {
+      "id": "kamar-taj",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29"
+      ],
+      "change": "Kamar-Taj is a site of training and collective magical defense. The Masters of the Mystic Arts and the title of Sorcerer Supreme are related concepts, not alternative names for the building."
+    },
+    {
+      "id": "the-duat",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29"
+      ],
+      "change": "Moon Knight presents an Egyptian afterlife journey. Its depiction is distinct from the Norse-inspired Valhalla and from the mortal representatives and authorities involved in the Ennead."
+    },
+    {
+      "id": "valhalla",
+      "sources": [
+        "https://www.gamesradar.com/thor-love-and-thunder-ending-explained/"
+      ],
+      "change": "Love and Thunder depicts Jane Foster being welcomed by Heimdall in a credits scene. This does not establish a universal rule governing every character’s death or other afterlife realms."
+    },
+    {
+      "id": "omnipotence-city",
+      "sources": [
+        "https://www.gamespot.com/articles/thor-love-and-thunder-ending-and-post-credits-scenes-explained/1100-6505251/"
+      ],
+      "change": "Thor visits a gathering place for gods during the threat posed by Gorr. The city is distinct from Valhalla, Eternity’s domain and the Egyptian council chamber."
+    },
+    {
+      "id": "ta-lo",
+      "sources": [
+        "https://www.gamespot.com/articles/shang-chi-and-the-legend-of-the-ten-rings-ending-explained-what-does-it-mean-for-phase-4/1100-6495941/"
+      ],
+      "change": "The community guards a barrier against a supernatural threat. The Great Protector and Dweller-in-Darkness oppose each other; the Ten Rings are a separate artifact whose origin remains unresolved in that film."
+    }
+  ],
+  "guide": "Doomsday Central route selector and evidence boundary",
+  "qa": "internal destinations and metadata checked during generation; workflow and browser QA pending"
+}
