@@ -307,7 +307,7 @@ with sync_playwright() as pw:
             panel=page.locator('#personal-discovery')
             assert panel.locator('[data-discovery-path="shows/loki-season-1/"]').first.is_visible()
             assert 'next episode 2' in panel.locator('[data-discovery-path="shows/loki-season-1/"]').first.inner_text().lower()
-            assert 'From your watchlist' in panel.locator('[data-discovery-path="movies/x-men/"]').first.inner_text()
+            assert 'from your watchlist' in panel.locator('[data-discovery-path="movies/x-men/"]').first.text_content().lower()
             panel.locator('#nux-discovery-guides [data-discovery-path="characters/iron-man/"]').wait_for(timeout=10000)
             panel.locator('#nux-discovery-scope').select_option('xmen')
             assert panel.locator('#nux-discovery-watch [data-discovery-path="movies/x-men/"]').count()==1
@@ -323,6 +323,49 @@ with sync_playwright() as pw:
         finally:
             page.evaluate("""original=>{if(original===null)localStorage.removeItem('nexus-v3-watch-v1');else localStorage.setItem('nexus-v3-watch-v1',original)}""",original)
     test('P2 local discovery, progress, watchlist, scopes and cold start',p2_personal_discovery)
+    def p3_daily_discovery_and_review():
+        go('/daily-nexus/')
+        cards=page.locator('#nux-daily-cards [data-daily-entry]')
+        cards.first.wait_for(timeout=10000)
+        assert cards.count()==4
+        today=page.locator('#nux-discovery-date').inner_text()
+        entries=cards.evaluate_all("nodes=>nodes.map(n=>n.dataset.dailyEntry)")
+        page.locator('#nux-discovery-prev').click()
+        assert page.locator('#nux-discovery-date').inner_text()!=today
+        assert cards.evaluate_all("nodes=>nodes.map(n=>n.dataset.dailyEntry)")!=entries
+        for i in range(5):page.locator('#nux-discovery-prev').click()
+        assert page.locator('#nux-discovery-prev').is_disabled()
+        page.locator('#nux-discovery-today').click()
+        assert page.locator('#nux-discovery-date').inner_text()==today
+        assert cards.evaluate_all("nodes=>nodes.map(n=>n.dataset.dailyEntry)")==entries
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==70
+        page.locator('#daily-discoveries').screenshot(path=str(OUT/'p3-daily-discoveries.png'))
+        keys=['nexus-v8-review-v1','nexus-v8-practice-v1']
+        original=page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",keys)
+        try:
+            page.evaluate("localStorage.setItem('nexus-v8-review-v1','[0]')")
+            page.reload(wait_until='load')
+            page.locator('#n8-pool').select_option('review')
+            assert '1 questions available' in page.locator('#n8-available').text_content()
+            page.locator('#n8-start').click()
+            assert page.locator('#n8-question').text_content()==page.evaluate("window.NEXUS_DAILY.questions[0][0]")
+            correct=page.evaluate("window.NEXUS_DAILY.questions[0][2]")
+            page.locator('#n8-answers [data-choice="'+str(correct)+'"]').click()
+            assert '0 questions' in page.locator('#n8-review-status').text_content()
+            page.locator('#n8-next').click()
+            assert page.locator('#n8-result').is_visible()
+            assert page.evaluate("JSON.parse(localStorage.getItem('nexus-v8-review-v1')).length")==0
+            page.locator('#n8-result button').click()
+            assert page.locator('#n8-start').is_disabled()
+            page.locator('#n8-pool').select_option('all')
+            page.locator('#n8-start').click()
+            question=page.locator('#n8-question').text_content()
+            wrong=page.evaluate("q=>{const row=window.NEXUS_DAILY.questions.find(x=>x[0]===q);return (row[2]+1)%4}",question)
+            page.locator('#n8-answers [data-choice="'+str(wrong)+'"]').click()
+            assert page.evaluate("JSON.parse(localStorage.getItem('nexus-v8-review-v1')).length")==1
+        finally:
+            page.evaluate("([keys,vals])=>keys.forEach((k,i)=>vals[i]===null?localStorage.removeItem(k):localStorage.setItem(k,vals[i]))",[keys,original])
+    test('P3 daily archive rotation and missed-question review',p3_daily_discovery_and_review)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

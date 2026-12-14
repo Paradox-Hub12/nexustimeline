@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "5724da1f27622339e716351d9c97171d13f103d9",
+  "scope": "P3 daily learning and discovery; four rotating categories, seven-day navigation, 20 appended release chronology questions, missed-question review, home/My Nexus entry points, local privacy, offline cache.",
+  "prior_release": {
+    "run": 49367106911,
+    "desktop": 650,
+    "mobile": 650,
+    "route_issues": 0,
+    "failed_interactions": 1,
+    "correction": "Case-insensitive DOM text assertion for watchlist label; no release gate disabled."
+  },
+  "discovery_counts": {
+    "characters": 21,
+    "artifacts": 35,
+    "events": 22,
+    "locations": 55
+  },
+  "question_bank": {
+    "before": 50,
+    "after": 70,
+    "appended": 20,
+    "old_indices_preserved": true,
+    "new_answers": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "evidence": "Existing Nexus catalogue release-year records; internal title page references, not an independent external fact-check. New questions are chronology, not new plot claims."
+  },
+  "review": "Practice only; missed index removed after correct answer; local storage; independent clear.",
+  "limits": "No account or sync; archive selections computed from current catalogue, not immutable historical snapshots. Browser verification pending."
+}
