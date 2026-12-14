@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "4015a99346a1c0ac4e42e2af50cd6ebd564f4f47",
+  "scope": "Organisations, historical events, Atlas links and event explorer",
+  "dossiers": [
+    {
+      "id": "flag-smashers",
+      "name": "Flag Smashers",
+      "cat": "Organisations",
+      "screen": [
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/global-repatriation-council/",
+        "encyclopedia/super-soldier-serum/",
+        "encyclopedia/blip/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "sources": [
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/",
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "global-repatriation-council",
+      "name": "Global Repatriation Council (GRC)",
+      "cat": "Organisations",
+      "screen": [
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/flag-smashers/",
+        "encyclopedia/blip/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "sources": [
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/",
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "tracksuit-mafia",
+      "name": "Tracksuit Mafia",
+      "cat": "Organisations",
+      "screen": [
+        "shows/hawkeye/",
+        "shows/echo/"
+      ],
+      "related": [
+        "places/new-york-city/",
+        "encyclopedia/kingpin-network/",
+        "encyclopedia/ronin-period/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/hawkeye-ending-explained-episode-6-kingpin-dead/",
+        "https://www.looper.com/1461571/every-mcu-timeline-you-need-to-know-before-watching-echo/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "kingpin-network",
+      "name": "Kingpin's criminal network",
+      "cat": "Organisations",
+      "screen": [
+        "shows/daredevil/",
+        "shows/hawkeye/",
+        "shows/echo/"
+      ],
+      "related": [
+        "encyclopedia/tracksuit-mafia/",
+        "encyclopedia/defenders/",
+        "places/new-york-city/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/hawkeye-ending-explained-episode-6-kingpin-dead/",
+        "https://www.latimes.com/entertainment-arts/tv/story/2021-12-22/hawkeye-finale-kingpin-agent-19-echo-marvel"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "war-dogs",
+      "name": "War Dogs (Hatut Zeraze)",
+      "cat": "Organisations",
+      "screen": [
+        "shows/eyes-of-wakanda/",
+        "movies/black-panther/"
+      ],
+      "related": [
+        "encyclopedia/vibranium/",
+        "encyclopedia/dora-milaje/",
+        "places/wakanda/"
+      ],
+      "sources": [
+        "https://www.disneyplus.com/en-gb/explore/articles/eyes-of-wakanda-plot-cast",
+        "https://press.disney.co.uk/news/marvel-animations-eyes-of-wakanda-to-stream-exclusively-on-disney%2B-on-august-1"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "jabari",
+      "name": "Jabari tribe",
+      "cat": "Organisations",
+      "screen": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/dora-milaje/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "sources": [
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/",
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "oxe-group",
+      "name": "O.X.E. Group",
+      "cat": "Organisations",
+      "screen": [
+        "movies/thunderbolts/"
+      ],
+      "related": [
+        "encyclopedia/new-avengers/",
+        "encyclopedia/oscorp/",
+        "encyclopedia/sentry-project/",
+        "encyclopedia/new-avengers-formation/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+        "https://en.wikipedia.org/wiki/Thunderbolts%2A"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "sentry-project",
+      "name": "Sentry project",
+      "cat": "Organisations",
+      "screen": [
+        "movies/thunderbolts/"
+      ],
+      "related": [
+        "encyclopedia/oxe-group/",
+        "encyclopedia/new-avengers/",
+        "encyclopedia/new-avengers-formation/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+        "https://en.wikipedia.org/wiki/Thunderbolts%2A"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "defenders",
+      "name": "Defenders",
+      "cat": "Organisations",
+      "screen": [
+        "shows/the-defenders/",
+        "shows/daredevil/",
+        "shows/iron-fist/"
+      ],
+      "related": [
+        "encyclopedia/the-hand/",
+        "encyclopedia/midland-circle/",
+        "encyclopedia/rand-enterprises/",
+        "places/new-york-city/"
+      ],
+      "sources": [
+        "https://www.player.one/defenders-recap-episode-1-2-3-4-marvel-netflix-spoilers-119283",
+        "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "rand-enterprises",
+      "name": "Rand Enterprises",
+      "cat": "Organisations",
+      "screen": [
+        "shows/iron-fist/",
+        "shows/the-defenders/"
+      ],
+      "related": [
+        "encyclopedia/the-hand/",
+        "encyclopedia/defenders/",
+        "encyclopedia/midland-circle/"
+      ],
+      "sources": [
+        "https://www.player.one/defenders-recap-episode-1-2-3-4-marvel-netflix-spoilers-119283",
+        "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "midland-circle",
+      "name": "Midland Circle",
+      "cat": "Organisations",
+      "screen": [
+        "shows/the-defenders/"
+      ],
+      "related": [
+        "encyclopedia/the-hand/",
+        "encyclopedia/defenders/",
+        "encyclopedia/rand-enterprises/",
+        "places/new-york-city/"
+      ],
+      "sources": [
+        "https://www.player.one/defenders-recap-episode-1-2-3-4-marvel-netflix-spoilers-119283"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "pym-technologies",
+      "name": "Pym Technologies",
+      "cat": "Organisations",
+      "screen": [
+        "movies/ant-man/"
+      ],
+      "related": [
+        "encyclopedia/pym-particles/",
+        "encyclopedia/quantum-technology/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "hammer-industries",
+      "name": "Hammer Industries",
+      "cat": "Organisations",
+      "screen": [
+        "movies/iron-man-2/"
+      ],
+      "related": [
+        "encyclopedia/stark-industries/",
+        "encyclopedia/arc-reactor/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "roxxon",
+      "name": "Roxxon Corporation",
+      "cat": "Organisations",
+      "screen": [
+        "movies/iron-man/",
+        "shows/cloak-and-dagger/",
+        "shows/agents-of-shield/"
+      ],
+      "related": [
+        "encyclopedia/stark-industries/",
+        "encyclopedia/damage-control/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "battle-of-new-york",
+      "name": "Battle of New York",
+      "cat": "Historical events",
+      "period": "2012",
+      "screen": [
+        "movies/the-avengers/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/avengers/",
+        "encyclopedia/chitauri/",
+        "encyclopedia/tesseract/",
+        "encyclopedia/damage-control/",
+        "places/new-york-city/"
+      ],
+      "sources": [
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "fall-of-shield",
+      "name": "Fall of S.H.I.E.L.D.",
+      "cat": "Historical events",
+      "period": "2014",
+      "screen": [
+        "movies/captain-america-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/shield/",
+        "encyclopedia/hydra/",
+        "encyclopedia/project-insight/",
+        "encyclopedia/triskelion/"
+      ],
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/",
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "battle-of-sokovia",
+      "name": "Battle of Sokovia",
+      "cat": "Historical events",
+      "period": "2015",
+      "screen": [
+        "movies/avengers-age-of-ultron/",
+        "movies/captain-america-civil-war/"
+      ],
+      "related": [
+        "places/sokovia/",
+        "encyclopedia/avengers/",
+        "encyclopedia/sokovia-accords/"
+      ],
+      "sources": [
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe",
+        "https://d23.com/a-to-z/captain-america-civil-war-film/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "sokovia-accords",
+      "name": "Sokovia Accords",
+      "cat": "Historical events",
+      "period": "2016",
+      "screen": [
+        "movies/captain-america-civil-war/",
+        "shows/she-hulk-attorney-at-law/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/avengers-civil-war/",
+        "encyclopedia/avengers/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "avengers-civil-war",
+      "name": "Avengers Civil War",
+      "cat": "Historical events",
+      "period": "2016",
+      "screen": [
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers/",
+        "encyclopedia/battle-of-sokovia/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://movies.disney.com/avengers-infinity-war"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "wakandan-succession-crisis",
+      "name": "Wakandan succession crisis",
+      "cat": "Historical events",
+      "period": "2016 · after Civil War",
+      "screen": [
+        "movies/black-panther/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/jabari/",
+        "encyclopedia/dora-milaje/",
+        "encyclopedia/vibranium/"
+      ],
+      "sources": [
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "ragnarok",
+      "name": "Ragnarok and the fall of Asgard",
+      "cat": "Historical events",
+      "period": "2017 · approximate",
+      "screen": [
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "places/asgard/",
+        "places/new-asgard/",
+        "encyclopedia/asgardians/",
+        "encyclopedia/bifrost/"
+      ],
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "battle-of-wakanda",
+      "name": "Battle of Wakanda",
+      "cat": "Historical events",
+      "period": "2018",
+      "screen": [
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/black-order/",
+        "encyclopedia/avengers/",
+        "encyclopedia/the-snap/"
+      ],
+      "sources": [
+        "https://movies.disney.com/avengers-infinity-war",
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "the-snap",
+      "name": "The Snap",
+      "cat": "Historical events",
+      "period": "2018",
+      "screen": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/blip/",
+        "encyclopedia/time-heist/"
+      ],
+      "sources": [
+        "https://movies.disney.com/avengers-infinity-war",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "blip",
+      "name": "The Blip and restoration",
+      "cat": "Historical events",
+      "period": "2018–2023 · restoration in 2023",
+      "screen": [
+        "movies/avengers-endgame/",
+        "movies/spider-man-far-from-home/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/the-snap/",
+        "encyclopedia/global-repatriation-council/",
+        "encyclopedia/flag-smashers/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/",
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "time-heist",
+      "name": "Time Heist",
+      "cat": "Historical events",
+      "period": "2023 · visits earlier years",
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/"
+      ],
+      "related": [
+        "encyclopedia/quantum-technology/",
+        "encyclopedia/pym-particles/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/blip/",
+        "encyclopedia/time-variance-authority/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "battle-of-earth",
+      "name": "Battle of Earth",
+      "cat": "Historical events",
+      "period": "2023",
+      "screen": [
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/time-heist/",
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/avengers/",
+        "places/avengers-compound/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "ronin-period",
+      "name": "Clint Barton’s Ronin period",
+      "cat": "Historical events",
+      "period": "2018–2023 · approximate",
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/hawkeye/"
+      ],
+      "related": [
+        "encyclopedia/blip/",
+        "encyclopedia/tracksuit-mafia/",
+        "encyclopedia/kingpin-network/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.gamesradar.com/hawkeye-ending-explained-episode-6-kingpin-dead/"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "westview-hex",
+      "name": "Westview Hex",
+      "cat": "Historical events",
+      "period": "After Endgame",
+      "screen": [
+        "shows/wandavision/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "related": [
+        "places/westview/",
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/witchcraft-runes/",
+        "encyclopedia/darkhold/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WandaVision"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "sam-wilson-captain-america",
+      "name": "Sam Wilson becomes Captain America",
+      "cat": "Historical events",
+      "period": "Post-Blip era",
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/captain-america-brave-new-world/"
+      ],
+      "related": [
+        "encyclopedia/captain-america-shield/",
+        "encyclopedia/global-repatriation-council/",
+        "encyclopedia/flag-smashers/",
+        "encyclopedia/avengers/"
+      ],
+      "sources": [
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/",
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "wakanda-talokan-conflict",
+      "name": "Wakanda–Talokan conflict",
+      "cat": "Historical events",
+      "period": "Post-Blip era · exact date not specified here",
+      "screen": [
+        "movies/black-panther-wakanda-forever/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "places/talokan/",
+        "encyclopedia/vibranium/",
+        "encyclopedia/jabari/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "new-avengers-formation",
+      "name": "Formation of the New Avengers",
+      "cat": "Historical events",
+      "period": "Thunderbolts* · after the Blip",
+      "screen": [
+        "movies/thunderbolts/"
+      ],
+      "related": [
+        "encyclopedia/new-avengers/",
+        "encyclopedia/oxe-group/",
+        "encyclopedia/sentry-project/",
+        "encyclopedia/avengers-tower/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+        "https://en.wikipedia.org/wiki/Thunderbolts%2A"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    },
+    {
+      "id": "galactus-crisis-earth-828",
+      "name": "Galactus crisis on Earth-828",
+      "cat": "Historical events",
+      "period": "Earth-828 · First Steps",
+      "screen": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "encyclopedia/fantastic-four/",
+        "encyclopedia/franklin-richards/",
+        "encyclopedia/future-foundation/",
+        "encyclopedia/world-ship/",
+        "encyclopedia/baxter-building/"
+      ],
+      "sources": [
+        "https://movies.disney.com/the-fantastic-four-first-steps",
+        "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
+      ],
+      "verification": "selected references; claim-level verification pending"
+    }
+  ],
+  "atlas": [
+    {
+      "id": "new-york-city",
+      "change": "New York connects the original Avengers invasion to later street-level stories. The Defenders and Fisk’s network belong to distinct conflicts in the same city; the later New Avengers formation is a separate event.",
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/",
+        "https://www.player.one/defenders-recap-episode-1-2-3-4-marvel-netflix-spoilers-119283",
+        "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/"
+      ]
+    },
+    {
+      "id": "sokovia",
+      "change": "The 2015 destruction and the later oversight framework are connected but distinct. The accords are named for the country; they do not constitute another physical location.",
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe"
+      ]
+    },
+    {
+      "id": "wakanda",
+      "change": "The Jabari and War Dogs illustrate different forms of Wakandan service. The succession crisis, the battle against Thanos and the conflict with Talokan are separate events that change the nation’s political and military relationships.",
+      "sources": [
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/",
+        "https://www.disneyplus.com/en-gb/explore/articles/eyes-of-wakanda-plot-cast",
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ]
+    },
+    {
+      "id": "talokan",
+      "change": "Talokan’s conflict with Wakanda involves sovereignty and vibranium. The agreement at the end of Wakanda Forever establishes a relationship between the two nations, not a confirmed future crossover outcome.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ]
+    },
+    {
+      "id": "asgard",
+      "change": "The destruction of the physical homeland in Ragnarok should be distinguished from the survival of its people and their eventual settlement on Earth.",
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "new-asgard",
+      "change": "New Asgard represents the continuation of the displaced Asgardian community rather than the restoration of the original realm.",
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "avengers-compound",
+      "change": "The compound links the Avengers’ later operations to the Time Heist and the final Endgame confrontation. It is not the same site as the former Avengers Tower.",
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "quantum-realm",
+      "change": "Quantum-assisted travel enables the Time Heist, but the travelers’ encounters with earlier versions of events should not be treated as changes to their original history.",
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "tva",
+      "change": "The escape of a Loki variant during the Time Heist links the Avengers story to the TVA. The institution and its physical environment are related but distinct concepts.",
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "the-raft",
+      "change": "The prison appears in the aftermath of Civil War and in the later story of Zemo. Its presence connects separate security and accountability stories without making it a superhero organization.",
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ]
+    }
+  ],
+  "events_hub": {
+    "previous": 5,
+    "current": 18,
+    "continuity": "separate Earth-828 group"
+  },
+  "qa": "source path/metadata/index checks passed before commit; workflow and external link checks pending"
+}

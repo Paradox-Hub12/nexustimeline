@@ -1,3 +1,7 @@
 # Nexus Timeline: larger release cycles
 
 Updated 14 December 2026. Preserve existing pages and canonical routes. Batch A combines 10 (Atlas) and 11 (magic), with the first M30 guide upgrade. Incremental release, not exhaustive coverage. Next cycles: 12+13 organisations/events; 14+15 supporting characters/artifacts; 16+17 science/coverage audit; M31+32 maps/relationships; M33+34 artifact/character histories; M35+36 events/Atlas; M37+38 comparisons/planner; M39+technical QA. Each cycle uses source register, duplicate checks, search and sitemap updates, workflow audit, and deployment verification. Do not count historical ZIP as current build without regeneration.
+
+## Batch B — 14 December 2026
+
+Incremental 12+13 release: 14 organization/institution dossiers, 18 event dossiers, 10 Atlas updates, and expanded event explorer. Full claim-level verification remains pending. Next: 14+15 supporting characters and artifacts, including missing canonical objects and owner/appearance history.
