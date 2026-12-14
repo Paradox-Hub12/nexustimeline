@@ -929,9 +929,6 @@
     }
   ],
   "queue": [
-    "Avengers Tower",
-    "Sanctum Sanctorum",
-    "Xavier's School",
     "Illuminati",
     "X-Men",
     "Guardians of the Galaxy",
@@ -958,6 +955,11 @@
     {
       "batch": 2,
       "entries": 6
+    },
+    {
+      "batch": 3,
+      "entries": 5,
+      "updated_existing": 1
     }
   ]
 }

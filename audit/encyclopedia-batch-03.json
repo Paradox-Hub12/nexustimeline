@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-14",
+  "scope": "Headquarters starter dossiers; indexed source extracts",
+  "entries": [
+    {
+      "id": "avengers-tower",
+      "name": "Avengers Tower / Watchtower",
+      "continuity": "MCU · New York",
+      "sources": [
+        {
+          "label": "The Direct · Watchtower renovation",
+          "url": "https://thedirect.com/article/marvel-studios-avengers-tower-renovate",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "MCU features · building history",
+          "url": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "the-avengers",
+          "The Avengers"
+        ],
+        [
+          "avengers-age-of-ultron",
+          "Avengers: Age of Ultron"
+        ],
+        [
+          "spider-man-homecoming",
+          "Spider-Man: Homecoming"
+        ],
+        [
+          "thunderbolts",
+          "Thunderbolts*"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "sanctum-sanctorum",
+      "name": "Sanctum Sanctorum",
+      "continuity": "MCU · New York",
+      "sources": [
+        {
+          "label": "D23 · Doctor Strange and the three Sanctums",
+          "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Screen appearances",
+          "url": "https://en.wikipedia.org/wiki/Sanctum_Sanctorum_%28Marvel_Comics%29",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "doctor-strange",
+          "Doctor Strange"
+        ],
+        [
+          "avengers-infinity-war",
+          "Avengers: Infinity War"
+        ],
+        [
+          "spider-man-no-way-home",
+          "Spider-Man: No Way Home"
+        ],
+        [
+          "doctor-strange-in-the-multiverse-of-madness",
+          "Doctor Strange in the Multiverse of Madness"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "xaviers-school",
+      "name": "Xavier’s School / X-Mansion",
+      "continuity": "Fox X-Men films · alternate continuities",
+      "sources": [
+        {
+          "label": "Mapaverse · Fox film chronology",
+          "url": "https://mapaverse.com/marvel/place/xaviers-school",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Scopely · official tie-in game",
+          "url": "https://www.scopely.com/en/news/monopoly-go-marvel-games-unite-for-doomsday-season-avengers-doomsday",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "x-men-first-class",
+          "X-Men: First Class"
+        ],
+        [
+          "x-men",
+          "X-Men"
+        ],
+        [
+          "x2-x-men-united",
+          "X2: X-Men United"
+        ],
+        [
+          "x-men-days-of-future-past",
+          "X-Men: Days of Future Past"
+        ],
+        [
+          "x-men-apocalypse",
+          "X-Men: Apocalypse"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "triskelion",
+      "name": "The Triskelion",
+      "continuity": "MCU · Washington, D.C.",
+      "sources": [
+        {
+          "label": "MCU Location Scout · headquarters",
+          "url": "https://mculocationscout.com/2020/08/04/triskelion-washington-dc-mcu-location-scout/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Vault of Culture · architecture and infiltration",
+          "url": "https://www.vaultofculture.com/vault/towering/triskelion",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Film plot reference",
+          "url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "captain-america-the-winter-soldier",
+          "Captain America: The Winter Soldier"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "castle-doom",
+      "name": "Castle Doom / Doomstadt Tower",
+      "continuity": "Comics background · Doomsday promotion",
+      "sources": [
+        {
+          "label": "Disney Parks · Latveria promotion",
+          "url": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · November commercial",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-marketing-keeps-spoiling-the-film-as-latveria-gets-revealed-in-a-jeep-commercial/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "ComingSoon · December artwork",
+          "url": "https://www.comingsoon.net/movies/news/2242947-avengers-doomsday-doctor-doom-world-artwork",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Scopely · licensed castle depiction",
+          "url": "https://www.scopely.com/en/news/monopoly-go-marvel-games-unite-for-doomsday-season-avengers-doomsday",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "avengers-doomsday",
+          "Avengers: Doomsday (announced)"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    }
+  ]
+}
