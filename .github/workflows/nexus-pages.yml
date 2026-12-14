@@ -19,16 +19,17 @@ permissions:
 
 jobs:
   prepare:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
 
     permissions:
-      contents: write
+      contents: read
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
 
       - name: Verify website files
         run: |
@@ -44,16 +45,14 @@ jobs:
           python3 scripts/audit_site.py
           python3 -c "import json; s=json.load(open('audit-results/summary.json')); assert not s['issues_by_severity'].get('error',0), s; assert not s['issues_by_type'].get('legacy_spoiler_markup',0), s"
 
-      - name: Save normalized source to main
+      - name: Require normalized source in the triggering commit
         run: |
-          set -euo pipefail
-          if [ -n "$(git status --porcelain -- docs)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add docs
-            git commit -m "Normalize legacy archive markup and navigation"
-            git push origin HEAD:main
-          fi
+          git diff --exit-code -- docs
+
+      - name: Build ordered production CSS bundles
+        run: |
+          python3 scripts/test_css_bundles.py
+          python3 scripts/build_css_bundles.py
 
       - name: Generate Comic Pop sharing previews
         run: |

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "19a03a913006bc2af038b3c8716f244e9187140c",
+  "previous_release": {
+    "run": 49383146651,
+    "conclusion": "success"
+  },
+  "verified_p3": {
+    "run": 49368302939,
+    "html": 650,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 26,
+    "technical_issues": 0,
+    "reachable": 624,
+    "orphaned": 0,
+    "weak_inbound": 0,
+    "homepage_css": 16,
+    "homepage_js": 10,
+    "homepage_css_bytes": 183093,
+    "homepage_js_bytes": 192577
+  },
+  "scope": "P5A production stylesheet request reduction, byte/order preserving bundling, original CSS retained, offline core manifest, synthetic tests and production browser gate; workflow pinned to triggering SHA and source cleanup no longer auto-pushes.",
+  "limits": "Exact site-wide request reduction and compressed sizes pending CI. No claim of faster measured load, field Core Web Vitals, exhaustive visual or accessibility compliance, external link validity or factual accuracy. No generic CSS rule deletion. P5B further accessibility and content review.",
+  "files": 6
+}

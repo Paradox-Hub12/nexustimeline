@@ -393,6 +393,24 @@ with sync_playwright() as pw:
         finally:
             page.evaluate("([keys,vals])=>keys.forEach((k,i)=>vals[i]===null?localStorage.removeItem(k):localStorage.setItem(k,vals[i]))",[keys,original])
     test('P4 earned badge calculation, empty state and PNG sharing',p4_achievements)
+    def p5_css_bundle_rendering():
+        report_path=OUT/'css-bundles.json'
+        if not report_path.is_file():
+            # Source-only developer runs remain supported; CI always builds bundles.
+            return
+        report=json.loads(report_path.read_text())
+        assert report['homepage']['after_requests']<report['homepage']['before_requests']
+        assert report['pages_with_fewer_css_requests']>0
+        go('/')
+        links=page.locator('link[rel=stylesheet][href^="/assets/nexus-css-"]')
+        assert links.count()>=1
+        assert links.evaluate_all("nodes=>nodes.every(n=>n.sheet&&n.sheet.cssRules.length>0)")
+        assert page.locator('.comic-hero').is_visible()
+        go('/my-nexus/activity/')
+        assert page.locator('#achievements [data-badge]').count()==14
+        go('/watch-planner/')
+        assert page.locator('#n3-plan-list article').count()>0
+    test('P5 ordered production CSS bundles and representative rendering',p5_css_bundle_rendering)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
