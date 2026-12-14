@@ -308,3 +308,16 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 .nux-reference-share button{min-height:44px}.nux-reference-share [role=status]{flex-basis:100%;font-size:13px}
 @media(max-width:600px){.nux-reference{padding:14px}.nux-reference-share button{width:100%}}
 @media print{.nux-reference{box-shadow:none;border:1px solid #222;break-inside:avoid}.nux-reference-table{overflow:visible}.nux-reference-table table{min-width:0;font-size:10px}.nux-reference-share button{display:none}}
+
+/* O6B / P1: saved setups, no account or tracking. */
+.nux-plan-share .nux-reference-share{align-items:end;max-width:100%}
+.nux-plan-share .nux-reference-share label{flex-basis:100%}
+.nux-plan-share .nux-reference-share button{min-height:44px}
+.nux-plan-share input{font-family:inherit}
+.nux-saved-item{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px;border:1px solid #171721;background:#fff7df;margin:10px 0}
+.nux-saved-item>div:first-child{flex:1 1 210px;min-width:0}
+.nux-saved-item h3{margin:0 0 4px}
+.nux-saved-item p{font-size:14px;margin:0}
+.nux-saved-actions{display:flex;flex-wrap:wrap;gap:8px}
+.nux-saved-actions .btn{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:600px){.nux-saved-actions{width:100%}.nux-saved-actions .btn{flex:1 1 auto;justify-content:center}}

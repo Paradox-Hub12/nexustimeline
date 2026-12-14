@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "3504147e88ee98d61a53ff0dd82ef9db0de39f38",
+  "scope": "O6B/P1: reusable watch planner setup URLs, explicitly saved local setups, My Nexus resume/remove, separate settings clear. No new public pages.",
+  "precommit": {
+    "route_options": 72,
+    "valid_route_definitions": 69,
+    "missing_routes": [],
+    "invalid_catalog_refs": [],
+    "private_watch_history_in_setup": false,
+    "max_saved": 8
+  },
+  "limitations": "No account or sync; saved setups not included in existing watch history export; personal watchlist route intentionally not portable. Live browser and service worker validation pending.",
+  "test": "Browser test covers setup import, duplicate save, reopen, remove, saved-only guard, invalid values and reset."
+}

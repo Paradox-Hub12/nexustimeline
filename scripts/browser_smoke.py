@@ -266,6 +266,38 @@ with sync_playwright() as pw:
         go('/places/')
         assert page.locator('main a[href="/places/sokovia/#story-reference"]').count()==1
     test('O6 shareable location and Earth-number references',o6_reference_sections)
+    def o6_saved_setups():
+        go('/watch-planner/?route=doomsday-quick&setup=1&hours=3&sessions=5&format=Film&estimate=1&film=140&season=360&episode=45&special=60&hide=0')
+        page.evaluate("localStorage.removeItem('nexus-viewing-setups-v1')")
+        assert page.locator('#n5-hours').input_value()=='3'
+        assert page.locator('#n5-days').input_value()=='5'
+        assert not page.locator('#n3-unwatched').is_checked()
+        assert page.locator('#n5-format').input_value()=='Film'
+        assert 'route=doomsday-quick' in page.locator('#nux-plan-link').input_value()
+        assert 'setup=1' in page.locator('#nux-plan-link').input_value()
+        assert 'sessions=5' in page.locator('#nux-plan-link').input_value()
+        page.locator('#nux-plan-pin').click()
+        assert 'saved' in page.locator('#nux-plan-message').inner_text().lower()
+        page.locator('#nux-plan-pin').click()
+        assert 'already saved' in page.locator('#nux-plan-message').inner_text().lower()
+        assert page.evaluate("JSON.parse(localStorage.getItem('nexus-viewing-setups-v1')).length")==1
+        go('/my-nexus/#saved-viewing-setups')
+        assert page.locator('.nux-saved-item').count()==1
+        link=page.locator('.nux-saved-item a').get_attribute('href')
+        go(link.replace('https://nexustimeline.com',''))
+        assert page.locator('#n5-days').input_value()=='5'
+        page.locator('#n3-plan').select_option('saved-only')
+        assert page.locator('#nux-plan-copy').is_disabled()
+        assert page.locator('#nux-plan-pin').is_disabled()
+        go('/my-nexus/#saved-viewing-setups')
+        page.locator('.nux-saved-item button').click()
+        assert page.locator('.nux-saved-item').count()==0
+        go('/watch-planner/?route=doomsday-quick&setup=1&hours=999&sessions=0')
+        assert 1<=float(page.locator('#n5-hours').input_value())<=24
+        assert 1<=int(page.locator('#n5-days').input_value())<=30
+        page.locator('#n38-reset').click()
+        assert page.locator('#n5-hours').input_value()=='4'
+    test('O6B reusable viewing setup and private saved plans',o6_saved_setups)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
