@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "85ce4cf621c8ea91be750c12631d597eb97af8ab",
+  "previous_deployment": 49368302939,
+  "scope": "P4: derived lifetime badge collection and opt-in aggregate share text/1080x1080 PNG in existing My Nexus Activity. Links from overview, Daily Nexus and Wrapped; privacy and cache updates.",
+  "badges": {
+    "viewing": 6,
+    "completion": 5,
+    "learning": 3,
+    "total": 14
+  },
+  "catalogue_group_matches_including_unreleased": [
+    {
+      "id": "infinity-saga",
+      "total": 23
+    },
+    {
+      "id": "multiverse-saga",
+      "total": 47
+    },
+    {
+      "id": "x-men",
+      "total": 13
+    },
+    {
+      "id": "fantastic-four",
+      "total": 5
+    },
+    {
+      "id": "spider-man",
+      "total": 18
+    }
+  ],
+  "limitations": "Completion is a current released catalogue snapshot, not an exhaustive franchise claim or permanent achievement. Undoing watched marks or future catalogue growth can change badge status. Learning badges use existing local stats, including short perfect rounds. No new personal-data storage or network requests. Test/deployment pending."
+}

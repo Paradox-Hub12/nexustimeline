@@ -366,6 +366,33 @@ with sync_playwright() as pw:
         finally:
             page.evaluate("([keys,vals])=>keys.forEach((k,i)=>vals[i]===null?localStorage.removeItem(k):localStorage.setItem(k,vals[i]))",[keys,original])
     test('P3 daily archive rotation and missed-question review',p3_daily_discovery_and_review)
+    def p4_achievements():
+        go('/my-nexus/activity/')
+        keys=['nexus-v3-watch-v1','nexus-v4-trivia-v1','nexus-v8-practice-v1']
+        original=page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",keys)
+        try:
+            page.evaluate("""()=>{const watched=window.NEXUS_CATALOG.filter(x=>x.group==='MCU'&&x.phase<=3).map(x=>x.path);localStorage.setItem('nexus-v3-watch-v1',JSON.stringify({watched,saved:[],episodes:{}}));localStorage.setItem('nexus-v8-practice-v1',JSON.stringify({rounds:5,correct:25,answered:25,perfect:3}));const daily={};for(let i=1;i<=5;i++)daily['2026-01-0'+i]={question:0,choice:window.NEXUS_DAILY.questions[0][2]};localStorage.setItem('nexus-v4-trivia-v1',JSON.stringify(daily))}""")
+            page.reload(wait_until='load')
+            panel=page.locator('#achievements')
+            assert panel.locator('[data-badge]').count()==14
+            for badge in ('first','five','ten','infinity-saga','daily-five','practice-five','perfect-three'):
+                assert panel.locator('[data-badge="'+badge+'"]').get_attribute('data-earned')=='true',badge
+            assert panel.locator('[data-badge="hundred"]').get_attribute('data-earned')=='false'
+            panel.locator('#nux-badge-select').select_option('infinity-saga')
+            assert 'Infinity Saga' in panel.locator('#nux-badge-text').input_value()
+            assert 'movies/' not in panel.locator('#nux-badge-text').input_value()
+            with page.expect_download(timeout=10000) as dl:
+                panel.locator('#nux-badge-download').click()
+            assert dl.value.suggested_filename=='nexus-badge-infinity-saga.png'
+            dl.value.save_as(str(OUT/'p4-infinity-saga.png'))
+            panel.screenshot(path=str(OUT/'p4-achievements.png'))
+            page.evaluate("localStorage.setItem('nexus-v3-watch-v1',JSON.stringify({watched:[],saved:[],episodes:{}}));localStorage.removeItem('nexus-v4-trivia-v1');localStorage.removeItem('nexus-v8-practice-v1')")
+            page.reload(wait_until='load')
+            assert panel.locator('[data-earned="true"]').count()==0
+            assert panel.locator('#nux-badge-download').is_disabled()
+        finally:
+            page.evaluate("([keys,vals])=>keys.forEach((k,i)=>vals[i]===null?localStorage.removeItem(k):localStorage.setItem(k,vals[i]))",[keys,original])
+    test('P4 earned badge calculation, empty state and PNG sharing',p4_achievements)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

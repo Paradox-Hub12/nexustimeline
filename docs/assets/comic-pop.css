@@ -344,3 +344,23 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 .nux-daily-dossier{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:750}
 #n8-review-status{margin-top:12px}
 @media(max-width:600px){.nux-daily-controls strong{order:-1;flex-basis:100%;text-align:left}.nux-daily-controls .btn{flex:1 1 auto}}
+
+/* P4: earned badges and share-card controls. */
+.nux-badge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px;margin:12px 0 20px}
+.nux-badge{display:flex;gap:12px;align-items:flex-start;min-width:0;padding:12px;border:1.5px solid #171721;background:#fff7df}
+.nux-badge[data-earned="true"]{border-width:2px;background:#fffdf4}
+.nux-badge-symbol{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;background:var(--badge-color,#ffdf72);border:2px solid #171721;font-size:24px;font-weight:900;color:#171721}
+.nux-badge[data-earned="false"] .nux-badge-symbol{background:#eee8db;color:#49434a}
+.nux-badge-info{flex:1;min-width:0}
+.nux-badge-info h4{font-size:18px;margin:4px 0 6px;line-height:1.2;overflow-wrap:anywhere}
+.nux-badge-info p{font-size:13px;line-height:1.45;margin:3px 0}
+.nux-badge-state{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.nux-badge[data-earned="true"] .nux-badge-state{color:#145a45}
+.nux-badge-info progress{width:100%;height:9px;accent-color:#16775b}
+.nux-badge-count{font-variant-numeric:tabular-nums;font-weight:700}
+.nux-badge-share{border-top:2px solid #171721;padding-top:12px}
+.nux-badge-share label{display:flex;flex-direction:column;gap:5px;font-weight:700;max-width:360px}
+.nux-badge-share select,.nux-badge-share textarea{width:100%;min-height:44px;border:1.5px solid #171721;padding:9px;background:#fff7df;color:#171721;font:inherit}
+.nux-badge-share textarea{margin:12px 0;resize:vertical}
+.nux-badge-share .btn{min-height:44px}
+@media(max-width:600px){.nux-badge-grid{grid-template-columns:1fr}.nux-badge-share .btn{flex:1 1 auto}}
