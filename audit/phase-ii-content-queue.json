@@ -24,16 +24,16 @@
       "path": "movies/blade-ii/",
       "title": "Blade II",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 4,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "synopsis_context_added; dossier extraction pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "street_and_legacy"
     },
     {
       "path": "movies/blade-trinity/",
       "title": "Blade: Trinity",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "street_and_legacy"
@@ -42,9 +42,9 @@
       "path": "movies/blade/",
       "title": "Blade",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 3,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "synopsis_context_added; dossier extraction pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "street_and_legacy"
     },
     {
@@ -105,7 +105,7 @@
       "path": "movies/ghost-rider-spirit-of-vengeance/",
       "title": "Ghost Rider: Spirit of Vengeance",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "pending",
       "priority_lane": "remaining"
@@ -114,9 +114,9 @@
       "path": "movies/ghost-rider/",
       "title": "Ghost Rider",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 3,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "remaining"
     },
     {
@@ -213,7 +213,7 @@
       "path": "movies/spider-man-into-the-spider-verse/",
       "title": "Spider-Man: Into the Spider-Verse",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "pending",
       "priority_lane": "cross_universe"
@@ -330,9 +330,9 @@
       "path": "shows/jessica-jones/",
       "title": "Jessica Jones",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 4,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "street_and_legacy"
     },
     {
@@ -348,9 +348,9 @@
       "path": "shows/luke-cage/",
       "title": "Luke Cage",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 3,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "street_and_legacy"
     },
     {
@@ -411,7 +411,7 @@
       "path": "shows/the-punisher/",
       "title": "The Punisher",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "pending",
       "priority_lane": "street_and_legacy"
@@ -654,9 +654,9 @@
       "path": "movies/spider-man-across-the-spider-verse/",
       "title": "Spider-Man: Across the Spider-Verse",
       "priority": "normal",
-      "registered_dossier_count": 2,
+      "registered_dossier_count": 6,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "cross_universe"
     },
     {
@@ -905,5 +905,13 @@
       ],
       "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
     }
-  ]
+  ],
+  "current": {
+    "total": 132,
+    "withRegisteredDossiers": 88,
+    "zero": 44,
+    "thin": 27,
+    "links": 479,
+    "unresolved": 0
+  }
 }

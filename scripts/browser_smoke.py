@@ -174,8 +174,10 @@ with sync_playwright() as pw:
         page.locator('.archive-search input').fill('tva')
         page.locator('.archive-search select').select_option('Encyclopedia')
         assert page.locator('.archive-search .search-results a').first.get_attribute('href').endswith('/encyclopedia/time-variance-authority/'), 'TVA alias rank'
+        page.locator('.archive-search input').focus()
         page.keyboard.press('Escape')
-        assert not page.locator('.archive-search').is_visible(), 'Search dialog closes'
+        page.locator('.archive-search').wait_for(state='hidden',timeout=5000)
+        assert not page.locator('.archive-search').evaluate('(d) => d.open'), 'Search dialog closes'
     test('M39 alias, typo tolerance, filters and keyboard dismissal',nexus_search)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())

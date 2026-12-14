@@ -2244,6 +2244,239 @@
       "id": "shows/x-men-97/",
       "name": "X-Men '97",
       "type": "shows"
+    },
+    {
+      "id": "characters/jessica-jones/",
+      "name": "Jessica Jones",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "shows/jessica-jones/",
+      "name": "Jessica Jones",
+      "type": "shows"
+    },
+    {
+      "id": "characters/kilgrave/",
+      "name": "Kilgrave",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/luke-cage/",
+      "name": "Luke Cage",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "encyclopedia/alias-investigations/",
+      "name": "Alias Investigations",
+      "type": "encyclopedia",
+      "category": "Organisation",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "shows/luke-cage/",
+      "name": "Luke Cage",
+      "type": "shows"
+    },
+    {
+      "id": "characters/cottonmouth/",
+      "name": "Cornell Stokes · Cottonmouth",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/iron-fist-danny-rand/",
+      "name": "Danny Rand · Iron Fist",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "encyclopedia/kun-lun/",
+      "name": "K’un-Lun",
+      "type": "encyclopedia",
+      "category": "Location",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "encyclopedia/harlems-paradise/",
+      "name": "Harlem’s Paradise",
+      "type": "encyclopedia",
+      "category": "Location",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/foggy-nelson/",
+      "name": "Foggy Nelson",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/daredevil/",
+      "name": "Matt Murdock",
+      "type": "characters"
+    },
+    {
+      "id": "characters/karen-page/",
+      "name": "Karen Page",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "shows/the-punisher/",
+      "name": "The Punisher",
+      "type": "shows"
+    },
+    {
+      "id": "characters/punisher/",
+      "name": "Frank Castle",
+      "type": "characters"
+    },
+    {
+      "id": "characters/bullseye-dex/",
+      "name": "Benjamin ‘Dex’ Poindexter · Bullseye",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/kingpin/",
+      "name": "Wilson Fisk",
+      "type": "characters"
+    },
+    {
+      "id": "characters/billy-russo/",
+      "name": "Billy Russo",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Defenders-era television"
+    },
+    {
+      "id": "characters/abraham-whistler/",
+      "name": "Abraham Whistler",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "movies/blade/",
+      "name": "Blade (1998)",
+      "type": "movies"
+    },
+    {
+      "id": "movies/blade-ii/",
+      "name": "Blade II (2002)",
+      "type": "movies"
+    },
+    {
+      "id": "movies/blade-trinity/",
+      "name": "Blade: Trinity (2004)",
+      "type": "movies"
+    },
+    {
+      "id": "characters/blade/",
+      "name": "Eric Brooks",
+      "type": "characters"
+    },
+    {
+      "id": "characters/deacon-frost/",
+      "name": "Deacon Frost",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "encyclopedia/blade-vampires/",
+      "name": "Vampires · Blade film continuity",
+      "type": "encyclopedia",
+      "category": "Species",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "characters/jared-nomak/",
+      "name": "Jared Nomak",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "encyclopedia/reapers/",
+      "name": "Reapers",
+      "type": "encyclopedia",
+      "category": "Species",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "characters/ghost-rider-johnny-blaze/",
+      "name": "Johnny Blaze · Ghost Rider",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony Ghost Rider films"
+    },
+    {
+      "id": "movies/ghost-rider/",
+      "name": "Ghost Rider",
+      "type": "movies"
+    },
+    {
+      "id": "movies/ghost-rider-spirit-of-vengeance/",
+      "name": "Ghost Rider: Spirit of Vengeance",
+      "type": "movies"
+    },
+    {
+      "id": "characters/blackheart/",
+      "name": "Blackheart",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony Ghost Rider films"
+    },
+    {
+      "id": "encyclopedia/spirit-of-vengeance/",
+      "name": "Spirit of Vengeance · Ghost Rider films",
+      "type": "encyclopedia",
+      "category": "Ability",
+      "continuity": "Sony Ghost Rider films"
+    },
+    {
+      "id": "characters/miles-morales-animated/",
+      "name": "Miles Morales · Spider-Man",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse"
+    },
+    {
+      "id": "movies/spider-man-into-the-spider-verse/",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "type": "movies"
+    },
+    {
+      "id": "characters/spider-gwen-animated/",
+      "name": "Gwen Stacy · Spider-Woman",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse"
+    },
+    {
+      "id": "characters/spider-man-2099/",
+      "name": "Miguel O’Hara · Spider-Man 2099",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse"
+    },
+    {
+      "id": "characters/spot-animated/",
+      "name": "The Spot",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse"
     }
   ],
   "edges": [
@@ -9677,6 +9910,742 @@
       "kind": "screen_context",
       "source_registers": [
         "audit/encyclopedia-batch-09.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "shows/jessica-jones/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "shows/the-defenders/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "characters/kilgrave/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "characters/luke-cage/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "encyclopedia/defenders/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jessica-jones/",
+      "to": "encyclopedia/alias-investigations/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "shows/jessica-jones/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "shows/luke-cage/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "shows/the-defenders/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "characters/jessica-jones/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "characters/cottonmouth/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/luke-cage/",
+      "to": "encyclopedia/defenders/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "shows/iron-fist/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "shows/the-defenders/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "encyclopedia/rand-enterprises/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "encyclopedia/the-hand/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "encyclopedia/defenders/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/iron-fist-danny-rand/",
+      "to": "encyclopedia/kun-lun/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/kilgrave/",
+      "to": "shows/jessica-jones/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/kilgrave/",
+      "to": "characters/jessica-jones/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/kilgrave/",
+      "to": "encyclopedia/alias-investigations/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/cottonmouth/",
+      "to": "shows/luke-cage/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/cottonmouth/",
+      "to": "characters/luke-cage/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/cottonmouth/",
+      "to": "encyclopedia/harlems-paradise/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/foggy-nelson/",
+      "to": "shows/daredevil/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/foggy-nelson/",
+      "to": "characters/daredevil/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/foggy-nelson/",
+      "to": "characters/karen-page/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/karen-page/",
+      "to": "shows/daredevil/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/karen-page/",
+      "to": "shows/the-punisher/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/karen-page/",
+      "to": "characters/daredevil/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/karen-page/",
+      "to": "characters/foggy-nelson/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/karen-page/",
+      "to": "characters/punisher/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/bullseye-dex/",
+      "to": "shows/daredevil/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/bullseye-dex/",
+      "to": "characters/kingpin/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/bullseye-dex/",
+      "to": "characters/daredevil/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/billy-russo/",
+      "to": "shows/the-punisher/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/billy-russo/",
+      "to": "characters/punisher/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/abraham-whistler/",
+      "to": "movies/blade/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/abraham-whistler/",
+      "to": "movies/blade-ii/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/abraham-whistler/",
+      "to": "movies/blade-trinity/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/abraham-whistler/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/abraham-whistler/",
+      "to": "characters/deacon-frost/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/deacon-frost/",
+      "to": "movies/blade/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/deacon-frost/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/deacon-frost/",
+      "to": "encyclopedia/blade-vampires/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jared-nomak/",
+      "to": "movies/blade-ii/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jared-nomak/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/jared-nomak/",
+      "to": "encyclopedia/reapers/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/ghost-rider-johnny-blaze/",
+      "to": "movies/ghost-rider/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/ghost-rider-johnny-blaze/",
+      "to": "movies/ghost-rider-spirit-of-vengeance/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/ghost-rider-johnny-blaze/",
+      "to": "characters/blackheart/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/ghost-rider-johnny-blaze/",
+      "to": "encyclopedia/spirit-of-vengeance/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/blackheart/",
+      "to": "movies/ghost-rider/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/blackheart/",
+      "to": "characters/ghost-rider-johnny-blaze/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/miles-morales-animated/",
+      "to": "movies/spider-man-into-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/miles-morales-animated/",
+      "to": "movies/spider-man-across-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/miles-morales-animated/",
+      "to": "characters/spider-gwen-animated/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/miles-morales-animated/",
+      "to": "characters/spider-man-2099/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/miles-morales-animated/",
+      "to": "encyclopedia/spider-society/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-gwen-animated/",
+      "to": "movies/spider-man-into-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-gwen-animated/",
+      "to": "movies/spider-man-across-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-gwen-animated/",
+      "to": "characters/miles-morales-animated/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-gwen-animated/",
+      "to": "encyclopedia/spider-society/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-2099/",
+      "to": "movies/spider-man-across-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-2099/",
+      "to": "characters/miles-morales-animated/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-2099/",
+      "to": "encyclopedia/spider-society/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-2099/",
+      "to": "encyclopedia/canon-events/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spot-animated/",
+      "to": "movies/spider-man-across-the-spider-verse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spot-animated/",
+      "to": "characters/miles-morales-animated/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "characters/spot-animated/",
+      "to": "encyclopedia/spider-society/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alias-investigations/",
+      "to": "shows/jessica-jones/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alias-investigations/",
+      "to": "characters/jessica-jones/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alias-investigations/",
+      "to": "characters/kilgrave/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/harlems-paradise/",
+      "to": "shows/luke-cage/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/harlems-paradise/",
+      "to": "characters/luke-cage/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/harlems-paradise/",
+      "to": "characters/cottonmouth/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/kun-lun/",
+      "to": "shows/iron-fist/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/kun-lun/",
+      "to": "characters/iron-fist-danny-rand/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/kun-lun/",
+      "to": "encyclopedia/the-hand/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "movies/blade/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "movies/blade-ii/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "movies/blade-trinity/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "characters/deacon-frost/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/blade-vampires/",
+      "to": "encyclopedia/reapers/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reapers/",
+      "to": "movies/blade-ii/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reapers/",
+      "to": "characters/jared-nomak/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reapers/",
+      "to": "encyclopedia/blade-vampires/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/spirit-of-vengeance/",
+      "to": "movies/ghost-rider/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/spirit-of-vengeance/",
+      "to": "movies/ghost-rider-spirit-of-vengeance/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/spirit-of-vengeance/",
+      "to": "characters/ghost-rider-johnny-blaze/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/spirit-of-vengeance/",
+      "to": "characters/blackheart/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-k.json"
       ]
     }
   ]

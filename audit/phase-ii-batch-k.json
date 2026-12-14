@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "ce9d5c5a9f6dba7a6224b0511883f365a617fdc9",
+  "scope": "Selected synopsis and credit references; not exhaustive canon verification",
+  "records": [
+    {
+      "id": "characters/jessica-jones/",
+      "name": "Jessica Jones",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/jessica-jones/",
+        "shows/the-defenders/"
+      ],
+      "related": [
+        "characters/kilgrave/",
+        "characters/luke-cage/",
+        "encyclopedia/defenders/",
+        "encyclopedia/alias-investigations/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jessica_Jones_season_1",
+        "https://www.disneyplus.com/en-sa/browse/entity-61687bed-4a66-4657-9252-df80ca1d1fbc",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/"
+      ],
+      "actor": "Krysten Ritter"
+    },
+    {
+      "id": "characters/luke-cage/",
+      "name": "Luke Cage",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/jessica-jones/",
+        "shows/luke-cage/",
+        "shows/the-defenders/"
+      ],
+      "related": [
+        "characters/jessica-jones/",
+        "characters/cottonmouth/",
+        "encyclopedia/defenders/"
+      ],
+      "sources": [
+        "https://www.disneyplus.com/en-sa/browse/entity-61687bed-4a66-4657-9252-df80ca1d1fbc",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/",
+        "https://www.geektown.co.uk/2022/03/01/daredevil-jessica-jones-luke-cage-iron-fist-the-defenders-the-punisher-coming-to-disney-from-march/"
+      ],
+      "actor": "Mike Colter"
+    },
+    {
+      "id": "characters/iron-fist-danny-rand/",
+      "name": "Danny Rand · Iron Fist",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/iron-fist/",
+        "shows/the-defenders/"
+      ],
+      "related": [
+        "encyclopedia/rand-enterprises/",
+        "encyclopedia/the-hand/",
+        "encyclopedia/defenders/",
+        "encyclopedia/kun-lun/"
+      ],
+      "sources": [
+        "https://www.disneyplus.com/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0",
+        "https://www.disneyplus.com/en-sa/browse/entity-61687bed-4a66-4657-9252-df80ca1d1fbc",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/"
+      ],
+      "actor": "Finn Jones"
+    },
+    {
+      "id": "characters/kilgrave/",
+      "name": "Kilgrave",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/jessica-jones/"
+      ],
+      "related": [
+        "characters/jessica-jones/",
+        "encyclopedia/alias-investigations/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jessica_Jones_season_1",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/"
+      ],
+      "actor": "David Tennant"
+    },
+    {
+      "id": "characters/cottonmouth/",
+      "name": "Cornell Stokes · Cottonmouth",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/luke-cage/"
+      ],
+      "related": [
+        "characters/luke-cage/",
+        "encyclopedia/harlems-paradise/"
+      ],
+      "sources": [
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/",
+        "https://www.geektown.co.uk/2022/03/01/daredevil-jessica-jones-luke-cage-iron-fist-the-defenders-the-punisher-coming-to-disney-from-march/"
+      ],
+      "actor": "Mahershala Ali"
+    },
+    {
+      "id": "characters/foggy-nelson/",
+      "name": "Foggy Nelson",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/daredevil/"
+      ],
+      "related": [
+        "characters/daredevil/",
+        "characters/karen-page/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daredevil_season_3"
+      ],
+      "actor": "Elden Henson"
+    },
+    {
+      "id": "characters/karen-page/",
+      "name": "Karen Page",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/daredevil/",
+        "shows/the-punisher/"
+      ],
+      "related": [
+        "characters/daredevil/",
+        "characters/foggy-nelson/",
+        "characters/punisher/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daredevil_season_3",
+        "https://www.rottentomatoes.com/tv/marvels_the_punisher/s01/cast-and-crew"
+      ],
+      "actor": "Deborah Ann Woll"
+    },
+    {
+      "id": "characters/bullseye-dex/",
+      "name": "Benjamin ‘Dex’ Poindexter · Bullseye",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/daredevil/"
+      ],
+      "related": [
+        "characters/kingpin/",
+        "characters/daredevil/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daredevil_season_3"
+      ],
+      "actor": "Wilson Bethel"
+    },
+    {
+      "id": "characters/billy-russo/",
+      "name": "Billy Russo",
+      "category": "Character",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/the-punisher/"
+      ],
+      "related": [
+        "characters/punisher/"
+      ],
+      "sources": [
+        "https://www.rottentomatoes.com/tv/marvels_the_punisher/s01/cast-and-crew"
+      ],
+      "actor": "Ben Barnes"
+    },
+    {
+      "id": "characters/abraham-whistler/",
+      "name": "Abraham Whistler",
+      "category": "Character",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade/",
+        "movies/blade-ii/",
+        "movies/blade-trinity/"
+      ],
+      "related": [
+        "characters/blade/",
+        "characters/deacon-frost/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_%281998_film%29",
+        "https://en.wikipedia.org/wiki/Blade_II",
+        "https://en.wikipedia.org/wiki/Blade%3A_Trinity"
+      ],
+      "actor": "Kris Kristofferson"
+    },
+    {
+      "id": "characters/deacon-frost/",
+      "name": "Deacon Frost",
+      "category": "Character",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade/"
+      ],
+      "related": [
+        "characters/blade/",
+        "encyclopedia/blade-vampires/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_%281998_film%29"
+      ],
+      "actor": "Stephen Dorff"
+    },
+    {
+      "id": "characters/jared-nomak/",
+      "name": "Jared Nomak",
+      "category": "Character",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade-ii/"
+      ],
+      "related": [
+        "characters/blade/",
+        "encyclopedia/reapers/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_II"
+      ],
+      "actor": "Luke Goss"
+    },
+    {
+      "id": "characters/ghost-rider-johnny-blaze/",
+      "name": "Johnny Blaze · Ghost Rider",
+      "category": "Character",
+      "continuity": "Sony Ghost Rider films",
+      "screen": [
+        "movies/ghost-rider/",
+        "movies/ghost-rider-spirit-of-vengeance/"
+      ],
+      "related": [
+        "characters/blackheart/",
+        "encyclopedia/spirit-of-vengeance/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/ghostrider",
+        "https://www.rottentomatoes.com/m/ghost_rider_spirit_of_vengeance"
+      ],
+      "actor": "Nicolas Cage"
+    },
+    {
+      "id": "characters/blackheart/",
+      "name": "Blackheart",
+      "category": "Character",
+      "continuity": "Sony Ghost Rider films",
+      "screen": [
+        "movies/ghost-rider/"
+      ],
+      "related": [
+        "characters/ghost-rider-johnny-blaze/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/ghostrider"
+      ],
+      "actor": "Wes Bentley"
+    },
+    {
+      "id": "characters/miles-morales-animated/",
+      "name": "Miles Morales · Spider-Man",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse",
+      "screen": [
+        "movies/spider-man-into-the-spider-verse/",
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "related": [
+        "characters/spider-gwen-animated/",
+        "characters/spider-man-2099/",
+        "encyclopedia/spider-society/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+        "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+      ],
+      "actor": "Shameik Moore (voice)"
+    },
+    {
+      "id": "characters/spider-gwen-animated/",
+      "name": "Gwen Stacy · Spider-Woman",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse",
+      "screen": [
+        "movies/spider-man-into-the-spider-verse/",
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "related": [
+        "characters/miles-morales-animated/",
+        "encyclopedia/spider-society/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+        "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+      ],
+      "actor": "Hailee Steinfeld (voice)"
+    },
+    {
+      "id": "characters/spider-man-2099/",
+      "name": "Miguel O’Hara · Spider-Man 2099",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse",
+      "screen": [
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "related": [
+        "characters/miles-morales-animated/",
+        "encyclopedia/spider-society/",
+        "encyclopedia/canon-events/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+      ],
+      "actor": "Oscar Isaac (voice)"
+    },
+    {
+      "id": "characters/spot-animated/",
+      "name": "The Spot",
+      "category": "Character",
+      "continuity": "Sony animated Spider-Verse",
+      "screen": [
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "related": [
+        "characters/miles-morales-animated/",
+        "encyclopedia/spider-society/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+      ],
+      "actor": "Jason Schwartzman (voice)"
+    },
+    {
+      "id": "encyclopedia/alias-investigations/",
+      "name": "Alias Investigations",
+      "category": "Organisation",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/jessica-jones/"
+      ],
+      "related": [
+        "characters/jessica-jones/",
+        "characters/kilgrave/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jessica_Jones_season_1",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/"
+      ]
+    },
+    {
+      "id": "encyclopedia/harlems-paradise/",
+      "name": "Harlem’s Paradise",
+      "category": "Location",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/luke-cage/"
+      ],
+      "related": [
+        "characters/luke-cage/",
+        "characters/cottonmouth/"
+      ],
+      "sources": [
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/",
+        "https://www.geektown.co.uk/2022/03/01/daredevil-jessica-jones-luke-cage-iron-fist-the-defenders-the-punisher-coming-to-disney-from-march/"
+      ]
+    },
+    {
+      "id": "encyclopedia/kun-lun/",
+      "name": "K’un-Lun",
+      "category": "Location",
+      "continuity": "Defenders-era television",
+      "screen": [
+        "shows/iron-fist/"
+      ],
+      "related": [
+        "characters/iron-fist-danny-rand/",
+        "encyclopedia/the-hand/"
+      ],
+      "sources": [
+        "https://www.disneyplus.com/browse/entity-d251acf8-4a1a-48d1-b3b7-d9513afeaac0",
+        "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/"
+      ]
+    },
+    {
+      "id": "encyclopedia/blade-vampires/",
+      "name": "Vampires · Blade film continuity",
+      "category": "Species",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade/",
+        "movies/blade-ii/",
+        "movies/blade-trinity/"
+      ],
+      "related": [
+        "characters/blade/",
+        "characters/deacon-frost/",
+        "encyclopedia/reapers/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_%281998_film%29",
+        "https://en.wikipedia.org/wiki/Blade_II",
+        "https://en.wikipedia.org/wiki/Blade%3A_Trinity"
+      ]
+    },
+    {
+      "id": "encyclopedia/reapers/",
+      "name": "Reapers",
+      "category": "Species",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade-ii/"
+      ],
+      "related": [
+        "characters/jared-nomak/",
+        "encyclopedia/blade-vampires/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_II"
+      ]
+    },
+    {
+      "id": "encyclopedia/spirit-of-vengeance/",
+      "name": "Spirit of Vengeance · Ghost Rider films",
+      "category": "Ability",
+      "continuity": "Sony Ghost Rider films",
+      "screen": [
+        "movies/ghost-rider/",
+        "movies/ghost-rider-spirit-of-vengeance/"
+      ],
+      "related": [
+        "characters/ghost-rider-johnny-blaze/",
+        "characters/blackheart/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/ghostrider",
+        "https://www.rottentomatoes.com/m/ghost_rider_spirit_of_vengeance"
+      ]
+    }
+  ],
+  "coverage_before": {
+    "total": 132,
+    "withRegisteredDossiers": 79,
+    "zero": 53,
+    "thin": 24,
+    "links": 442,
+    "unresolved": 0
+  },
+  "coverage_after": {
+    "total": 132,
+    "withRegisteredDossiers": 88,
+    "zero": 44,
+    "thin": 27,
+    "links": 479,
+    "unresolved": 0
+  },
+  "graph_before": {
+    "nodes": 366,
+    "edges": 929
+  },
+  "graph_after": {
+    "nodes": 403,
+    "edges": 1021
+  },
+  "qa_followup": {
+    "previous_run": 49341723571,
+    "desktop": 588,
+    "mobile": 588,
+    "route_issues": 0,
+    "interactions_passed": 15,
+    "interactions_total": 16,
+    "remaining": "Search dialog Escape dismissal",
+    "change": "Explicit Escape handler for search input and non-select focus; regression test explicitly focuses the input and waits for dialog closure. Native select Escape remains native.",
+    "status": "Rerun required; mandatory gate retained."
+  },
+  "title_backlinks": {
+    "pages": 11,
+    "links": 33
+  }
+}

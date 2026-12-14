@@ -37,3 +37,7 @@ M39 intelligent search and technical QA: shared alias-aware ranking, bounded spe
 ## Phase II / Batch J — 14 December 2026
 
 Quality gate, CSS-independent interaction assertions, and first content-depth pass on 11 existing legacy films. New Phase II queue and growth plan distinguish synopsis improvements from structural dossier coverage. Next: verify browser gate and deepen underrepresented title/entity coverage.
+
+## Phase II K — 14 December 2026
+
+18 new character profiles, 6 concept dossiers, updated catalog coverage and graph. Full factual audit and browser gate pending.
