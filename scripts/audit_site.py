@@ -210,6 +210,41 @@ print('O2 CRAWL GRAPH',json.dumps({'reachable':crawl_report['reachable_from_home
 seo_summary={'html_pages':len(pages),'public_self_canonical_pages':len(expected_urls),'sitemap_entries':len(sitemap_urls),'excluded_routes':sorted(excluded),'issues':seo_issues,'social_title_description_variants':social_variants,'scope':'Source-level checks only; actual Google index, traffic and rich results not verified.'}
 (OUT/'seo-audit.json').write_text(json.dumps(seo_summary,indent=2),encoding='utf-8')
 print('O1 SEO AUDIT',json.dumps(seo_summary))
+
+# O3: static resource budget. Raw and gzip estimates are not measured network transfer or Core Web Vitals.
+import gzip
+asset_sizes={}
+def asset_size(p):
+    if p not in asset_sizes:
+        b=p.read_bytes()
+        asset_sizes[p]=(len(b),len(gzip.compress(b,compresslevel=6)))
+    return asset_sizes[p]
+resource_rows=[]
+for p in sorted(public):
+    raw=p.read_text(encoding='utf-8')
+    css=[]
+    js=[]
+    external=set()
+    image_tags=re.findall(r'<img\b[^>]*>',raw,re.I)
+    for tag,k,u,_ in pages[p].refs:
+        if (tag,k) not in (('link','href'),('script','src')):continue
+        try:dest=resolve(p,u)
+        except ValueError:continue
+        if not dest:
+            host=urlsplit(u).netloc
+            if host:external.add(host)
+            continue
+        f=dest[0]
+        if not f.is_file():continue
+        if tag=='link' and f.suffix=='.css':css.append(f)
+        if tag=='script' and f.suffix=='.js':js.append(f)
+    unique=set(css+js)
+    row={'page':route(p),'html_bytes':p.stat().st_size,'local_css_files':len(set(css)),'local_js_files':len(set(js)),'css_bytes':sum(asset_size(f)[0] for f in set(css)),'js_bytes':sum(asset_size(f)[0] for f in set(js)),'asset_gzip_estimate_bytes':sum(asset_size(f)[1] for f in unique),'external_link_script_hosts':sorted(external),'img_elements':len(image_tags),'lazy_images':sum(bool(re.search(r'\bloading=["\x27]lazy["\x27]',s,re.I)) for s in image_tags),'duplicate_css_or_js_refs':len(css)+len(js)-len(unique)}
+    resource_rows.append(row)
+resource_report={'scope':'Source-level public-page asset inventory; excludes dynamic fetches, network behavior, external font bytes, image transfer, and runtime/field performance. Gzip estimates are not observed transfer sizes.','public_pages':len(resource_rows),'pages_with_duplicate_asset_refs':sum(r['duplicate_css_or_js_refs']>0 for r in resource_rows),'homepage':next((r for r in resource_rows if r['page']=='/'),{}),'largest_css_js_pages':sorted(resource_rows,key=lambda r:r['css_bytes']+r['js_bytes'],reverse=True)[:20],'pages':resource_rows}
+(OUT/'seo-resource-budget.json').write_text(json.dumps(resource_report,indent=2),encoding='utf-8')
+print('O3 RESOURCE BUDGET',json.dumps({k:v for k,v in resource_report.items() if k not in ('pages','largest_css_js_pages')}))
+print('O3 LOW INBOUND PAGES',json.dumps(crawl_report['few_inbound_links']))
 def writecsv(name,rows,fields):
     with (OUT/name).open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)

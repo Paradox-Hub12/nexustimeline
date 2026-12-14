@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "5f116082b7b5adc76c69bc89959a405f0a8691d2",
+  "baseline": {
+    "run": 49357740353,
+    "public": 624,
+    "reachable": 624,
+    "orphaned": 0,
+    "depth": {
+      "0": 1,
+      "1": 55,
+      "2": 410,
+      "3": 158
+    },
+    "duplicate_description_groups": 0,
+    "weak_inbound": 17,
+    "interaction_checks": 20
+  },
+  "added_links": [
+    {
+      "from": "/movies/captain-america-the-first-avenger/",
+      "to": "/characters/abraham-erskine/",
+      "anchor": "Abraham Erskine"
+    },
+    {
+      "from": "/movies/captain-america-the-first-avenger/",
+      "to": "/characters/howard-stark/",
+      "anchor": "Howard Stark"
+    },
+    {
+      "from": "/movies/iron-man/",
+      "to": "/characters/ho-yinsen/",
+      "anchor": "Ho Yinsen"
+    },
+    {
+      "from": "/movies/x2-x-men-united/",
+      "to": "/characters/cyclops/",
+      "anchor": "Cyclops"
+    },
+    {
+      "from": "/movies/x2-x-men-united/",
+      "to": "/characters/nightcrawler/",
+      "anchor": "Nightcrawler"
+    },
+    {
+      "from": "/movies/deadpool/",
+      "to": "/characters/colossus/",
+      "anchor": "Colossus"
+    },
+    {
+      "from": "/movies/captain-america-brave-new-world/",
+      "to": "/characters/isaiah-bradley/",
+      "anchor": "Isaiah Bradley"
+    },
+    {
+      "from": "/shows/moon-knight/",
+      "to": "/characters/layla-el-faouly/",
+      "anchor": "Layla El-Faouly"
+    },
+    {
+      "from": "/movies/doctor-strange-in-the-multiverse-of-madness/",
+      "to": "/encyclopedia/cross-universe-portals/",
+      "anchor": "America Chavez’s cross-universe portals"
+    },
+    {
+      "from": "/movies/the-incredible-hulk/",
+      "to": "/encyclopedia/gamma-enhancement/",
+      "anchor": "Gamma-associated enhancement"
+    },
+    {
+      "from": "/characters/invisible-woman/",
+      "to": "/encyclopedia/invisibility-force-fields/",
+      "anchor": "Invisibility and force fields"
+    },
+    {
+      "from": "/movies/the-marvels/",
+      "to": "/encyclopedia/light-power-entanglement/",
+      "anchor": "Light-power entanglement"
+    },
+    {
+      "from": "/shows/cloak-and-dagger/",
+      "to": "/encyclopedia/roxxon/",
+      "anchor": "Roxxon Corporation"
+    },
+    {
+      "from": "/movies/avengers-infinity-war/",
+      "to": "/encyclopedia/stark-nanotechnology/",
+      "anchor": "Stark nanotechnology"
+    },
+    {
+      "from": "/shows/agents-of-shield/",
+      "to": "/encyclopedia/terrigenesis/",
+      "anchor": "Terrigenesis"
+    },
+    {
+      "from": "/",
+      "to": "/search/",
+      "anchor": "Search the full Marvel archive"
+    },
+    {
+      "from": "/updates/",
+      "to": "/weekly-nexus/2026-12-12/",
+      "anchor": "Weekly Nexus: 6–12 December 2026"
+    }
+  ],
+  "homepage": {
+    "deferred_scripts": 8,
+    "lazy_below_fold_images": 3,
+    "hero_priority": "high",
+    "css_removal": "none; preserve cascade pending budget and browser evidence"
+  },
+  "performance_report": "seo-resource-budget.json (static estimates, not actual transfer or CWV)",
+  "sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+    "https://web.dev/articles/optimize-lcp",
+    "https://web.dev/learn/performance/optimize-resource-loading"
+  ],
+  "release_gate": "pending",
+  "expected_weak_inbound_after": "0 if all 17 additional source routes count; verify from next audit"
+}
