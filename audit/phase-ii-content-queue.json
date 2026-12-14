@@ -33,9 +33,9 @@
       "path": "movies/blade-trinity/",
       "title": "Blade: Trinity",
       "priority": "normal",
-      "registered_dossier_count": 2,
+      "registered_dossier_count": 5,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "synopsis_context_added; dossier extraction pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "street_and_legacy"
     },
     {
@@ -78,7 +78,7 @@
       "path": "movies/fantastic-four-2005/",
       "title": "Fantastic Four",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -87,16 +87,16 @@
       "path": "movies/fantastic-four-2015/",
       "title": "Fantastic Four",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 3,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "synopsis_context_added; dossier extraction pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "cross_universe"
     },
     {
       "path": "movies/fantastic-four-rise-of-the-silver-surfer/",
       "title": "Fantastic Four: Rise of the Silver Surfer",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 1,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -114,7 +114,7 @@
       "path": "movies/ghost-rider/",
       "title": "Ghost Rider",
       "priority": "normal",
-      "registered_dossier_count": 3,
+      "registered_dossier_count": 4,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "registered coverage improved; full audit pending",
       "priority_lane": "remaining"
@@ -186,7 +186,7 @@
       "path": "movies/spider-man-2/",
       "title": "Spider-Man 2",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -195,7 +195,7 @@
       "path": "movies/spider-man-3/",
       "title": "Spider-Man 3",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 1,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -231,9 +231,9 @@
       "path": "movies/the-new-mutants/",
       "title": "The New Mutants",
       "priority": "normal",
-      "registered_dossier_count": 0,
+      "registered_dossier_count": 5,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "remaining"
     },
     {
@@ -510,16 +510,16 @@
       "path": "movies/logan/",
       "title": "Logan",
       "priority": "normal",
-      "registered_dossier_count": 1,
+      "registered_dossier_count": 4,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "remaining"
     },
     {
       "path": "movies/spider-man/",
       "title": "Spider-Man",
       "priority": "normal",
-      "registered_dossier_count": 1,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -528,7 +528,7 @@
       "path": "movies/the-amazing-spider-man-2/",
       "title": "The Amazing Spider-Man 2",
       "priority": "normal",
-      "registered_dossier_count": 1,
+      "registered_dossier_count": 2,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
       "stage": "synopsis_context_added; dossier extraction pending",
       "priority_lane": "cross_universe"
@@ -537,9 +537,9 @@
       "path": "movies/the-amazing-spider-man/",
       "title": "The Amazing Spider-Man",
       "priority": "normal",
-      "registered_dossier_count": 1,
+      "registered_dossier_count": 3,
       "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
-      "stage": "synopsis_context_added; dossier extraction pending",
+      "stage": "registered coverage improved; full audit pending",
       "priority_lane": "cross_universe"
     },
     {
@@ -908,10 +908,10 @@
   ],
   "current": {
     "total": 132,
-    "withRegisteredDossiers": 88,
-    "zero": 44,
-    "thin": 27,
-    "links": 479,
+    "withRegisteredDossiers": 94,
+    "zero": 38,
+    "thin": 28,
+    "links": 521,
     "unresolved": 0
   }
 }

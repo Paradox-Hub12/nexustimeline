@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "a2a8f4cf1fd8d76553973a4a052f890c2b81d91e",
+  "scope": "Selected source extracts and screen synopsis review; not exhaustive canon verification",
+  "records": [
+    {
+      "id": "encyclopedia/mutant-registration-act/",
+      "name": "Mutant Registration Act",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men/"
+      ],
+      "related": [
+        "encyclopedia/mutants/",
+        "encyclopedia/x-men/",
+        "encyclopedia/brotherhood-of-mutants/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/"
+      ]
+    },
+    {
+      "id": "encyclopedia/liberty-island-crisis/",
+      "name": "Liberty Island crisis",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men/"
+      ],
+      "related": [
+        "encyclopedia/mutant-registration-act/",
+        "characters/rogue/",
+        "characters/magneto/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://reactormag.com/nifty-mutants-in-the-new-millennium-x-men/"
+      ]
+    },
+    {
+      "id": "encyclopedia/alkali-lake/",
+      "name": "Alkali Lake facility",
+      "category": "Locations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x2-x-men-united/"
+      ],
+      "related": [
+        "encyclopedia/weapon-x/",
+        "characters/wolverine/",
+        "encyclopedia/stryker-cerebro/"
+      ],
+      "sources": [
+        "https://reactormag.com/have-you-ever-tried-not-being-a-mutant-x2-x-men-united/",
+        "https://uncannyxmen.net/film-and-tv-shows/x2-x-men-united"
+      ]
+    },
+    {
+      "id": "encyclopedia/stryker-cerebro/",
+      "name": "Stryker’s Cerebro project",
+      "category": "Technology",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x2-x-men-united/"
+      ],
+      "related": [
+        "encyclopedia/cerebro/",
+        "encyclopedia/alkali-lake/",
+        "characters/professor-x/"
+      ],
+      "sources": [
+        "https://reactormag.com/have-you-ever-tried-not-being-a-mutant-x2-x-men-united/",
+        "https://uncannyxmen.net/film-and-tv-shows/x2-x-men-united"
+      ]
+    },
+    {
+      "id": "encyclopedia/hellfire-club/",
+      "name": "Hellfire Club",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-first-class/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "encyclopedia/brotherhood-of-mutants/",
+        "characters/sebastian-shaw/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_First_Class",
+        "https://centipedia.org/articles/x-men-first-class"
+      ]
+    },
+    {
+      "id": "encyclopedia/division-x/",
+      "name": "Division X",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-first-class/"
+      ],
+      "related": [
+        "encyclopedia/xaviers-school/",
+        "encyclopedia/hellfire-club/",
+        "encyclopedia/weapon-x/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_First_Class",
+        "https://en.wikipedia.org/wiki/Charles_Xavier_%28film_character%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/trask-industries/",
+      "name": "Trask Industries",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/sentinels/",
+        "encyclopedia/sentinel-dystopia/",
+        "characters/bolivar-trask/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://reactormag.com/past-is-prologue-x-men-days-of-future-past/"
+      ]
+    },
+    {
+      "id": "encyclopedia/consciousness-time-travel/",
+      "name": "Consciousness time travel",
+      "category": "Science & abilities",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "characters/kitty-pryde/",
+        "characters/wolverine/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/sentinel-dystopia/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://ew.com/movies/2019/06/06/x-men-timeline-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentinel-dystopia/",
+      "name": "Sentinel dystopia",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/sentinels/",
+        "encyclopedia/trask-industries/",
+        "encyclopedia/consciousness-time-travel/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://reactormag.com/past-is-prologue-x-men-days-of-future-past/"
+      ]
+    },
+    {
+      "id": "encyclopedia/four-horsemen/",
+      "name": "Four Horsemen of Apocalypse",
+      "category": "Teams",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-apocalypse/"
+      ],
+      "related": [
+        "characters/apocalypse/",
+        "characters/magneto/",
+        "characters/storm/",
+        "encyclopedia/mutants/"
+      ],
+      "sources": [
+        "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+        "https://www.imdb.com/title/tt3385516/plotsummary/"
+      ]
+    },
+    {
+      "id": "encyclopedia/transigen/",
+      "name": "Transigen",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/logan/"
+      ],
+      "related": [
+        "characters/x-23/",
+        "encyclopedia/reavers/",
+        "encyclopedia/x24-clone-project/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan_%28film%29",
+        "https://www.highonfilms.com/logan-2017-movie-ending-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/reavers/",
+      "name": "Reavers · Logan",
+      "category": "Teams",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/logan/"
+      ],
+      "related": [
+        "encyclopedia/transigen/",
+        "characters/wolverine/",
+        "characters/x-23/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan_%28film%29",
+        "https://www.highonfilms.com/logan-2017-movie-ending-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/x24-clone-project/",
+      "name": "X-24 clone project",
+      "category": "Science & abilities",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/logan/"
+      ],
+      "related": [
+        "encyclopedia/transigen/",
+        "characters/wolverine/",
+        "characters/x-23/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan_%28film%29",
+        "https://www.imdb.com/title/tt3315342/plotsummary/?_ssoLoop=1"
+      ]
+    },
+    {
+      "id": "encyclopedia/essex-corporation/",
+      "name": "Essex Corporation",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/the-new-mutants/"
+      ],
+      "related": [
+        "encyclopedia/mutants/",
+        "encyclopedia/demon-bear/",
+        "encyclopedia/soulsword/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/demon-bear/",
+      "name": "Demon Bear",
+      "category": "Magic & mythology",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/the-new-mutants/"
+      ],
+      "related": [
+        "encyclopedia/essex-corporation/",
+        "encyclopedia/soulsword/",
+        "characters/dani-moonstar/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/soulsword/",
+      "name": "Soulsword · The New Mutants",
+      "category": "Artifacts",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/the-new-mutants/"
+      ],
+      "related": [
+        "encyclopedia/demon-bear/",
+        "characters/magik/",
+        "encyclopedia/ebony-blade/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/baxter-foundation/",
+      "name": "Baxter Foundation",
+      "category": "Organisations",
+      "continuity": "Fantastic Four · 2015 reboot",
+      "screen": [
+        "movies/fantastic-four-2015/"
+      ],
+      "related": [
+        "encyclopedia/future-foundation/",
+        "encyclopedia/baxter-building/",
+        "encyclopedia/quantum-gate-2015/",
+        "encyclopedia/planet-zero/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.rogerebert.com/reviews/fantastic-four-2015"
+      ]
+    },
+    {
+      "id": "encyclopedia/planet-zero/",
+      "name": "Planet Zero",
+      "category": "Locations",
+      "continuity": "Fantastic Four · 2015 reboot",
+      "screen": [
+        "movies/fantastic-four-2015/"
+      ],
+      "related": [
+        "encyclopedia/quantum-gate-2015/",
+        "encyclopedia/baxter-foundation/",
+        "encyclopedia/cosmic-ray-exposure/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.rogerebert.com/reviews/fantastic-four-2015"
+      ]
+    },
+    {
+      "id": "encyclopedia/quantum-gate-2015/",
+      "name": "Quantum Gate · 2015",
+      "category": "Technology",
+      "continuity": "Fantastic Four · 2015 reboot",
+      "screen": [
+        "movies/fantastic-four-2015/"
+      ],
+      "related": [
+        "encyclopedia/planet-zero/",
+        "encyclopedia/baxter-foundation/",
+        "encyclopedia/quantum-technology/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.rogerebert.com/reviews/fantastic-four-2015"
+      ]
+    },
+    {
+      "id": "encyclopedia/von-doom-industries/",
+      "name": "Von Doom Industries",
+      "category": "Organisations",
+      "continuity": "Fantastic Four · 2005–2007 films",
+      "screen": [
+        "movies/fantastic-four-2005/"
+      ],
+      "related": [
+        "encyclopedia/von-doom-space-station/",
+        "encyclopedia/fantastic-four/",
+        "characters/doctor-doom/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/von-doom-space-station/",
+      "name": "Von Doom space station",
+      "category": "Technology",
+      "continuity": "Fantastic Four · 2005–2007 films",
+      "screen": [
+        "movies/fantastic-four-2005/"
+      ],
+      "related": [
+        "encyclopedia/von-doom-industries/",
+        "encyclopedia/cosmic-ray-exposure/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
+        "https://en.wikipedia.org/wiki/Fantastic_Four_in_film"
+      ]
+    },
+    {
+      "id": "encyclopedia/silver-surfer-board-2007/",
+      "name": "Silver Surfer’s board · 2007",
+      "category": "Artifacts",
+      "continuity": "Fantastic Four · 2005–2007 films",
+      "screen": [
+        "movies/fantastic-four-rise-of-the-silver-surfer/"
+      ],
+      "related": [
+        "characters/silver-surfer/",
+        "encyclopedia/power-cosmic/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "sources": [
+        "https://www.imdb.com/title/tt0486576/plotsummary/",
+        "https://en.wikipedia.org/wiki/Fantastic_Four_in_film"
+      ]
+    },
+    {
+      "id": "encyclopedia/goblin-enhancement/",
+      "name": "Goblin enhancement · Raimi",
+      "category": "Science & abilities",
+      "continuity": "Raimi Spider-Man films",
+      "screen": [
+        "movies/spider-man/"
+      ],
+      "related": [
+        "encyclopedia/oscorp/",
+        "characters/green-goblin/",
+        "characters/spider-man-tobey-maguire/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman",
+        "https://en.wikipedia.org/wiki/Spider-Man_%282002_film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/octavius-fusion-project/",
+      "name": "Octavius fusion project",
+      "category": "Technology",
+      "continuity": "Raimi Spider-Man films",
+      "screen": [
+        "movies/spider-man-2/"
+      ],
+      "related": [
+        "characters/doctor-octopus/",
+        "encyclopedia/octavius-mechanical-arms/",
+        "encyclopedia/oscorp/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman2",
+        "https://catalog.afi.com/Film/54372-SPIDER-MAN-2"
+      ]
+    },
+    {
+      "id": "encyclopedia/octavius-mechanical-arms/",
+      "name": "Octavius mechanical arms",
+      "category": "Artifacts",
+      "continuity": "Raimi Spider-Man films",
+      "screen": [
+        "movies/spider-man-2/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "characters/doctor-octopus/",
+        "encyclopedia/octavius-fusion-project/",
+        "encyclopedia/artificial-intelligence/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman2",
+        "https://catalog.afi.com/Film/54372-SPIDER-MAN-2",
+        "https://www.sonypictures.com/movies/spidermannowayhome"
+      ]
+    },
+    {
+      "id": "encyclopedia/cross-species-genetics/",
+      "name": "Cross-species genetics · Webb",
+      "category": "Science & abilities",
+      "continuity": "Webb Spider-Man films",
+      "screen": [
+        "movies/the-amazing-spider-man/"
+      ],
+      "related": [
+        "characters/lizard-curt-connors/",
+        "encyclopedia/oscorp/",
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/theamazingspiderman"
+      ]
+    },
+    {
+      "id": "encyclopedia/nightstalkers/",
+      "name": "Nightstalkers",
+      "category": "Teams",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade-trinity/"
+      ],
+      "related": [
+        "characters/blade/",
+        "characters/abigail-whistler/",
+        "characters/hannibal-king/"
+      ],
+      "sources": [
+        "https://watch.afi.com/movie/blade-trinity?open=all"
+      ]
+    },
+    {
+      "id": "encyclopedia/san-venganza-contract/",
+      "name": "Contract of San Venganza",
+      "category": "Artifacts",
+      "continuity": "Sony Ghost Rider films",
+      "screen": [
+        "movies/ghost-rider/"
+      ],
+      "related": [
+        "characters/ghost-rider-johnny-blaze/",
+        "characters/blackheart/",
+        "encyclopedia/spirit-of-vengeance/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghost_Rider_%282007_film%29"
+      ]
+    },
+    {
+      "id": "characters/sebastian-shaw/",
+      "name": "Sebastian Shaw",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-first-class/"
+      ],
+      "related": [
+        "encyclopedia/hellfire-club/",
+        "characters/magneto/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_First_Class"
+      ],
+      "actor": "Kevin Bacon"
+    },
+    {
+      "id": "characters/bolivar-trask/",
+      "name": "Bolivar Trask · 2014",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/trask-industries/",
+        "encyclopedia/sentinels/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://ew.com/movies/2019/06/06/x-men-timeline-explained/"
+      ],
+      "actor": "Peter Dinklage"
+    },
+    {
+      "id": "characters/apocalypse/",
+      "name": "En Sabah Nur · Apocalypse",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/x-men-apocalypse/"
+      ],
+      "related": [
+        "encyclopedia/four-horsemen/",
+        "encyclopedia/x-men/"
+      ],
+      "sources": [
+        "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+        "https://www.imdb.com/title/tt3385516/plotsummary/"
+      ],
+      "actor": "Oscar Isaac"
+    },
+    {
+      "id": "characters/dani-moonstar/",
+      "name": "Danielle Moonstar",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/the-new-mutants/"
+      ],
+      "related": [
+        "encyclopedia/demon-bear/",
+        "encyclopedia/essex-corporation/",
+        "characters/magik/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29"
+      ],
+      "actor": "Blu Hunt"
+    },
+    {
+      "id": "characters/magik/",
+      "name": "Illyana Rasputin · Magik",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity",
+      "screen": [
+        "movies/the-new-mutants/"
+      ],
+      "related": [
+        "encyclopedia/soulsword/",
+        "characters/dani-moonstar/",
+        "encyclopedia/demon-bear/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_%28film%29"
+      ],
+      "actor": "Anya Taylor-Joy"
+    },
+    {
+      "id": "characters/lizard-curt-connors/",
+      "name": "Curt Connors · Lizard",
+      "category": "Character",
+      "continuity": "Webb Spider-Man films",
+      "screen": [
+        "movies/the-amazing-spider-man/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "encyclopedia/cross-species-genetics/",
+        "encyclopedia/oscorp/",
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/theamazingspiderman",
+        "https://www.sonypictures.com/movies/spidermannowayhome"
+      ],
+      "actor": "Rhys Ifans"
+    },
+    {
+      "id": "characters/electro-max-dillon/",
+      "name": "Max Dillon · Electro",
+      "category": "Character",
+      "continuity": "Webb Spider-Man films",
+      "screen": [
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "encyclopedia/oscorp/",
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/theamazingspiderman2",
+        "https://www.sonypictures.com/movies/spidermannowayhome"
+      ],
+      "actor": "Jamie Foxx"
+    },
+    {
+      "id": "characters/sandman-flint-marko/",
+      "name": "Flint Marko · Sandman",
+      "category": "Character",
+      "continuity": "Raimi Spider-Man films",
+      "screen": [
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "characters/spider-man-tobey-maguire/",
+        "encyclopedia/symbiotes/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman3",
+        "https://www.sonypictures.com/movies/spidermannowayhome"
+      ],
+      "actor": "Thomas Haden Church"
+    },
+    {
+      "id": "characters/abigail-whistler/",
+      "name": "Abigail Whistler",
+      "category": "Character",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade-trinity/"
+      ],
+      "related": [
+        "encyclopedia/nightstalkers/",
+        "characters/abraham-whistler/",
+        "characters/blade/"
+      ],
+      "sources": [
+        "https://watch.afi.com/movie/blade-trinity?open=all"
+      ],
+      "actor": "Jessica Biel"
+    },
+    {
+      "id": "characters/hannibal-king/",
+      "name": "Hannibal King",
+      "category": "Character",
+      "continuity": "Original Blade trilogy",
+      "screen": [
+        "movies/blade-trinity/"
+      ],
+      "related": [
+        "encyclopedia/nightstalkers/",
+        "characters/abigail-whistler/",
+        "characters/blade/"
+      ],
+      "sources": [
+        "https://watch.afi.com/movie/blade-trinity?open=all"
+      ],
+      "actor": "Ryan Reynolds"
+    }
+  ],
+  "coverage_before": {
+    "total": 132,
+    "withRegisteredDossiers": 88,
+    "zero": 44,
+    "thin": 27,
+    "links": 479,
+    "unresolved": 0
+  },
+  "coverage_after": {
+    "total": 132,
+    "withRegisteredDossiers": 94,
+    "zero": 38,
+    "thin": 28,
+    "links": 521,
+    "unresolved": 0
+  },
+  "graph_before": {
+    "nodes": 403,
+    "edges": 1021
+  },
+  "graph_after": {
+    "nodes": 450,
+    "edges": 1175
+  },
+  "backlinks": {
+    "title_pages": 18,
+    "links": 42,
+    "baxter_cross_reference_pages": 2
+  }
+}

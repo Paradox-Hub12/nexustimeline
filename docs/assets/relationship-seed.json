@@ -2477,6 +2477,317 @@
       "type": "characters",
       "category": "Character",
       "continuity": "Sony animated Spider-Verse"
+    },
+    {
+      "id": "encyclopedia/mutant-registration-act/",
+      "name": "Mutant Registration Act",
+      "type": "encyclopedia",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/liberty-island-crisis/",
+      "name": "Liberty Island crisis",
+      "type": "encyclopedia",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/alkali-lake/",
+      "name": "Alkali Lake facility",
+      "type": "encyclopedia",
+      "category": "Locations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/stryker-cerebro/",
+      "name": "Stryker’s Cerebro project",
+      "type": "encyclopedia",
+      "category": "Technology",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/hellfire-club/",
+      "name": "Hellfire Club",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/sebastian-shaw/",
+      "name": "Sebastian Shaw",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/division-x/",
+      "name": "Division X",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/trask-industries/",
+      "name": "Trask Industries",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/sentinel-dystopia/",
+      "name": "Sentinel dystopia",
+      "type": "encyclopedia",
+      "category": "Historical events",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/bolivar-trask/",
+      "name": "Bolivar Trask · 2014",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/consciousness-time-travel/",
+      "name": "Consciousness time travel",
+      "type": "encyclopedia",
+      "category": "Science & abilities",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/four-horsemen/",
+      "name": "Four Horsemen of Apocalypse",
+      "type": "encyclopedia",
+      "category": "Teams",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/apocalypse/",
+      "name": "En Sabah Nur · Apocalypse",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/transigen/",
+      "name": "Transigen",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/x-23/",
+      "name": "Laura Kinney",
+      "type": "characters"
+    },
+    {
+      "id": "encyclopedia/reavers/",
+      "name": "Reavers · Logan",
+      "type": "encyclopedia",
+      "category": "Teams",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/x24-clone-project/",
+      "name": "X-24 clone project",
+      "type": "encyclopedia",
+      "category": "Science & abilities",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/essex-corporation/",
+      "name": "Essex Corporation",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "movies/the-new-mutants/",
+      "name": "The New Mutants",
+      "type": "movies"
+    },
+    {
+      "id": "encyclopedia/demon-bear/",
+      "name": "Demon Bear",
+      "type": "encyclopedia",
+      "category": "Magic & mythology",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/soulsword/",
+      "name": "Soulsword · The New Mutants",
+      "type": "encyclopedia",
+      "category": "Artifacts",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/dani-moonstar/",
+      "name": "Danielle Moonstar",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "characters/magik/",
+      "name": "Illyana Rasputin · Magik",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men screen continuity"
+    },
+    {
+      "id": "encyclopedia/baxter-foundation/",
+      "name": "Baxter Foundation",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fantastic Four · 2015 reboot"
+    },
+    {
+      "id": "movies/fantastic-four-2015/",
+      "name": "Fantastic Four (2015)",
+      "type": "movies"
+    },
+    {
+      "id": "encyclopedia/quantum-gate-2015/",
+      "name": "Quantum Gate · 2015",
+      "type": "encyclopedia",
+      "category": "Technology",
+      "continuity": "Fantastic Four · 2015 reboot"
+    },
+    {
+      "id": "encyclopedia/planet-zero/",
+      "name": "Planet Zero",
+      "type": "encyclopedia",
+      "category": "Locations",
+      "continuity": "Fantastic Four · 2015 reboot"
+    },
+    {
+      "id": "encyclopedia/von-doom-industries/",
+      "name": "Von Doom Industries",
+      "type": "encyclopedia",
+      "category": "Organisations",
+      "continuity": "Fantastic Four · 2005–2007 films"
+    },
+    {
+      "id": "movies/fantastic-four-2005/",
+      "name": "Fantastic Four (2005)",
+      "type": "movies"
+    },
+    {
+      "id": "encyclopedia/von-doom-space-station/",
+      "name": "Von Doom space station",
+      "type": "encyclopedia",
+      "category": "Technology",
+      "continuity": "Fantastic Four · 2005–2007 films"
+    },
+    {
+      "id": "characters/doctor-doom/",
+      "name": "Victor von Doom",
+      "type": "characters"
+    },
+    {
+      "id": "encyclopedia/silver-surfer-board-2007/",
+      "name": "Silver Surfer’s board · 2007",
+      "type": "encyclopedia",
+      "category": "Artifacts",
+      "continuity": "Fantastic Four · 2005–2007 films"
+    },
+    {
+      "id": "movies/fantastic-four-rise-of-the-silver-surfer/",
+      "name": "Fantastic Four: Rise of the Silver Surfer (2007)",
+      "type": "movies"
+    },
+    {
+      "id": "characters/silver-surfer/",
+      "name": "Shalla-Bal",
+      "type": "characters"
+    },
+    {
+      "id": "encyclopedia/goblin-enhancement/",
+      "name": "Goblin enhancement · Raimi",
+      "type": "encyclopedia",
+      "category": "Science & abilities",
+      "continuity": "Raimi Spider-Man films"
+    },
+    {
+      "id": "characters/green-goblin/",
+      "name": "Norman Osborn",
+      "type": "characters"
+    },
+    {
+      "id": "encyclopedia/octavius-fusion-project/",
+      "name": "Octavius fusion project",
+      "type": "encyclopedia",
+      "category": "Technology",
+      "continuity": "Raimi Spider-Man films"
+    },
+    {
+      "id": "characters/doctor-octopus/",
+      "name": "Otto Octavius",
+      "type": "characters"
+    },
+    {
+      "id": "encyclopedia/octavius-mechanical-arms/",
+      "name": "Octavius mechanical arms",
+      "type": "encyclopedia",
+      "category": "Artifacts",
+      "continuity": "Raimi Spider-Man films"
+    },
+    {
+      "id": "encyclopedia/cross-species-genetics/",
+      "name": "Cross-species genetics · Webb",
+      "type": "encyclopedia",
+      "category": "Science & abilities",
+      "continuity": "Webb Spider-Man films"
+    },
+    {
+      "id": "characters/lizard-curt-connors/",
+      "name": "Curt Connors · Lizard",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Webb Spider-Man films"
+    },
+    {
+      "id": "encyclopedia/nightstalkers/",
+      "name": "Nightstalkers",
+      "type": "encyclopedia",
+      "category": "Teams",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "characters/abigail-whistler/",
+      "name": "Abigail Whistler",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "characters/hannibal-king/",
+      "name": "Hannibal King",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Original Blade trilogy"
+    },
+    {
+      "id": "encyclopedia/san-venganza-contract/",
+      "name": "Contract of San Venganza",
+      "type": "encyclopedia",
+      "category": "Artifacts",
+      "continuity": "Sony Ghost Rider films"
+    },
+    {
+      "id": "characters/electro-max-dillon/",
+      "name": "Max Dillon · Electro",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Webb Spider-Man films"
+    },
+    {
+      "id": "characters/sandman-flint-marko/",
+      "name": "Flint Marko · Sandman",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Raimi Spider-Man films"
     }
   ],
   "edges": [
@@ -10646,6 +10957,1238 @@
       "kind": "editorial_related",
       "source_registers": [
         "audit/phase-ii-batch-k.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/mutant-registration-act/",
+      "to": "movies/x-men/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/mutant-registration-act/",
+      "to": "encyclopedia/mutants/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/mutant-registration-act/",
+      "to": "encyclopedia/x-men/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/mutant-registration-act/",
+      "to": "encyclopedia/brotherhood-of-mutants/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/liberty-island-crisis/",
+      "to": "movies/x-men/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/liberty-island-crisis/",
+      "to": "encyclopedia/mutant-registration-act/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/liberty-island-crisis/",
+      "to": "characters/rogue/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/liberty-island-crisis/",
+      "to": "characters/magneto/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alkali-lake/",
+      "to": "movies/x2-x-men-united/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alkali-lake/",
+      "to": "encyclopedia/weapon-x/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alkali-lake/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/alkali-lake/",
+      "to": "encyclopedia/stryker-cerebro/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/stryker-cerebro/",
+      "to": "movies/x2-x-men-united/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/stryker-cerebro/",
+      "to": "encyclopedia/cerebro/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/stryker-cerebro/",
+      "to": "encyclopedia/alkali-lake/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/stryker-cerebro/",
+      "to": "characters/professor-x/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/hellfire-club/",
+      "to": "movies/x-men-first-class/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/hellfire-club/",
+      "to": "encyclopedia/x-men/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/hellfire-club/",
+      "to": "encyclopedia/brotherhood-of-mutants/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/hellfire-club/",
+      "to": "characters/sebastian-shaw/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/division-x/",
+      "to": "movies/x-men-first-class/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/division-x/",
+      "to": "encyclopedia/xaviers-school/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/division-x/",
+      "to": "encyclopedia/hellfire-club/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/division-x/",
+      "to": "encyclopedia/weapon-x/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/trask-industries/",
+      "to": "movies/x-men-days-of-future-past/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/trask-industries/",
+      "to": "encyclopedia/sentinels/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/trask-industries/",
+      "to": "encyclopedia/sentinel-dystopia/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/trask-industries/",
+      "to": "characters/bolivar-trask/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/consciousness-time-travel/",
+      "to": "movies/x-men-days-of-future-past/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/consciousness-time-travel/",
+      "to": "characters/kitty-pryde/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/consciousness-time-travel/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/consciousness-time-travel/",
+      "to": "encyclopedia/time-heist/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/consciousness-time-travel/",
+      "to": "encyclopedia/sentinel-dystopia/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/sentinel-dystopia/",
+      "to": "movies/x-men-days-of-future-past/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/sentinel-dystopia/",
+      "to": "encyclopedia/sentinels/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/sentinel-dystopia/",
+      "to": "encyclopedia/trask-industries/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/sentinel-dystopia/",
+      "to": "encyclopedia/consciousness-time-travel/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/four-horsemen/",
+      "to": "movies/x-men-apocalypse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/four-horsemen/",
+      "to": "characters/apocalypse/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/four-horsemen/",
+      "to": "characters/magneto/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/four-horsemen/",
+      "to": "characters/storm/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/four-horsemen/",
+      "to": "encyclopedia/mutants/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/transigen/",
+      "to": "movies/logan/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/transigen/",
+      "to": "characters/x-23/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/transigen/",
+      "to": "encyclopedia/reavers/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/transigen/",
+      "to": "encyclopedia/x24-clone-project/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reavers/",
+      "to": "movies/logan/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reavers/",
+      "to": "encyclopedia/transigen/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reavers/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/reavers/",
+      "to": "characters/x-23/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/x24-clone-project/",
+      "to": "movies/logan/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/x24-clone-project/",
+      "to": "encyclopedia/transigen/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/x24-clone-project/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/x24-clone-project/",
+      "to": "characters/x-23/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/essex-corporation/",
+      "to": "movies/the-new-mutants/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/essex-corporation/",
+      "to": "encyclopedia/mutants/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/essex-corporation/",
+      "to": "encyclopedia/demon-bear/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/essex-corporation/",
+      "to": "encyclopedia/soulsword/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/demon-bear/",
+      "to": "movies/the-new-mutants/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/demon-bear/",
+      "to": "encyclopedia/essex-corporation/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/demon-bear/",
+      "to": "encyclopedia/soulsword/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/demon-bear/",
+      "to": "characters/dani-moonstar/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/soulsword/",
+      "to": "movies/the-new-mutants/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/soulsword/",
+      "to": "encyclopedia/demon-bear/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/soulsword/",
+      "to": "characters/magik/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/soulsword/",
+      "to": "encyclopedia/ebony-blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/baxter-foundation/",
+      "to": "movies/fantastic-four-2015/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/baxter-foundation/",
+      "to": "encyclopedia/future-foundation/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/baxter-foundation/",
+      "to": "encyclopedia/baxter-building/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/baxter-foundation/",
+      "to": "encyclopedia/quantum-gate-2015/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/baxter-foundation/",
+      "to": "encyclopedia/planet-zero/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/planet-zero/",
+      "to": "movies/fantastic-four-2015/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/planet-zero/",
+      "to": "encyclopedia/quantum-gate-2015/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/planet-zero/",
+      "to": "encyclopedia/baxter-foundation/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/planet-zero/",
+      "to": "encyclopedia/cosmic-ray-exposure/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/quantum-gate-2015/",
+      "to": "movies/fantastic-four-2015/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/quantum-gate-2015/",
+      "to": "encyclopedia/planet-zero/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/quantum-gate-2015/",
+      "to": "encyclopedia/baxter-foundation/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/quantum-gate-2015/",
+      "to": "encyclopedia/quantum-technology/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-industries/",
+      "to": "movies/fantastic-four-2005/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-industries/",
+      "to": "encyclopedia/von-doom-space-station/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-industries/",
+      "to": "encyclopedia/fantastic-four/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-industries/",
+      "to": "characters/doctor-doom/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-space-station/",
+      "to": "movies/fantastic-four-2005/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-space-station/",
+      "to": "encyclopedia/von-doom-industries/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-space-station/",
+      "to": "encyclopedia/cosmic-ray-exposure/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/von-doom-space-station/",
+      "to": "encyclopedia/fantastic-four/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/silver-surfer-board-2007/",
+      "to": "movies/fantastic-four-rise-of-the-silver-surfer/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/silver-surfer-board-2007/",
+      "to": "characters/silver-surfer/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/silver-surfer-board-2007/",
+      "to": "encyclopedia/power-cosmic/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/silver-surfer-board-2007/",
+      "to": "encyclopedia/fantastic-four/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/goblin-enhancement/",
+      "to": "movies/spider-man/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/goblin-enhancement/",
+      "to": "encyclopedia/oscorp/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/goblin-enhancement/",
+      "to": "characters/green-goblin/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/goblin-enhancement/",
+      "to": "characters/spider-man-tobey-maguire/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-fusion-project/",
+      "to": "movies/spider-man-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-fusion-project/",
+      "to": "characters/doctor-octopus/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-fusion-project/",
+      "to": "encyclopedia/octavius-mechanical-arms/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-fusion-project/",
+      "to": "encyclopedia/oscorp/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-mechanical-arms/",
+      "to": "movies/spider-man-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-mechanical-arms/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-mechanical-arms/",
+      "to": "characters/doctor-octopus/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-mechanical-arms/",
+      "to": "encyclopedia/octavius-fusion-project/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/octavius-mechanical-arms/",
+      "to": "encyclopedia/artificial-intelligence/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/cross-species-genetics/",
+      "to": "movies/the-amazing-spider-man/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/cross-species-genetics/",
+      "to": "characters/lizard-curt-connors/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/cross-species-genetics/",
+      "to": "encyclopedia/oscorp/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/cross-species-genetics/",
+      "to": "characters/spider-man-andrew-garfield/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/nightstalkers/",
+      "to": "movies/blade-trinity/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/nightstalkers/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/nightstalkers/",
+      "to": "characters/abigail-whistler/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/nightstalkers/",
+      "to": "characters/hannibal-king/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/san-venganza-contract/",
+      "to": "movies/ghost-rider/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/san-venganza-contract/",
+      "to": "characters/ghost-rider-johnny-blaze/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/san-venganza-contract/",
+      "to": "characters/blackheart/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "encyclopedia/san-venganza-contract/",
+      "to": "encyclopedia/spirit-of-vengeance/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sebastian-shaw/",
+      "to": "movies/x-men-first-class/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sebastian-shaw/",
+      "to": "encyclopedia/hellfire-club/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sebastian-shaw/",
+      "to": "characters/magneto/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/bolivar-trask/",
+      "to": "movies/x-men-days-of-future-past/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/bolivar-trask/",
+      "to": "encyclopedia/trask-industries/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/bolivar-trask/",
+      "to": "encyclopedia/sentinels/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/apocalypse/",
+      "to": "movies/x-men-apocalypse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/apocalypse/",
+      "to": "encyclopedia/four-horsemen/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/apocalypse/",
+      "to": "encyclopedia/x-men/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/dani-moonstar/",
+      "to": "movies/the-new-mutants/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/dani-moonstar/",
+      "to": "encyclopedia/demon-bear/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/dani-moonstar/",
+      "to": "encyclopedia/essex-corporation/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/dani-moonstar/",
+      "to": "characters/magik/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/magik/",
+      "to": "movies/the-new-mutants/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/magik/",
+      "to": "encyclopedia/soulsword/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/magik/",
+      "to": "characters/dani-moonstar/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/magik/",
+      "to": "encyclopedia/demon-bear/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/lizard-curt-connors/",
+      "to": "movies/the-amazing-spider-man/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/lizard-curt-connors/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/lizard-curt-connors/",
+      "to": "encyclopedia/cross-species-genetics/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/lizard-curt-connors/",
+      "to": "encyclopedia/oscorp/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/lizard-curt-connors/",
+      "to": "characters/spider-man-andrew-garfield/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/electro-max-dillon/",
+      "to": "movies/the-amazing-spider-man-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/electro-max-dillon/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/electro-max-dillon/",
+      "to": "encyclopedia/oscorp/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/electro-max-dillon/",
+      "to": "characters/spider-man-andrew-garfield/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sandman-flint-marko/",
+      "to": "movies/spider-man-3/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sandman-flint-marko/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sandman-flint-marko/",
+      "to": "characters/spider-man-tobey-maguire/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/sandman-flint-marko/",
+      "to": "encyclopedia/symbiotes/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/abigail-whistler/",
+      "to": "movies/blade-trinity/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/abigail-whistler/",
+      "to": "encyclopedia/nightstalkers/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/abigail-whistler/",
+      "to": "characters/abraham-whistler/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/abigail-whistler/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/hannibal-king/",
+      "to": "movies/blade-trinity/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/hannibal-king/",
+      "to": "encyclopedia/nightstalkers/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/hannibal-king/",
+      "to": "characters/abigail-whistler/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/hannibal-king/",
+      "to": "characters/blade/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-ii-batch-l.json"
       ]
     }
   ]

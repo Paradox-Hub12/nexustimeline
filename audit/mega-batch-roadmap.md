@@ -41,3 +41,7 @@ Quality gate, CSS-independent interaction assertions, and first content-depth pa
 ## Phase II K — 14 December 2026
 
 18 new character profiles, 6 concept dossiers, updated catalog coverage and graph. Full factual audit and browser gate pending.
+
+## Phase II L — 14 December 2026
+
+10 new character profiles, 28 concept dossiers including the 2015 Baxter Foundation, updated catalog coverage and graph. Full factual audit and browser gate pending.
