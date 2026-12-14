@@ -290,6 +290,18 @@
       "type": "characters"
     },
     {
+      "id": "characters/spider-man-andrew-garfield/",
+      "name": "spider man andrew garfield",
+      "type": "characters"
+    },
+    {
+      "id": "characters/spider-man-tobey-maguire/",
+      "name": "Peter Parker · Tobey Maguire",
+      "type": "characters",
+      "category": "Spider-Man",
+      "continuity": "Raimi film world"
+    },
+    {
       "id": "characters/spider-man/",
       "name": "Spider Man",
       "type": "characters"
@@ -325,6 +337,13 @@
       "id": "characters/the-wasp/",
       "name": "The Wasp",
       "type": "characters"
+    },
+    {
+      "id": "characters/thor/",
+      "name": "Thor",
+      "type": "characters",
+      "category": "Asgard",
+      "continuity": "Main MCU"
     },
     {
       "id": "characters/ultron/",
@@ -1857,6 +1876,16 @@
       "type": "movies"
     },
     {
+      "id": "movies/spider-man-2/",
+      "name": "Spider-Man 2",
+      "type": "movies"
+    },
+    {
+      "id": "movies/spider-man-3/",
+      "name": "Spider-Man 3",
+      "type": "movies"
+    },
+    {
       "id": "movies/spider-man-across-the-spider-verse/",
       "name": "Spider-Man: Across the Spider-Verse",
       "type": "movies"
@@ -2939,6 +2968,94 @@
       ]
     },
     {
+      "from": "characters/spider-man-andrew-garfield/",
+      "to": "characters/spider-man-tobey-maguire/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-andrew-garfield/",
+      "to": "characters/spider-man/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-andrew-garfield/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-andrew-garfield/",
+      "to": "movies/the-amazing-spider-man-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-andrew-garfield/",
+      "to": "movies/the-amazing-spider-man/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "characters/spider-man-andrew-garfield/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "characters/spider-man/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "movies/spider-man-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "movies/spider-man-3/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "movies/spider-man-no-way-home/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/spider-man-tobey-maguire/",
+      "to": "movies/spider-man/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
       "from": "characters/storm/",
       "to": "characters/professor-x/",
       "kind": "editorial_related",
@@ -3000,6 +3117,62 @@
       "kind": "screen_context",
       "source_registers": [
         "audit/encyclopedia-batches-14-15.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "encyclopedia/mjolnir/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "encyclopedia/ragnarok/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "encyclopedia/stormbreaker/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "movies/avengers-infinity-war/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "movies/thor-love-and-thunder/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "movies/thor-ragnarok/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
+      ]
+    },
+    {
+      "from": "characters/thor/",
+      "to": "movies/thor/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/m33-m34-journeys.json"
       ]
     },
     {

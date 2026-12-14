@@ -95,6 +95,28 @@ with sync_playwright() as pw:
         page.screenshot(path=str(OUT/'relationship-explorer-desktop.png'))
     test('M31 multiverse selection and evidence filters',nexus_map)
     test('M32 relationship search, navigation and filters',nexus_graph)
+
+    def nexus_journeys():
+        go('/artifact-histories/?entry=encyclopedia/space-stone/')
+        page.locator('#nj-columns .nj-panel').first.wait_for(timeout=10000)
+        assert page.locator('.nj-track').count()==2
+        page.locator('#nj-compare').select_option('encyclopedia/mjolnir/')
+        assert page.locator('.nj-panel').count()==2
+        assert page.locator('.nj-track').count()==4
+        b=page.locator('.nj-milestone').first
+        b.click()
+        assert b.get_attribute('aria-expanded')=='false'
+        page.locator('#nj-reset').click()
+        assert page.locator('.nj-panel').count()==1
+        go('/character-journeys/?entry=characters/loki/')
+        page.locator('#nj-columns .nj-panel').first.wait_for(timeout=10000)
+        assert page.locator('.nj-track').count()==2
+        page.locator('#nj-search').fill('Spider-Man')
+        page.locator('#nj-search').fill('Peter Parker')
+        page.locator('#nj-primary').select_option('characters/spider-man/')
+        assert 'Tom Holland' in page.locator('.nj-panel h2').first.inner_text()
+        assert page.locator('#nj-watch article').count()>0
+    test('M33/M34 comparison, tracks, selection and viewing links',nexus_journeys)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -135,6 +157,23 @@ with sync_playwright() as pw:
         checks.append({'test':'M31/M32 mobile interaction and overflow','pass':True})
     except Exception as e:
         checks.append({'test':'M31/M32 mobile interaction and overflow','pass':False,'detail':str(e)[:500]})
+    try:
+        mobile_current[0]='/artifact-histories/'
+        m.goto(base+'/artifact-histories/',wait_until='load')
+        m.locator('.nj-panel').first.wait_for(timeout=10000)
+        m.locator('#nj-compare').select_option('encyclopedia/mjolnir/')
+        assert m.locator('.nj-panel').count()==2
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.screenshot(path=str(OUT/'artifact-histories-mobile.png'))
+        mobile_current[0]='/character-journeys/'
+        m.goto(base+'/character-journeys/?entry=characters/loki/',wait_until='load')
+        m.locator('.nj-track').first.wait_for(timeout=10000)
+        assert m.locator('.nj-track').count()==2
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.screenshot(path=str(OUT/'character-journeys-mobile.png'))
+        checks.append({'test':'M33/M34 mobile comparison and overflow','pass':True})
+    except Exception as e:
+        checks.append({'test':'M33/M34 mobile comparison and overflow','pass':False,'detail':str(e)[:500]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))

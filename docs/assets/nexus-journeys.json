@@ -1,0 +1,2463 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "scope": "Selected editorial journeys. Milestone order is per track, not a synchronized date scale. Generic object milestones retain original register granularity; title links are context, not a complete appearance inventory. Source links are selected references, not claim-by-claim certification.",
+  "artifacts": [
+    {
+      "id": "encyclopedia/space-stone/",
+      "name": "Space Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "Earth custody",
+              "detail": "The Tesseract houses the stone; HYDRA and Howard Stark encounter the cube.",
+              "title": "movies/captain-america-the-first-avenger/"
+            },
+            {
+              "label": "Asgardian custody",
+              "detail": "After Loki’s invasion the Tesseract returns to Asgard.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Thanos",
+              "detail": "Thanos extracts the stone from the cube.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "Tony and Steve retrieve an earlier Tesseract from 1970 after the 2012 attempt fails.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/tesseract/",
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/time-heist/",
+        "characters/loki/"
+      ],
+      "viewing": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/the-avengers/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/mind-stone/",
+      "name": "Mind Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "Loki’s scepter",
+              "detail": "The stone is concealed in the scepter.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Vision",
+              "detail": "The stone is extracted and becomes part of Vision.",
+              "title": "movies/avengers-age-of-ultron/"
+            },
+            {
+              "label": "Thanos",
+              "detail": "Thanos removes the stone from Vision.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "The team retrieves the scepter from the 2012 period.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/lokis-scepter/",
+        "characters/vision/",
+        "characters/ultron/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "viewing": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/reality-stone/",
+      "name": "Reality Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "The Aether",
+              "detail": "Jane Foster encounters the Aether; it later passes to the Collector.",
+              "title": "movies/thor-the-dark-world/"
+            },
+            {
+              "label": "Thanos",
+              "detail": "Thanos obtains the stone before his encounter with the Guardians.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "Rocket retrieves the Aether from Jane in 2013.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "characters/jane-foster/",
+        "encyclopedia/dark-elves/",
+        "places/knowhere/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "viewing": [
+        "movies/thor-the-dark-world/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/power-stone/",
+      "name": "Power Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "The Orb",
+              "detail": "Recovered on Morag; contested by Ronan and the Guardians.",
+              "title": "movies/guardians-of-the-galaxy/"
+            },
+            {
+              "label": "Nova Corps",
+              "detail": "The stone is left with the Nova Corps on Xandar.",
+              "title": "movies/guardians-of-the-galaxy/"
+            },
+            {
+              "label": "Thanos",
+              "detail": "Thanos has already obtained it when Infinity War begins.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "Rhodes and Nebula retrieve the Orb on Morag in 2014.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/the-orb/",
+        "encyclopedia/nova-corps/",
+        "places/morag/",
+        "places/xandar/",
+        "characters/ronan-the-accuser/"
+      ],
+      "viewing": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/time-stone/",
+      "name": "Time Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "Eye of Agamotto",
+              "detail": "Strange uses the stone in his confrontation with Dormammu.",
+              "title": "movies/doctor-strange/"
+            },
+            {
+              "label": "Thanos",
+              "detail": "Strange hands over the stone on Titan.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "Banner receives the stone from the Ancient One in 2012.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/eye-of-agamotto/",
+        "encyclopedia/dormammu/",
+        "characters/doctor-strange/",
+        "encyclopedia/time-heist/"
+      ],
+      "viewing": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/soul-stone/",
+      "name": "Soul Stone",
+      "category": "Infinity Stone",
+      "summary": "Compare the main-continuity stone with the earlier version used in Endgame.",
+      "tracks": [
+        {
+          "label": "Original stone",
+          "continuity": "Main MCU continuity",
+          "steps": [
+            {
+              "label": "Vormir",
+              "detail": "Thanos obtains the stone following Gamora’s death.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Reduced to atoms",
+              "detail": "Thanos destroys the assembled main-continuity stones after the Snap.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed version",
+          "continuity": "Endgame time-heist versions",
+          "steps": [
+            {
+              "label": "Recovered from the past",
+              "detail": "Clint obtains the earlier stone after Natasha’s sacrifice on Vormir.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Used for restoration",
+              "detail": "The borrowed set enables the Avengers to restore the vanished population.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve undertakes the return of the borrowed stones; the earlier versions are not the destroyed original set.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "places/vormir/",
+        "characters/red-skull/",
+        "characters/gamora/",
+        "characters/black-widow/",
+        "encyclopedia/time-heist/"
+      ],
+      "viewing": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/lokis-scepter/",
+      "name": "Loki’s scepter",
+      "category": "Cosmic artifact",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Thanos supplies it to Loki",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Avengers recover it",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "HYDRA studies it",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Stone extracted for Vision",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/mind-stone/",
+        "characters/loki/",
+        "encyclopedia/hydra/",
+        "characters/vision/"
+      ],
+      "viewing": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/"
+      ]
+    },
+    {
+      "id": "encyclopedia/the-orb/",
+      "name": "The Orb",
+      "category": "Cosmic artifact",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Found on Morag",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Quill and the Guardians",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Ronan extracts the Power Stone",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Later custody of empty container uncertain",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/power-stone/",
+        "places/morag/",
+        "characters/star-lord/",
+        "encyclopedia/nova-corps/"
+      ],
+      "viewing": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/nano-gauntlet/",
+      "name": "Nano Gauntlet",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Built by the Avengers",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Banner performs restoration",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Contested in the final battle",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Stones transferred to Tony’s armor",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/battle-of-earth/",
+        "characters/iron-man/",
+        "characters/hulk/"
+      ],
+      "viewing": [
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/cloak-of-levitation/",
+      "name": "Cloak of Levitation",
+      "category": "Mystic relic",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Stored at the New York Sanctum",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Chooses Strange",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Assists in subsequent encounters",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/doctor-strange/",
+        "encyclopedia/sanctum-sanctorum/",
+        "encyclopedia/masters-of-the-mystic-arts/"
+      ],
+      "viewing": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    {
+      "id": "encyclopedia/yaka-arrow/",
+      "name": "Yaka arrow",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Yondu’s weapon",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Kraglin receives the fin after Yondu’s death",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Kraglin develops control",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/yondu-udonta/",
+        "characters/rocket/",
+        "encyclopedia/ravagers/"
+      ],
+      "viewing": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/guardians-of-the-galaxy-vol-3/"
+      ]
+    },
+    {
+      "id": "encyclopedia/kimoyo-beads/",
+      "name": "Kimoyo beads",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Wakandan technological network",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Used during the succession crisis",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Used in later Wakandan stories",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/vibranium/",
+        "characters/shuri/"
+      ],
+      "viewing": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/",
+        "movies/avengers-infinity-war/"
+      ]
+    },
+    {
+      "id": "encyclopedia/heart-shaped-herb/",
+      "name": "Heart-shaped herb",
+      "category": "Biological artifact",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Traditional Wakandan cultivation",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Used in succession rituals",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Stock destroyed under Killmonger",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Synthetic version created by Shuri",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/black-panther-tchalla/",
+        "characters/shuri/",
+        "encyclopedia/vibranium/",
+        "places/wakanda/"
+      ],
+      "viewing": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/"
+      ]
+    },
+    {
+      "id": "encyclopedia/black-panther-suit/",
+      "name": "Black Panther suit",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Earlier suit used by T’Challa",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Shuri develops updated suit",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Shuri uses a later version",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/vibranium/",
+        "characters/shuri/",
+        "characters/black-panther-tchalla/"
+      ],
+      "viewing": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/",
+        "movies/captain-america-civil-war/"
+      ]
+    },
+    {
+      "id": "encyclopedia/iron-man-armor/",
+      "name": "Iron Man armor",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Mark I escape suit",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Successive Stark designs",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Nanotechnology armor",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Endgame armor and Tony’s final act",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "characters/iron-man/",
+        "encyclopedia/arc-reactor/",
+        "encyclopedia/stark-industries/",
+        "encyclopedia/nano-gauntlet/",
+        "characters/ironheart/"
+      ],
+      "viewing": [
+        "movies/iron-man/",
+        "movies/iron-man-3/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/war-machine-armor/",
+      "name": "War Machine armor",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Rhodes takes earlier suit",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Military modification",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Later War Machine designs",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/war-machine/",
+        "encyclopedia/iron-man-armor/",
+        "encyclopedia/hammer-industries/"
+      ],
+      "viewing": [
+        "movies/iron-man-2/",
+        "movies/iron-man-3/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/widows-bite/",
+      "name": "Widow’s Bite",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Used by Natasha",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Developed across later missions",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Different Widow operatives have related equipment",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/black-widow/",
+        "characters/yelena-belova/",
+        "encyclopedia/red-room/"
+      ],
+      "viewing": [
+        "movies/iron-man-2/",
+        "movies/avengers-age-of-ultron/",
+        "movies/black-widow/"
+      ]
+    },
+    {
+      "id": "encyclopedia/bucky-metal-arm/",
+      "name": "Bucky Barnes’s prosthetic arm",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "HYDRA prosthetic",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Earlier arm destroyed",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Wakandan vibranium replacement",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/winter-soldier/",
+        "encyclopedia/hydra/",
+        "encyclopedia/vibranium/",
+        "places/wakanda/"
+      ],
+      "viewing": [
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ]
+    },
+    {
+      "id": "encyclopedia/ant-man-suit/",
+      "name": "Ant-Man suit",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Hank Pym’s development",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Scott Lang becomes Ant-Man",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Later size-changing suits",
+              "title": null
+            },
+            {
+              "label": "Milestone 4",
+              "detail": "Quantum Realm missions",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/ant-man/",
+        "characters/hank-pym/",
+        "encyclopedia/pym-particles/",
+        "places/quantum-realm/"
+      ],
+      "viewing": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    {
+      "id": "encyclopedia/wasp-suit/",
+      "name": "Wasp suit",
+      "category": "Technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Janet’s earlier suit",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Hope receives updated technology",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Later Quantum Realm missions",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/the-wasp/",
+        "characters/janet-van-dyne/",
+        "encyclopedia/ant-man-suit/",
+        "encyclopedia/pym-particles/"
+      ],
+      "viewing": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/ant-man-and-the-wasp-quantumania/"
+      ]
+    },
+    {
+      "id": "encyclopedia/tempad/",
+      "name": "TemPad",
+      "category": "TVA technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "TVA standard equipment",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Used during Loki and Sylvie’s journeys",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Continues in TVA operations",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/temporal-loom/",
+        "characters/mobius-m-mobius/",
+        "characters/sylvie/"
+      ],
+      "viewing": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ]
+    },
+    {
+      "id": "encyclopedia/pruning-baton/",
+      "name": "TVA pruning baton",
+      "category": "TVA technology",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Used by TVA field agents",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Loki is pruned and reaches the Void",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "TVA’s mission changes",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/time-variance-authority/",
+        "places/the-void/",
+        "encyclopedia/tempad/"
+      ],
+      "viewing": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ]
+    },
+    {
+      "id": "encyclopedia/gungnir/",
+      "name": "Gungnir",
+      "category": "Asgardian relic",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Odin’s royal weapon",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Used in Asgardian succession conflict",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Later fate not established",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "characters/odin/",
+        "characters/loki/",
+        "places/asgard/",
+        "encyclopedia/mjolnir/"
+      ],
+      "viewing": [
+        "movies/thor/",
+        "movies/thor-ragnarok/"
+      ]
+    },
+    {
+      "id": "encyclopedia/eternal-flame/",
+      "name": "Eternal Flame",
+      "category": "Asgardian relic",
+      "summary": "Selected usage or custody milestones from the existing artifact register.",
+      "tracks": [
+        {
+          "label": "Selected object history",
+          "continuity": "MCU · selected milestones",
+          "steps": [
+            {
+              "label": "Milestone 1",
+              "detail": "Kept in Odin’s vault",
+              "title": null
+            },
+            {
+              "label": "Milestone 2",
+              "detail": "Used by Hela in her return to power",
+              "title": null
+            },
+            {
+              "label": "Milestone 3",
+              "detail": "Crown reunited with flame; Ragnarok follows",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ],
+      "related": [
+        "encyclopedia/ragnarok/",
+        "places/asgard/",
+        "characters/hela/",
+        "characters/loki/"
+      ],
+      "viewing": [
+        "movies/thor-ragnarok/"
+      ]
+    },
+    {
+      "id": "encyclopedia/mjolnir/",
+      "name": "Mjölnir",
+      "category": "Asgardian relic",
+      "summary": "Two distinct hammer histories converge in Endgame and Love and Thunder.",
+      "tracks": [
+        {
+          "label": "Original hammer",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Worthiness enchantment",
+              "detail": "Odin makes worthiness a condition of wielding its power.",
+              "title": "movies/thor/"
+            },
+            {
+              "label": "Shattered",
+              "detail": "Hela breaks the hammer.",
+              "title": "movies/thor-ragnarok/"
+            },
+            {
+              "label": "Reassembled",
+              "detail": "Jane Foster wields the reassembled hammer; Thor later carries it again.",
+              "title": "movies/thor-love-and-thunder/"
+            }
+          ]
+        },
+        {
+          "label": "Borrowed hammer",
+          "continuity": "Earlier Asgard · Endgame",
+          "steps": [
+            {
+              "label": "Retrieved",
+              "detail": "Thor borrows an earlier hammer during the Time Heist.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Steve wields it",
+              "detail": "Steve Rogers uses the borrowed hammer in the final confrontation.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Returned",
+              "detail": "Steve takes the borrowed hammer back with the stones.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/stormbreaker/",
+        "characters/thor/",
+        "characters/jane-foster/"
+      ]
+    },
+    {
+      "id": "encyclopedia/stormbreaker/",
+      "name": "Stormbreaker",
+      "category": "Asgardian relic",
+      "summary": "A separate weapon from Mjölnir.",
+      "tracks": [
+        {
+          "label": "Main weapon",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Forged",
+              "detail": "Thor obtains the newly forged weapon during Infinity War.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Avengers’ fight",
+              "detail": "Thor uses Stormbreaker in the Infinity Saga’s closing confrontation.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Love",
+              "detail": "Love uses Stormbreaker at the close of Love and Thunder.",
+              "title": "movies/thor-love-and-thunder/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/mjolnir/",
+        "characters/thor/"
+      ]
+    },
+    {
+      "id": "encyclopedia/captain-america-shield/",
+      "name": "Captain America’s shield",
+      "category": "Equipment",
+      "summary": "Track the legacy of the shield without assuming every prop is the same physical object.",
+      "tracks": [
+        {
+          "label": "Shield legacy",
+          "continuity": "Main MCU · versions distinguished",
+          "steps": [
+            {
+              "label": "Wartime shield",
+              "detail": "Steve uses a circular vibranium shield during his wartime service.",
+              "title": "movies/captain-america-the-first-avenger/"
+            },
+            {
+              "label": "Fractured allegiance",
+              "detail": "Steve leaves his shield behind after the Civil War confrontation.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Restored partnership",
+              "detail": "Tony returns a shield to Steve during Endgame; it is damaged in the battle.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "A shield for Sam",
+              "detail": "Older Steve gives Sam a shield; Sam later adopts the Captain America mantle.",
+              "title": "shows/the-falcon-and-the-winter-soldier/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "characters/captain-america-steve-rogers/",
+        "characters/captain-america-sam-wilson/",
+        "encyclopedia/vibranium/"
+      ]
+    },
+    {
+      "id": "encyclopedia/tesseract/",
+      "name": "Tesseract",
+      "category": "Cosmic container",
+      "summary": "The cube is the Space Stone’s container, not the stone itself.",
+      "tracks": [
+        {
+          "label": "Main cube",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Earth custody",
+              "detail": "HYDRA discovers the cube; it later enters Howard Stark’s research.",
+              "title": "movies/captain-america-the-first-avenger/"
+            },
+            {
+              "label": "Loki and Asgard",
+              "detail": "Loki uses it on Earth; the cube is taken to Asgard.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Destroyed as a container",
+              "detail": "Thanos crushes the cube to obtain the Space Stone.",
+              "title": "movies/avengers-infinity-war/"
+            }
+          ]
+        },
+        {
+          "label": "2012 branch cube",
+          "continuity": "Endgame / Loki",
+          "steps": [
+            {
+              "label": "Escape",
+              "detail": "A 2012 Loki variant takes the cube during the Time Heist.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "TVA",
+              "detail": "The variant is taken into TVA custody; this is not the original Loki’s later history.",
+              "title": "shows/loki-season-1/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/lokis-mcu-origins-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/space-stone/",
+        "characters/loki/"
+      ]
+    },
+    {
+      "id": "encyclopedia/infinity-gauntlet/",
+      "name": "Infinity Gauntlet",
+      "category": "Cosmic artifact",
+      "summary": "Thanos’s gauntlet is distinct from the Avengers’ Nano Gauntlet.",
+      "tracks": [
+        {
+          "label": "Thanos’s gauntlet",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Assembled set",
+              "detail": "Thanos collects the six stones and uses the gauntlet.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "After the Snap",
+              "detail": "Thanos uses the stones again to destroy them; the original set is reduced to atoms.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/nano-gauntlet/",
+        "encyclopedia/the-snap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/eye-of-agamotto/",
+      "name": "Eye of Agamotto",
+      "category": "Mystic relic",
+      "summary": "The relic and the Time Stone must be tracked separately.",
+      "tracks": [
+        {
+          "label": "Relic history",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Sorcerer’s relic",
+              "detail": "Strange uses the Eye to access the Time Stone.",
+              "title": "movies/doctor-strange/"
+            },
+            {
+              "label": "Stone surrendered",
+              "detail": "Strange gives the Time Stone to Thanos; the stone and its housing are separate.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Later relic",
+              "detail": "The Eye appears in later magical stories without proving the original stone was restored.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+      ],
+      "related": [
+        "encyclopedia/time-stone/",
+        "characters/doctor-strange/"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "characters/iron-man/",
+      "name": "Tony Stark · Iron Man",
+      "category": "Avengers",
+      "summary": "From self-interested inventor to a hero who accepts responsibility.",
+      "tracks": [
+        {
+          "label": "Tony Stark",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Becoming Iron Man",
+              "detail": "Captivity and Yinsen’s influence change Tony’s direction.",
+              "title": "movies/iron-man/"
+            },
+            {
+              "label": "Avengers",
+              "detail": "Tony works with a team to defend New York.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Ultron and accountability",
+              "detail": "His creation of Ultron contributes to the later conflict over oversight.",
+              "title": "movies/avengers-age-of-ultron/"
+            },
+            {
+              "label": "Civil War",
+              "detail": "Tony and Steve fracture their alliance.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Final sacrifice",
+              "detail": "Tony helps reverse the Snap and dies in the final confrontation.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/"
+      ],
+      "related": [
+        "encyclopedia/iron-man-armor/",
+        "encyclopedia/arc-reactor/",
+        "encyclopedia/battle-of-earth/"
+      ]
+    },
+    {
+      "id": "characters/captain-america-steve-rogers/",
+      "name": "Steve Rogers · Captain America",
+      "category": "Avengers",
+      "summary": "A soldier whose loyalty to principle often conflicts with institutional authority.",
+      "tracks": [
+        {
+          "label": "Steve Rogers",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Wartime service",
+              "detail": "Steve receives the serum and fights HYDRA.",
+              "title": "movies/captain-america-the-first-avenger/"
+            },
+            {
+              "label": "Modern world",
+              "detail": "Steve confronts HYDRA’s infiltration of S.H.I.E.L.D.",
+              "title": "movies/captain-america-the-winter-soldier/"
+            },
+            {
+              "label": "Divided team",
+              "detail": "Steve opposes compulsory oversight and protects Bucky.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Return and handover",
+              "detail": "He returns the borrowed objects and later passes a shield to Sam.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/captain-america-shield/",
+        "characters/winter-soldier/",
+        "characters/captain-america-sam-wilson/"
+      ]
+    },
+    {
+      "id": "characters/captain-america-sam-wilson/",
+      "name": "Sam Wilson · Captain America",
+      "category": "Avengers",
+      "summary": "From veteran and ally to a new bearer of the mantle.",
+      "tracks": [
+        {
+          "label": "Sam Wilson",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "A new ally",
+              "detail": "Sam helps Steve expose a conspiracy.",
+              "title": "movies/captain-america-the-winter-soldier/"
+            },
+            {
+              "label": "Avengers conflict",
+              "detail": "He stands with Steve during the split.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Shield entrusted",
+              "detail": "Steve gives Sam a shield.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Accepting the mantle",
+              "detail": "Sam confronts the legacy of the role and becomes Captain America.",
+              "title": "shows/the-falcon-and-the-winter-soldier/"
+            },
+            {
+              "label": "Leading in a new era",
+              "detail": "Sam faces a new international crisis.",
+              "title": "movies/captain-america-brave-new-world/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/Captain_America%3A_Brave_New_World"
+      ],
+      "related": [
+        "encyclopedia/captain-america-shield/",
+        "encyclopedia/sam-wilson-captain-america/",
+        "characters/winter-soldier/"
+      ]
+    },
+    {
+      "id": "characters/loki/",
+      "name": "Loki",
+      "category": "Multiverse",
+      "summary": "Two versions diverge following the 2012 invasion.",
+      "tracks": [
+        {
+          "label": "Original Loki",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Asgard’s succession",
+              "detail": "Loki learns the truth of his origins.",
+              "title": "movies/thor/"
+            },
+            {
+              "label": "Invasion",
+              "detail": "Loki’s attempt to rule Earth fails.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Reconciliation",
+              "detail": "He helps evacuate Asgard.",
+              "title": "movies/thor-ragnarok/"
+            },
+            {
+              "label": "Death",
+              "detail": "The original Loki is killed by Thanos.",
+              "title": "movies/avengers-infinity-war/"
+            }
+          ]
+        },
+        {
+          "label": "2012 variant",
+          "continuity": "TVA branch",
+          "steps": [
+            {
+              "label": "Divergence",
+              "detail": "A variant escapes with the Tesseract.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "TVA",
+              "detail": "He learns about variants and the TVA.",
+              "title": "shows/loki-season-1/"
+            },
+            {
+              "label": "Protecting timelines",
+              "detail": "He takes on a new role sustaining branching timelines.",
+              "title": "shows/loki-season-2/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/lokis-mcu-origins-explained/",
+        "https://d23.com/meet-the-characters-of-loki/",
+        "https://en.wikipedia.org/wiki/Glorious_Purpose_%28Loki_season_2%29"
+      ],
+      "related": [
+        "encyclopedia/tempad/",
+        "encyclopedia/time-slipping/",
+        "encyclopedia/tesseract/",
+        "encyclopedia/time-variance-authority/"
+      ]
+    },
+    {
+      "id": "characters/scarlet-witch/",
+      "name": "Wanda Maximoff",
+      "category": "Avengers",
+      "summary": "A story of loss, grief and reality-altering power.",
+      "tracks": [
+        {
+          "label": "Wanda",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Ultron crisis",
+              "detail": "Wanda turns against Ultron and joins the Avengers.",
+              "title": "movies/avengers-age-of-ultron/"
+            },
+            {
+              "label": "Loss of Vision",
+              "detail": "Wanda loses Vision during Thanos’s victory.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Westview",
+              "detail": "Wanda creates a constructed reality and eventually releases the town.",
+              "title": "shows/wandavision/"
+            },
+            {
+              "label": "Darkhold",
+              "detail": "Her search for her children leads to a multiverse crisis; her fate after Wundagore is not assumed here.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/wanda-maximoff-and-visions-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/WandaVision",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+      ],
+      "related": [
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/darkhold/",
+        "encyclopedia/westview-hex/",
+        "characters/vision/"
+      ]
+    },
+    {
+      "id": "characters/vision/",
+      "name": "Vision",
+      "category": "Avengers",
+      "summary": "The original synthezoid and later versions are distinct.",
+      "tracks": [
+        {
+          "label": "Original Vision",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Creation",
+              "detail": "The Mind Stone and programming contribute to Vision’s creation.",
+              "title": "movies/avengers-age-of-ultron/"
+            },
+            {
+              "label": "Relationship",
+              "detail": "Vision and Wanda develop a relationship.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Death",
+              "detail": "Thanos removes the Mind Stone.",
+              "title": "movies/avengers-infinity-war/"
+            }
+          ]
+        },
+        {
+          "label": "Later manifestations",
+          "continuity": "Westview / S.W.O.R.D.",
+          "steps": [
+            {
+              "label": "Hex Vision",
+              "detail": "Wanda creates a version within Westview.",
+              "title": "shows/wandavision/"
+            },
+            {
+              "label": "White Vision",
+              "detail": "A reactivated body receives memories during the Westview conflict.",
+              "title": "shows/wandavision/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/wanda-maximoff-and-visions-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/WandaVision"
+      ],
+      "related": [
+        "encyclopedia/mind-stone/",
+        "encyclopedia/jarvis-ai/",
+        "characters/scarlet-witch/"
+      ]
+    },
+    {
+      "id": "characters/doctor-strange/",
+      "name": "Stephen Strange",
+      "category": "Mystic",
+      "summary": "A surgeon becomes a protector of reality.",
+      "tracks": [
+        {
+          "label": "Stephen Strange",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Training",
+              "detail": "The Ancient One introduces Strange to the mystic arts.",
+              "title": "movies/doctor-strange/"
+            },
+            {
+              "label": "Titan",
+              "detail": "Strange surrenders the Time Stone.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Restoration",
+              "detail": "He returns after the Blip.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Multiverse",
+              "detail": "Strange helps America Chavez survive a threat across realities.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+      ],
+      "related": [
+        "encyclopedia/eye-of-agamotto/",
+        "encyclopedia/time-stone/",
+        "characters/america-chavez/"
+      ]
+    },
+    {
+      "id": "characters/thor/",
+      "name": "Thor",
+      "category": "Asgard",
+      "summary": "The loss of a kingdom reshapes his understanding of duty.",
+      "tracks": [
+        {
+          "label": "Thor",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Worthiness",
+              "detail": "Thor learns responsibility after losing access to his hammer.",
+              "title": "movies/thor/"
+            },
+            {
+              "label": "Ragnarok",
+              "detail": "He leads survivors away from Asgard.",
+              "title": "movies/thor-ragnarok/"
+            },
+            {
+              "label": "Stormbreaker",
+              "detail": "He gains a new weapon and joins the fight against Thanos.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "A new journey",
+              "detail": "Thor cares for Love following Jane’s final battle.",
+              "title": "movies/thor-love-and-thunder/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "encyclopedia/mjolnir/",
+        "encyclopedia/stormbreaker/",
+        "encyclopedia/ragnarok/"
+      ]
+    },
+    {
+      "id": "characters/black-widow/",
+      "name": "Natasha Romanoff",
+      "category": "Avengers",
+      "summary": "A former operative who chooses loyalty to her found family.",
+      "tracks": [
+        {
+          "label": "Natasha",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Avengers",
+              "detail": "Natasha helps unite the team.",
+              "title": "movies/the-avengers/"
+            },
+            {
+              "label": "Red Room",
+              "detail": "She confronts her former program and reconnects with Yelena.",
+              "title": "movies/black-widow/"
+            },
+            {
+              "label": "Survivors",
+              "detail": "Natasha coordinates surviving allies after the Snap.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Vormir",
+              "detail": "She dies during the Time Heist so Clint can obtain the Soul Stone.",
+              "title": "movies/avengers-endgame/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://d23.com/what-to-know-before-you-watch-hawkeye/"
+      ],
+      "related": [
+        "encyclopedia/red-room/",
+        "encyclopedia/soul-stone/",
+        "characters/yelena-belova/"
+      ]
+    },
+    {
+      "id": "characters/shuri/",
+      "name": "Shuri",
+      "category": "Wakanda",
+      "summary": "A scientist who becomes a protector of Wakanda.",
+      "tracks": [
+        {
+          "label": "Shuri",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Wakandan technology",
+              "detail": "She develops equipment and assists T’Challa.",
+              "title": "movies/black-panther/"
+            },
+            {
+              "label": "Infinity War",
+              "detail": "She works to help separate Vision from the Mind Stone.",
+              "title": "movies/avengers-infinity-war/"
+            },
+            {
+              "label": "Black Panther",
+              "detail": "She develops a synthetic herb and takes up the mantle amid the Talokan conflict.",
+              "title": "movies/black-panther-wakanda-forever/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ],
+      "related": [
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/kimoyo-beads/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ]
+    },
+    {
+      "id": "characters/spider-man/",
+      "name": "Peter Parker · Tom Holland",
+      "category": "Spider-Man",
+      "summary": "The MCU Peter's journey remains separate from other Spider-Men.",
+      "tracks": [
+        {
+          "label": "Peter Parker",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Recruitment",
+              "detail": "Tony brings Peter into the Avengers’ dispute.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Local hero",
+              "detail": "Peter learns the responsibility of acting independently.",
+              "title": "movies/spider-man-homecoming/"
+            },
+            {
+              "label": "Infinity Saga",
+              "detail": "Peter disappears in the Snap and returns.",
+              "title": "movies/avengers-endgame/"
+            },
+            {
+              "label": "Identity and sacrifice",
+              "detail": "Peter accepts the consequences of a spell that erases memories of him.",
+              "title": "movies/spider-man-no-way-home/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ],
+      "related": [
+        "characters/spider-man-andrew-garfield/",
+        "characters/spider-man-tobey-maguire/",
+        "encyclopedia/edith/"
+      ]
+    },
+    {
+      "id": "characters/spider-man-tobey-maguire/",
+      "name": "Peter Parker · Tobey Maguire",
+      "category": "Spider-Man",
+      "summary": "The Raimi continuity and its later MCU crossover.",
+      "tracks": [
+        {
+          "label": "Raimi Peter",
+          "continuity": "Raimi film world",
+          "steps": [
+            {
+              "label": "Origin",
+              "detail": "Peter gains powers and learns responsibility.",
+              "title": "movies/spider-man/"
+            },
+            {
+              "label": "Choices",
+              "detail": "Peter struggles to balance his identity and personal life.",
+              "title": "movies/spider-man-2/"
+            },
+            {
+              "label": "Symbiote",
+              "detail": "Peter confronts the effects of the alien suit.",
+              "title": "movies/spider-man-3/"
+            },
+            {
+              "label": "Crossover",
+              "detail": "He helps other Spider-Men in the MCU.",
+              "title": "movies/spider-man-no-way-home/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home"
+      ],
+      "related": [
+        "characters/spider-man/",
+        "characters/spider-man-andrew-garfield/"
+      ]
+    },
+    {
+      "id": "characters/spider-man-andrew-garfield/",
+      "name": "Peter Parker · Andrew Garfield",
+      "category": "Spider-Man",
+      "summary": "The Webb continuity and its later MCU crossover.",
+      "tracks": [
+        {
+          "label": "Webb Peter",
+          "continuity": "Webb film world",
+          "steps": [
+            {
+              "label": "Origin",
+              "detail": "Peter investigates his parents’ past and becomes Spider-Man.",
+              "title": "movies/the-amazing-spider-man/"
+            },
+            {
+              "label": "Loss",
+              "detail": "Peter loses Gwen Stacy.",
+              "title": "movies/the-amazing-spider-man-2/"
+            },
+            {
+              "label": "Crossover",
+              "detail": "He helps the other Peters in No Way Home.",
+              "title": "movies/spider-man-no-way-home/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home"
+      ],
+      "related": [
+        "characters/spider-man/",
+        "characters/spider-man-tobey-maguire/"
+      ]
+    },
+    {
+      "id": "characters/mister-fantastic/",
+      "name": "Reed Richards",
+      "category": "Fantastic Four",
+      "summary": "The First Steps version is not the Earth-838 Illuminati version.",
+      "tracks": [
+        {
+          "label": "Reed Richards",
+          "continuity": "Earth-828",
+          "steps": [
+            {
+              "label": "Cosmic origin",
+              "detail": "Reed and his teammates gain powers during an astronaut mission.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            },
+            {
+              "label": "Family and science",
+              "detail": "Years later, the team combines research and public service.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            },
+            {
+              "label": "Galactus crisis",
+              "detail": "Reed’s scientific efforts and family obligations converge.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://thewaltdisneycompany.com/news/fantastic-four-first-steps-cast/"
+      ],
+      "related": [
+        "encyclopedia/baxter-building/",
+        "encyclopedia/fantastic-four/",
+        "characters/invisible-woman/"
+      ]
+    },
+    {
+      "id": "characters/invisible-woman/",
+      "name": "Sue Storm",
+      "category": "Fantastic Four",
+      "summary": "A member of the family whose abilities and responsibilities shape its story.",
+      "tracks": [
+        {
+          "label": "Sue Storm",
+          "continuity": "Earth-828",
+          "steps": [
+            {
+              "label": "Shared origin",
+              "detail": "Sue gains her powers alongside the other astronauts.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            },
+            {
+              "label": "Family",
+              "detail": "The arrival of Franklin adds new personal stakes.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            },
+            {
+              "label": "Galactus crisis",
+              "detail": "Sue and the family defend their world and their child.",
+              "title": "movies/the-fantastic-four-first-steps/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://thewaltdisneycompany.com/news/fantastic-four-first-steps-cast/"
+      ],
+      "related": [
+        "encyclopedia/future-foundation/",
+        "encyclopedia/franklin-richards/",
+        "encyclopedia/invisibility-force-fields/"
+      ]
+    },
+    {
+      "id": "characters/beast/",
+      "name": "Beast · Hank McCoy",
+      "category": "X-Men",
+      "summary": "Separate portrayals and an unresolved alternate-reality connection.",
+      "tracks": [
+        {
+          "label": "Younger portrayal",
+          "continuity": "Fox prequel films",
+          "steps": [
+            {
+              "label": "Research and mutation",
+              "detail": "Hank works with Xavier and develops his distinctive appearance.",
+              "title": "movies/x-men-first-class/"
+            },
+            {
+              "label": "Changing history",
+              "detail": "Hank participates in the crisis surrounding altered mutant history.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        },
+        {
+          "label": "Older portrayal",
+          "continuity": "Fox original trilogy",
+          "steps": [
+            {
+              "label": "Mutant affairs",
+              "detail": "Hank works in mutant affairs during the cure controversy.",
+              "title": "movies/x-men-the-last-stand/"
+            }
+          ]
+        },
+        {
+          "label": "Alternate-reality encounter",
+          "continuity": "The Marvels · identity not established",
+          "steps": [
+            {
+              "label": "Monica’s arrival",
+              "detail": "A Beast appears in the reality reached by Monica; exact continuity identity is not assumed.",
+              "title": "movies/the-marvels/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters",
+        "https://ew.com/movies/marvels-ending-post-credits-scene-explained/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "encyclopedia/mutants/",
+        "characters/monica-rambeau/"
+      ]
+    }
+  ],
+  "titles": {
+    "movies/iron-man/": "Iron Man",
+    "movies/the-incredible-hulk/": "The Incredible Hulk",
+    "movies/iron-man-2/": "Iron Man 2",
+    "movies/thor/": "Thor",
+    "movies/captain-america-the-first-avenger/": "Captain America: The First Avenger",
+    "movies/the-avengers/": "The Avengers",
+    "movies/iron-man-3/": "Iron Man 3",
+    "movies/thor-the-dark-world/": "Thor: The Dark World",
+    "movies/captain-america-the-winter-soldier/": "Captain America: The Winter Soldier",
+    "movies/guardians-of-the-galaxy/": "Guardians of the Galaxy",
+    "movies/avengers-age-of-ultron/": "Avengers: Age of Ultron",
+    "movies/ant-man/": "Ant-Man",
+    "movies/captain-america-civil-war/": "Captain America: Civil War",
+    "movies/doctor-strange/": "Doctor Strange",
+    "movies/guardians-of-the-galaxy-vol-2/": "Guardians of the Galaxy Vol. 2",
+    "movies/spider-man-homecoming/": "Spider-Man: Homecoming",
+    "movies/thor-ragnarok/": "Thor: Ragnarok",
+    "movies/black-panther/": "Black Panther",
+    "movies/avengers-infinity-war/": "Avengers: Infinity War",
+    "movies/ant-man-and-the-wasp/": "Ant-Man and the Wasp",
+    "movies/captain-marvel/": "Captain Marvel",
+    "movies/avengers-endgame/": "Avengers: Endgame",
+    "movies/spider-man-far-from-home/": "Spider-Man: Far From Home",
+    "shows/wandavision/": "WandaVision",
+    "shows/the-falcon-and-the-winter-soldier/": "The Falcon and the Winter Soldier",
+    "shows/loki-season-1/": "Loki (Season 1)",
+    "movies/black-widow/": "Black Widow",
+    "shows/what-if-season-1/": "What If...? (Season 1)",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/": "Shang-Chi and the Legend of the Ten Rings",
+    "movies/eternals/": "Eternals",
+    "shows/hawkeye/": "Hawkeye",
+    "movies/spider-man-no-way-home/": "Spider-Man: No Way Home",
+    "shows/moon-knight/": "Moon Knight",
+    "movies/doctor-strange-in-the-multiverse-of-madness/": "Doctor Strange in the Multiverse of Madness",
+    "shows/ms-marvel/": "Ms. Marvel",
+    "movies/thor-love-and-thunder/": "Thor: Love and Thunder",
+    "shows/i-am-groot-season-1/": "I Am Groot (Season 1)",
+    "shows/she-hulk-attorney-at-law/": "She-Hulk: Attorney at Law",
+    "shows/werewolf-by-night/": "Werewolf by Night",
+    "movies/black-panther-wakanda-forever/": "Black Panther: Wakanda Forever",
+    "shows/the-guardians-of-the-galaxy-holiday-special/": "The Guardians of the Galaxy Holiday Special",
+    "movies/ant-man-and-the-wasp-quantumania/": "Ant-Man and the Wasp: Quantumania",
+    "movies/guardians-of-the-galaxy-vol-3/": "Guardians of the Galaxy Vol. 3",
+    "shows/secret-invasion/": "Secret Invasion",
+    "shows/i-am-groot-season-2/": "I Am Groot (Season 2)",
+    "shows/loki-season-2/": "Loki (Season 2)",
+    "movies/the-marvels/": "The Marvels",
+    "shows/what-if-season-2/": "What If...? (Season 2)",
+    "shows/echo/": "Echo",
+    "shows/x-men-97/": "X-Men '97",
+    "movies/deadpool-and-wolverine/": "Deadpool & Wolverine",
+    "shows/agatha-all-along/": "Agatha All Along",
+    "shows/what-if-season-3/": "What If...? (Season 3)",
+    "shows/your-friendly-neighborhood-spider-man/": "Your Friendly Neighborhood Spider-Man",
+    "movies/captain-america-brave-new-world/": "Captain America: Brave New World",
+    "shows/daredevil-born-again/": "Daredevil: Born Again",
+    "movies/thunderbolts/": "Thunderbolts*",
+    "shows/ironheart/": "Ironheart",
+    "movies/the-fantastic-four-first-steps/": "The Fantastic Four: First Steps",
+    "shows/eyes-of-wakanda/": "Eyes of Wakanda",
+    "shows/marvel-zombies/": "Marvel Zombies",
+    "shows/wonder-man/": "Wonder Man",
+    "shows/daredevil-born-again-season-2/": "Daredevil: Born Again (Season 2)",
+    "shows/the-punisher-one-last-kill/": "The Punisher: One Last Kill",
+    "shows/x-men-97-season-2/": "X-Men '97 (Season 2)",
+    "movies/spider-man-brand-new-day/": "Spider-Man: Brand New Day",
+    "shows/visionquest/": "VisionQuest",
+    "movies/avengers-doomsday/": "Avengers: Doomsday",
+    "shows/your-friendly-neighborhood-spider-man-season-2/": "Your Friendly Neighborhood Spider-Man (Season 2)",
+    "movies/avengers-secret-wars/": "Avengers: Secret Wars",
+    "movies/x-men/": "X-Men",
+    "movies/x2-x-men-united/": "X2: X-Men United",
+    "movies/x-men-the-last-stand/": "X-Men: The Last Stand",
+    "movies/x-men-origins-wolverine/": "X-Men Origins: Wolverine",
+    "movies/x-men-first-class/": "X-Men: First Class",
+    "movies/the-wolverine/": "The Wolverine",
+    "movies/x-men-days-of-future-past/": "X-Men: Days of Future Past",
+    "movies/deadpool/": "Deadpool",
+    "movies/x-men-apocalypse/": "X-Men: Apocalypse",
+    "movies/logan/": "Logan",
+    "movies/deadpool-2/": "Deadpool 2",
+    "movies/dark-phoenix/": "Dark Phoenix",
+    "movies/the-new-mutants/": "The New Mutants",
+    "movies/the-fantastic-four/": "The Fantastic Four",
+    "movies/fantastic-four-2005/": "Fantastic Four",
+    "movies/fantastic-four-rise-of-the-silver-surfer/": "Fantastic Four: Rise of the Silver Surfer",
+    "movies/fantastic-four-2015/": "Fantastic Four",
+    "movies/spider-man/": "Spider-Man",
+    "movies/spider-man-2/": "Spider-Man 2",
+    "movies/spider-man-3/": "Spider-Man 3",
+    "movies/the-amazing-spider-man/": "The Amazing Spider-Man",
+    "movies/the-amazing-spider-man-2/": "The Amazing Spider-Man 2",
+    "movies/venom/": "Venom",
+    "movies/venom-let-there-be-carnage/": "Venom: Let There Be Carnage",
+    "movies/morbius/": "Morbius",
+    "movies/madame-web/": "Madame Web",
+    "movies/venom-the-last-dance/": "Venom: The Last Dance",
+    "movies/kraven-the-hunter/": "Kraven the Hunter",
+    "movies/spider-man-into-the-spider-verse/": "Spider-Man: Into the Spider-Verse",
+    "movies/spider-man-across-the-spider-verse/": "Spider-Man: Across the Spider-Verse",
+    "movies/spider-man-beyond-the-spider-verse/": "Spider-Man: Beyond the Spider-Verse",
+    "movies/howard-the-duck/": "Howard the Duck",
+    "movies/the-punisher-1989/": "The Punisher",
+    "movies/captain-america/": "Captain America",
+    "movies/blade/": "Blade",
+    "movies/blade-ii/": "Blade II",
+    "movies/daredevil/": "Daredevil",
+    "movies/hulk/": "Hulk",
+    "movies/the-punisher-2004/": "The Punisher",
+    "movies/blade-trinity/": "Blade: Trinity",
+    "movies/elektra/": "Elektra",
+    "movies/man-thing/": "Man-Thing",
+    "movies/ghost-rider/": "Ghost Rider",
+    "movies/punisher-war-zone/": "Punisher: War Zone",
+    "movies/ghost-rider-spirit-of-vengeance/": "Ghost Rider: Spirit of Vengeance",
+    "shows/agents-of-shield/": "Agents of S.H.I.E.L.D.",
+    "shows/agent-carter/": "Agent Carter",
+    "shows/daredevil/": "Daredevil",
+    "shows/jessica-jones/": "Jessica Jones",
+    "shows/luke-cage/": "Luke Cage",
+    "shows/iron-fist/": "Iron Fist",
+    "shows/the-defenders/": "The Defenders",
+    "shows/the-punisher/": "The Punisher",
+    "shows/inhumans/": "Inhumans",
+    "shows/legion/": "Legion",
+    "shows/the-gifted/": "The Gifted",
+    "shows/runaways/": "Runaways",
+    "shows/cloak-and-dagger/": "Cloak & Dagger",
+    "shows/helstrom/": "Helstrom",
+    "shows/spider-man/": "Spider-Man",
+    "shows/x-men-the-animated-series/": "X-Men: The Animated Series",
+    "shows/spider-man-the-animated-series/": "Spider-Man: The Animated Series"
+  },
+  "release": {
+    "movies/iron-man/": "2008-05-02",
+    "movies/the-incredible-hulk/": "2008-06-13",
+    "movies/iron-man-2/": "2010-05-07",
+    "movies/thor/": "2011-05-06",
+    "movies/captain-america-the-first-avenger/": "2011-07-22",
+    "movies/the-avengers/": "2012-05-04",
+    "movies/iron-man-3/": "2013-05-03",
+    "movies/thor-the-dark-world/": "2013-11-08",
+    "movies/captain-america-the-winter-soldier/": "2014-04-04",
+    "movies/guardians-of-the-galaxy/": "2014-08-01",
+    "movies/avengers-age-of-ultron/": "2015-05-01",
+    "movies/ant-man/": "2015-07-17",
+    "movies/captain-america-civil-war/": "2016-05-06",
+    "movies/doctor-strange/": "2016-11-04",
+    "movies/guardians-of-the-galaxy-vol-2/": "2017-05-05",
+    "movies/spider-man-homecoming/": "2017-07-07",
+    "movies/thor-ragnarok/": "2017-11-03",
+    "movies/black-panther/": "2018-02-16",
+    "movies/avengers-infinity-war/": "2018-04-27",
+    "movies/ant-man-and-the-wasp/": "2018-07-06",
+    "movies/captain-marvel/": "2019-03-08",
+    "movies/avengers-endgame/": "2019-04-26",
+    "movies/spider-man-far-from-home/": "2019-07-02",
+    "shows/wandavision/": "2021-01-15",
+    "shows/the-falcon-and-the-winter-soldier/": "2021-03-19",
+    "shows/loki-season-1/": "2021-06-09",
+    "movies/black-widow/": "2021-07-09",
+    "shows/what-if-season-1/": "2021-08-11",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/": "2021-09-03",
+    "movies/eternals/": "2021-11-05",
+    "shows/hawkeye/": "2021-11-24",
+    "movies/spider-man-no-way-home/": "2021-12-17",
+    "shows/moon-knight/": "2022-03-30",
+    "movies/doctor-strange-in-the-multiverse-of-madness/": "2022-05-06",
+    "shows/ms-marvel/": "2022-06-08",
+    "movies/thor-love-and-thunder/": "2022-07-08",
+    "shows/i-am-groot-season-1/": "2022-08-10",
+    "shows/she-hulk-attorney-at-law/": "2022-08-18",
+    "shows/werewolf-by-night/": "2022-10-07",
+    "movies/black-panther-wakanda-forever/": "2022-11-11",
+    "shows/the-guardians-of-the-galaxy-holiday-special/": "2022-11-25",
+    "movies/ant-man-and-the-wasp-quantumania/": "2023-02-17",
+    "movies/guardians-of-the-galaxy-vol-3/": "2023-05-05",
+    "shows/secret-invasion/": "2023-06-21",
+    "shows/i-am-groot-season-2/": "2023-09-06",
+    "shows/loki-season-2/": "2023-10-05",
+    "movies/the-marvels/": "2023-11-10",
+    "shows/what-if-season-2/": "2023-12-22",
+    "shows/echo/": "2024-01-09",
+    "shows/x-men-97/": "2024-03-20",
+    "movies/deadpool-and-wolverine/": "2024-07-26",
+    "shows/agatha-all-along/": "2024-09-18",
+    "shows/what-if-season-3/": "2024-12-22",
+    "shows/your-friendly-neighborhood-spider-man/": "2025-01-29",
+    "movies/captain-america-brave-new-world/": "2025-02-14",
+    "shows/daredevil-born-again/": "2025-03-04",
+    "movies/thunderbolts/": "2025-05-02",
+    "shows/ironheart/": "2025-06-24",
+    "movies/the-fantastic-four-first-steps/": "2025-07-25",
+    "shows/eyes-of-wakanda/": "2025-08-01",
+    "shows/marvel-zombies/": "2025-09-24",
+    "shows/wonder-man/": "2026-01-27",
+    "shows/daredevil-born-again-season-2/": "2026-03-24",
+    "shows/the-punisher-one-last-kill/": "2026-05-12",
+    "shows/x-men-97-season-2/": "2026-07-01",
+    "movies/spider-man-brand-new-day/": "2026-07-31",
+    "shows/visionquest/": "2026-10-14",
+    "movies/avengers-doomsday/": "2026-12-18",
+    "shows/your-friendly-neighborhood-spider-man-season-2/": "2027-01-13",
+    "movies/avengers-secret-wars/": "2027-12-17",
+    "movies/x-men/": "2000",
+    "movies/x2-x-men-united/": "2003",
+    "movies/x-men-the-last-stand/": "2006",
+    "movies/x-men-origins-wolverine/": "2009",
+    "movies/x-men-first-class/": "2011",
+    "movies/the-wolverine/": "2013",
+    "movies/x-men-days-of-future-past/": "2014",
+    "movies/deadpool/": "2016",
+    "movies/x-men-apocalypse/": "2016",
+    "movies/logan/": "2017",
+    "movies/deadpool-2/": "2018",
+    "movies/dark-phoenix/": "2019",
+    "movies/the-new-mutants/": "2020",
+    "movies/the-fantastic-four/": "1994",
+    "movies/fantastic-four-2005/": "2005",
+    "movies/fantastic-four-rise-of-the-silver-surfer/": "2007",
+    "movies/fantastic-four-2015/": "2015",
+    "movies/spider-man/": "2002",
+    "movies/spider-man-2/": "2004",
+    "movies/spider-man-3/": "2007",
+    "movies/the-amazing-spider-man/": "2012",
+    "movies/the-amazing-spider-man-2/": "2014",
+    "movies/venom/": "2018",
+    "movies/venom-let-there-be-carnage/": "2021",
+    "movies/morbius/": "2022",
+    "movies/madame-web/": "2024",
+    "movies/venom-the-last-dance/": "2024",
+    "movies/kraven-the-hunter/": "2024",
+    "movies/spider-man-into-the-spider-verse/": "2018",
+    "movies/spider-man-across-the-spider-verse/": "2023",
+    "movies/spider-man-beyond-the-spider-verse/": "2027",
+    "movies/howard-the-duck/": "1986",
+    "movies/the-punisher-1989/": "1989",
+    "movies/captain-america/": "1990",
+    "movies/blade/": "1998",
+    "movies/blade-ii/": "2002",
+    "movies/daredevil/": "2003",
+    "movies/hulk/": "2003",
+    "movies/the-punisher-2004/": "2004",
+    "movies/blade-trinity/": "2004",
+    "movies/elektra/": "2005",
+    "movies/man-thing/": "2005",
+    "movies/ghost-rider/": "2007",
+    "movies/punisher-war-zone/": "2008",
+    "movies/ghost-rider-spirit-of-vengeance/": "2012",
+    "shows/agents-of-shield/": "2013–20",
+    "shows/agent-carter/": "2015–16",
+    "shows/daredevil/": "2015–18",
+    "shows/jessica-jones/": "2015–19",
+    "shows/luke-cage/": "2016–18",
+    "shows/iron-fist/": "2017–18",
+    "shows/the-defenders/": "2017",
+    "shows/the-punisher/": "2017–19",
+    "shows/inhumans/": "2017",
+    "shows/legion/": "2017–19",
+    "shows/the-gifted/": "2017–19",
+    "shows/runaways/": "2017–19",
+    "shows/cloak-and-dagger/": "2018–19",
+    "shows/helstrom/": "2020",
+    "shows/spider-man/": "1967–70",
+    "shows/x-men-the-animated-series/": "1992–97",
+    "shows/spider-man-the-animated-series/": "1994–98"
+  }
+}

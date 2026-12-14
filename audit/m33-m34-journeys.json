@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "8e3a9ce724fddb479368703e7723a55bcdcfd3d2",
+  "artifacts": 30,
+  "characters": 16,
+  "tracks": 58,
+  "milestones": 187,
+  "data": "docs/assets/nexus-journeys.json",
+  "scope": "Selected editorial journeys. Milestone order is per track, not a synchronized date scale. Generic object milestones retain original register granularity; title links are context, not a complete appearance inventory. Source links are selected references, not claim-by-claim certification.",
+  "qa": "Route integrity checked; browser test additions pending workflow.",
+  "graph": {
+    "previous": {
+      "nodes": 361,
+      "edges": 911
+    },
+    "current": {
+      "nodes": 366,
+      "edges": 929
+    },
+    "added_entries": [
+      {
+        "id": "characters/thor/",
+        "name": "Thor",
+        "tracks": [
+          {
+            "label": "Thor",
+            "continuity": "Main MCU",
+            "steps": [
+              {
+                "label": "Worthiness",
+                "detail": "Thor learns responsibility after losing access to his hammer.",
+                "title": "movies/thor/"
+              },
+              {
+                "label": "Ragnarok",
+                "detail": "He leads survivors away from Asgard.",
+                "title": "movies/thor-ragnarok/"
+              },
+              {
+                "label": "Stormbreaker",
+                "detail": "He gains a new weapon and joins the fight against Thanos.",
+                "title": "movies/avengers-infinity-war/"
+              },
+              {
+                "label": "A new journey",
+                "detail": "Thor cares for Love following Jane’s final battle.",
+                "title": "movies/thor-love-and-thunder/"
+              }
+            ]
+          }
+        ],
+        "related": [
+          "encyclopedia/mjolnir/",
+          "encyclopedia/stormbreaker/",
+          "encyclopedia/ragnarok/"
+        ],
+        "sources": [
+          "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+          "https://d23.com/a-to-z/avengers-endgame-film/"
+        ]
+      },
+      {
+        "id": "characters/spider-man-tobey-maguire/",
+        "name": "Peter Parker · Tobey Maguire",
+        "tracks": [
+          {
+            "label": "Raimi Peter",
+            "continuity": "Raimi film world",
+            "steps": [
+              {
+                "label": "Origin",
+                "detail": "Peter gains powers and learns responsibility.",
+                "title": "movies/spider-man/"
+              },
+              {
+                "label": "Choices",
+                "detail": "Peter struggles to balance his identity and personal life.",
+                "title": "movies/spider-man-2/"
+              },
+              {
+                "label": "Symbiote",
+                "detail": "Peter confronts the effects of the alien suit.",
+                "title": "movies/spider-man-3/"
+              },
+              {
+                "label": "Crossover",
+                "detail": "He helps other Spider-Men in the MCU.",
+                "title": "movies/spider-man-no-way-home/"
+              }
+            ]
+          }
+        ],
+        "related": [
+          "characters/spider-man/",
+          "characters/spider-man-andrew-garfield/"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home"
+        ]
+      },
+      {
+        "id": "characters/spider-man-andrew-garfield/",
+        "name": "Peter Parker · Andrew Garfield",
+        "tracks": [
+          {
+            "label": "Webb Peter",
+            "continuity": "Webb film world",
+            "steps": [
+              {
+                "label": "Origin",
+                "detail": "Peter investigates his parents’ past and becomes Spider-Man.",
+                "title": "movies/the-amazing-spider-man/"
+              },
+              {
+                "label": "Loss",
+                "detail": "Peter loses Gwen Stacy.",
+                "title": "movies/the-amazing-spider-man-2/"
+              },
+              {
+                "label": "Crossover",
+                "detail": "He helps the other Peters in No Way Home.",
+                "title": "movies/spider-man-no-way-home/"
+              }
+            ]
+          }
+        ],
+        "related": [
+          "characters/spider-man/",
+          "characters/spider-man-tobey-maguire/"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home"
+        ]
+      }
+    ],
+    "scope": "Adds only journey entries absent from graph, links derived from the selected journey register. Does not reclassify earlier edges."
+  }
+}
