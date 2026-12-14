@@ -25,3 +25,7 @@ M33+M34: interactive artifact histories and character journeys, selected track c
 ## Batch G — 14 December 2026
 
 M35+M36: advanced interactive event and Atlas filters in existing routes, 18 event summaries, five editorial chains, 49 locations and six headquarters in one directory, deep links and journey integration. Preserves original directory and diagrams. Next: M37+M38 universe comparisons and personalized watch planner.
+
+## Batch H — 14 December 2026
+
+M37+M38: dedicated side-by-side comparison of eight screen settings, six identity comparisons, expanded existing personalized planner, journey-derived routes, combined Doomsday preparation and local session preferences. Existing watch state retained. Next M39 and technical/content QA.

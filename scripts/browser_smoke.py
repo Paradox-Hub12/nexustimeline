@@ -140,6 +140,26 @@ with sync_playwright() as pw:
         page.locator('#ne-q').fill('Wakanda')
         assert page.locator('#ne-list button').count()>0
     test('M35/M36 event and location filters, chains and deep links',nexus_events_atlas)
+
+    def nexus_compare_planner():
+        go('/universe-comparison/?left=616&right=828&identity=reed')
+        page.locator('.nc-card[data-nc-world="828"]').wait_for(timeout=10000)
+        assert page.locator('#nc-versions article').count()==4
+        page.locator('#nc-swap').click()
+        assert page.locator('#nc-left').input_value()=='828'
+        page.locator('#nc-identity').select_option('loki')
+        assert page.locator('#nc-versions article').count()==2
+        go('/watch-planner/?route=doomsday-quick')
+        assert page.locator('#n3-plan').input_value()=='doomsday-quick'
+        page.locator('#n38-week').click()
+        assert page.locator('#n5-days').input_value()=='7'
+        page.reload(wait_until='load')
+        assert page.locator('#n5-days').input_value()=='7'
+        page.locator('#n3-plan').select_option('journey-characters-loki')
+        assert 'journey' in page.locator('#n38-route-note').inner_text().lower()
+        page.locator('#n38-reset').click()
+        assert page.locator('#n3-plan').input_value()=='release'
+    test('M37/M38 comparisons, route selection and saved planner preferences',nexus_compare_planner)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -215,6 +235,23 @@ with sync_playwright() as pw:
         checks.append({'test':'M35/M36 mobile filters and overflow','pass':True})
     except Exception as e:
         checks.append({'test':'M35/M36 mobile filters and overflow','pass':False,'detail':str(e)[:500]})
+    try:
+        mobile_current[0]='/universe-comparison/'
+        m.goto(base+'/universe-comparison/',wait_until='load')
+        m.locator('.nc-card[data-nc-world="828"]').wait_for(timeout=10000)
+        m.locator('#nc-identity').select_option('reed')
+        assert m.locator('#nc-versions article').count()==4
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.screenshot(path=str(OUT/'universe-comparison-mobile.png'))
+        mobile_current[0]='/watch-planner/'
+        m.goto(base+'/watch-planner/?route=doomsday-combined',wait_until='load')
+        assert m.locator('#n3-plan').input_value()=='doomsday-combined'
+        m.locator('#n38-quick').tap()
+        assert m.locator('#n5-hours').input_value()=='3'
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        checks.append({'test':'M37/M38 mobile comparison and planner','pass':True})
+    except Exception as e:
+        checks.append({'test':'M37/M38 mobile comparison and planner','pass':False,'detail':str(e)[:500]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))

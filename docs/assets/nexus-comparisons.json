@@ -1,0 +1,498 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "scope": "Selected comparison notes drawn from released screen stories and existing dossiers. Different adaptations, branches, mantles and constructed identities are labeled separately. No unreleased Doomsday plot asserted.",
+  "worlds": [
+    {
+      "id": "616",
+      "name": "Earth-616 · main MCU",
+      "evidence": "Screen designation",
+      "setting": "The Avengers, Wakanda, sorcerers and other main MCU stories.",
+      "differences": "The main MCU is distinct from the earlier Spider-Man and Fox film worlds. Earth-199999 is a historical reference designation.",
+      "crossing": "Loki, the Time Heist and No Way Home provide different mechanisms for crossing or branching realities.",
+      "titles": [
+        "movies/the-avengers/",
+        "movies/avengers-endgame/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "encyclopedia/avengers/",
+        "places/wakanda/",
+        "encyclopedia/incursions/"
+      ],
+      "route": "doomsday-avengers"
+    },
+    {
+      "id": "828",
+      "name": "Earth-828 · Fantastic Four",
+      "evidence": "Screen / official designation",
+      "setting": "Retro-futuristic setting with the Fantastic Four as public heroes.",
+      "differences": "First Steps is not a replay of the 2005 or 2015 Fantastic Four films. Its Reed Richards is not automatically the same person as Earth-838 Reed.",
+      "crossing": "The emblem seen in Thunderbolts* is a released clue; it alone does not establish the craft's full journey.",
+      "titles": [
+        "movies/the-fantastic-four-first-steps/",
+        "movies/thunderbolts/"
+      ],
+      "related": [
+        "encyclopedia/fantastic-four/",
+        "encyclopedia/baxter-building/",
+        "encyclopedia/future-foundation/"
+      ],
+      "route": "doomsday-f4"
+    },
+    {
+      "id": "838",
+      "name": "Earth-838 · Illuminati",
+      "evidence": "Screen designation",
+      "setting": "A reality visited by Strange and America Chavez; its Illuminati includes alternate versions of familiar characters.",
+      "differences": "Its Reed Richards and Captain Carter belong to this setting, not the main MCU Avengers or Earth-828 family.",
+      "crossing": "Multiverse of Madness depicts an actual visit to this reality.",
+      "titles": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "related": [
+        "encyclopedia/illuminati/",
+        "encyclopedia/incursions/",
+        "characters/america-chavez/"
+      ],
+      "route": "doomsday-multiverse"
+    },
+    {
+      "id": "10005",
+      "name": "Earth-10005 · Deadpool / Fox context",
+      "evidence": "Screen designation in Deadpool & Wolverine",
+      "setting": "Wade Wilson's home reality and a context for Fox mutant stories.",
+      "differences": "Fox films have altered timelines; do not merge all portrayals into a single uninterrupted biography.",
+      "crossing": "Deadpool & Wolverine connects Wade's story to the TVA and Void. Exact identities of individual returning mutants need evidence.",
+      "titles": [
+        "movies/x-men/",
+        "movies/x-men-days-of-future-past/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "encyclopedia/time-variance-authority/",
+        "places/the-void/"
+      ],
+      "route": "doomsday-xmen"
+    },
+    {
+      "id": "raimi",
+      "name": "Raimi Spider-Man world",
+      "evidence": "Archive designation",
+      "setting": "The Tobey Maguire trilogy and its supporting characters.",
+      "differences": "Peter's history, relationships and villains are different from the Webb and MCU versions.",
+      "crossing": "No Way Home depicts Peter joining other Spider-Men.",
+      "titles": [
+        "movies/spider-man/",
+        "movies/spider-man-2/",
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "characters/spider-man-tobey-maguire/",
+        "characters/spider-man/"
+      ],
+      "route": "spider-crossovers"
+    },
+    {
+      "id": "webb",
+      "name": "Webb Spider-Man world",
+      "evidence": "Archive designation",
+      "setting": "The Andrew Garfield films.",
+      "differences": "Peter's history with Gwen and his own villains belongs to this adaptation.",
+      "crossing": "No Way Home depicts this Peter crossing into the main MCU.",
+      "titles": [
+        "movies/the-amazing-spider-man/",
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "related": [
+        "characters/spider-man-andrew-garfield/",
+        "characters/spider-man/"
+      ],
+      "route": "spider-crossovers"
+    },
+    {
+      "id": "spiderverse",
+      "name": "Animated Spider-Verse",
+      "evidence": "Multiple animated realities",
+      "setting": "Miles Morales and other Spider-people across the animated films.",
+      "differences": "The animated multiverse is not simply another chapter of one live-action Peter Parker's life.",
+      "crossing": "The films depict their own cross-reality events; cameo or reference does not establish identical histories.",
+      "titles": [
+        "movies/spider-man-into-the-spider-verse/",
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "related": [],
+      "route": "spider-animation"
+    },
+    {
+      "id": "tva",
+      "name": "TVA and the Void",
+      "evidence": "Settings, not numbered Earths",
+      "setting": "The TVA monitors timelines; the Void is a setting reached through pruning.",
+      "differences": "Neither is a separate numbered Earth. The agency, its headquarters and the Void are distinct concepts.",
+      "crossing": "Loki and Deadpool & Wolverine depict TVA-related travel and encounters.",
+      "titles": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "related": [
+        "encyclopedia/time-variance-authority/",
+        "places/tva/",
+        "places/the-void/"
+      ],
+      "route": "doomsday-multiverse"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "spider",
+      "name": "Three live-action Spider-Men",
+      "note": "Same superhero name, distinct personal histories. No Way Home is a shared screen crossover, not a merged biography.",
+      "versions": [
+        {
+          "name": "Peter Parker · Tom Holland",
+          "context": "Main MCU",
+          "detail": "Avengers connections and the consequences of the identity spell.",
+          "entry": "characters/spider-man/",
+          "titles": [
+            "movies/spider-man-homecoming/",
+            "movies/spider-man-no-way-home/"
+          ]
+        },
+        {
+          "name": "Peter Parker · Tobey Maguire",
+          "context": "Raimi films",
+          "detail": "His own trilogy, relationships and symbiote encounter.",
+          "entry": "characters/spider-man-tobey-maguire/",
+          "titles": [
+            "movies/spider-man/",
+            "movies/spider-man-3/",
+            "movies/spider-man-no-way-home/"
+          ]
+        },
+        {
+          "name": "Peter Parker · Andrew Garfield",
+          "context": "Webb films",
+          "detail": "His own origin and the loss of Gwen Stacy.",
+          "entry": "characters/spider-man-andrew-garfield/",
+          "titles": [
+            "movies/the-amazing-spider-man/",
+            "movies/the-amazing-spider-man-2/",
+            "movies/spider-man-no-way-home/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loki",
+      "name": "Original Loki and TVA Loki",
+      "note": "A divergence from the 2012 invasion changes one variant's path; the original's death is not undone.",
+      "versions": [
+        {
+          "name": "Original Loki",
+          "context": "Main MCU",
+          "detail": "Returns to Asgard; later killed by Thanos.",
+          "entry": "characters/loki/",
+          "titles": [
+            "movies/the-avengers/",
+            "movies/thor-ragnarok/",
+            "movies/avengers-infinity-war/"
+          ]
+        },
+        {
+          "name": "2012 variant",
+          "context": "TVA branch",
+          "detail": "Escapes with the Tesseract and subsequently encounters the TVA.",
+          "entry": "characters/loki/",
+          "titles": [
+            "movies/avengers-endgame/",
+            "shows/loki-season-1/",
+            "shows/loki-season-2/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reed",
+      "name": "Reed Richards across adaptations",
+      "note": "Separate portrayals, not one character moving between worlds.",
+      "versions": [
+        {
+          "name": "Reed · Ioan Gruffudd",
+          "context": "2005 / 2007 films",
+          "detail": "The team's origin and a later Silver Surfer crisis.",
+          "titles": [
+            "movies/fantastic-four-2005/",
+            "movies/fantastic-four-rise-of-the-silver-surfer/"
+          ]
+        },
+        {
+          "name": "Reed · Miles Teller",
+          "context": "2015 adaptation",
+          "detail": "A separate origin involving dimensional research.",
+          "titles": [
+            "movies/fantastic-four-2015/"
+          ]
+        },
+        {
+          "name": "Reed · John Krasinski",
+          "context": "Earth-838",
+          "detail": "Member of the Illuminati encountered by Strange.",
+          "titles": [
+            "movies/doctor-strange-in-the-multiverse-of-madness/"
+          ]
+        },
+        {
+          "name": "Reed · Pedro Pascal",
+          "context": "Earth-828",
+          "detail": "Scientist, husband and father in First Steps.",
+          "entry": "characters/mister-fantastic/",
+          "titles": [
+            "movies/the-fantastic-four-first-steps/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beast",
+      "name": "Beast across screen histories",
+      "note": "The Marvels appearance does not establish the exact Fox timeline identity of that Beast.",
+      "versions": [
+        {
+          "name": "Younger Hank",
+          "context": "Fox prequel films",
+          "detail": "Nicholas Hoult's portrayal in Xavier's early story.",
+          "entry": "characters/beast/",
+          "titles": [
+            "movies/x-men-first-class/",
+            "movies/x-men-days-of-future-past/"
+          ]
+        },
+        {
+          "name": "Older Hank",
+          "context": "Fox original films",
+          "detail": "Kelsey Grammer's portrayal in the mutant cure conflict.",
+          "entry": "characters/beast/",
+          "titles": [
+            "movies/x-men-the-last-stand/"
+          ]
+        },
+        {
+          "name": "Alternate-world Beast",
+          "context": "The Marvels",
+          "detail": "Kelsey Grammer portrays Beast in the world reached by Monica; continuity identity unresolved.",
+          "entry": "characters/beast/",
+          "titles": [
+            "movies/the-marvels/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "Vision and his later manifestations",
+      "note": "Original Vision, Wanda's creation and the reactivated body have distinct story histories.",
+      "versions": [
+        {
+          "name": "Original Vision",
+          "context": "Main MCU",
+          "detail": "Created during the Ultron crisis; loses the Mind Stone in Infinity War.",
+          "entry": "characters/vision/",
+          "titles": [
+            "movies/avengers-age-of-ultron/",
+            "movies/avengers-infinity-war/"
+          ]
+        },
+        {
+          "name": "Hex Vision",
+          "context": "Westview construct",
+          "detail": "Wanda's creation inside the Hex.",
+          "entry": "characters/vision/",
+          "titles": [
+            "shows/wandavision/"
+          ]
+        },
+        {
+          "name": "White Vision",
+          "context": "Reactivated body",
+          "detail": "Receives memories during the Westview confrontation; later developments require their own review.",
+          "entry": "characters/vision/",
+          "titles": [
+            "shows/wandavision/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "name": "Captain America mantle",
+      "note": "These are different holders of a role in the main MCU, not variants of the same person.",
+      "versions": [
+        {
+          "name": "Steve Rogers",
+          "context": "Wartime hero and original Avenger",
+          "detail": "Receives the serum and later passes a shield to Sam.",
+          "entry": "characters/captain-america-steve-rogers/",
+          "titles": [
+            "movies/captain-america-the-first-avenger/",
+            "movies/avengers-endgame/"
+          ]
+        },
+        {
+          "name": "Sam Wilson",
+          "context": "Successor",
+          "detail": "Accepts the mantle after confronting its history.",
+          "entry": "characters/captain-america-sam-wilson/",
+          "titles": [
+            "shows/the-falcon-and-the-winter-soldier/",
+            "movies/captain-america-brave-new-world/"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/",
+    "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+    "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+    "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+  ],
+  "titleNames": {
+    "movies/iron-man/": "Iron Man",
+    "movies/the-incredible-hulk/": "The Incredible Hulk",
+    "movies/iron-man-2/": "Iron Man 2",
+    "movies/thor/": "Thor",
+    "movies/captain-america-the-first-avenger/": "Captain America: The First Avenger",
+    "movies/the-avengers/": "The Avengers",
+    "movies/iron-man-3/": "Iron Man 3",
+    "movies/thor-the-dark-world/": "Thor: The Dark World",
+    "movies/captain-america-the-winter-soldier/": "Captain America: The Winter Soldier",
+    "movies/guardians-of-the-galaxy/": "Guardians of the Galaxy",
+    "movies/avengers-age-of-ultron/": "Avengers: Age of Ultron",
+    "movies/ant-man/": "Ant-Man",
+    "movies/captain-america-civil-war/": "Captain America: Civil War",
+    "movies/doctor-strange/": "Doctor Strange",
+    "movies/guardians-of-the-galaxy-vol-2/": "Guardians of the Galaxy Vol. 2",
+    "movies/spider-man-homecoming/": "Spider-Man: Homecoming",
+    "movies/thor-ragnarok/": "Thor: Ragnarok",
+    "movies/black-panther/": "Black Panther",
+    "movies/avengers-infinity-war/": "Avengers: Infinity War",
+    "movies/ant-man-and-the-wasp/": "Ant-Man and the Wasp",
+    "movies/captain-marvel/": "Captain Marvel",
+    "movies/avengers-endgame/": "Avengers: Endgame",
+    "movies/spider-man-far-from-home/": "Spider-Man: Far From Home",
+    "shows/wandavision/": "WandaVision",
+    "shows/the-falcon-and-the-winter-soldier/": "The Falcon and the Winter Soldier",
+    "shows/loki-season-1/": "Loki (Season 1)",
+    "movies/black-widow/": "Black Widow",
+    "shows/what-if-season-1/": "What If...? (Season 1)",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/": "Shang-Chi and the Legend of the Ten Rings",
+    "movies/eternals/": "Eternals",
+    "shows/hawkeye/": "Hawkeye",
+    "movies/spider-man-no-way-home/": "Spider-Man: No Way Home",
+    "shows/moon-knight/": "Moon Knight",
+    "movies/doctor-strange-in-the-multiverse-of-madness/": "Doctor Strange in the Multiverse of Madness",
+    "shows/ms-marvel/": "Ms. Marvel",
+    "movies/thor-love-and-thunder/": "Thor: Love and Thunder",
+    "shows/i-am-groot-season-1/": "I Am Groot (Season 1)",
+    "shows/she-hulk-attorney-at-law/": "She-Hulk: Attorney at Law",
+    "shows/werewolf-by-night/": "Werewolf by Night",
+    "movies/black-panther-wakanda-forever/": "Black Panther: Wakanda Forever",
+    "shows/the-guardians-of-the-galaxy-holiday-special/": "The Guardians of the Galaxy Holiday Special",
+    "movies/ant-man-and-the-wasp-quantumania/": "Ant-Man and the Wasp: Quantumania",
+    "movies/guardians-of-the-galaxy-vol-3/": "Guardians of the Galaxy Vol. 3",
+    "shows/secret-invasion/": "Secret Invasion",
+    "shows/i-am-groot-season-2/": "I Am Groot (Season 2)",
+    "shows/loki-season-2/": "Loki (Season 2)",
+    "movies/the-marvels/": "The Marvels",
+    "shows/what-if-season-2/": "What If...? (Season 2)",
+    "shows/echo/": "Echo",
+    "shows/x-men-97/": "X-Men '97",
+    "movies/deadpool-and-wolverine/": "Deadpool & Wolverine",
+    "shows/agatha-all-along/": "Agatha All Along",
+    "shows/what-if-season-3/": "What If...? (Season 3)",
+    "shows/your-friendly-neighborhood-spider-man/": "Your Friendly Neighborhood Spider-Man",
+    "movies/captain-america-brave-new-world/": "Captain America: Brave New World",
+    "shows/daredevil-born-again/": "Daredevil: Born Again",
+    "movies/thunderbolts/": "Thunderbolts*",
+    "shows/ironheart/": "Ironheart",
+    "movies/the-fantastic-four-first-steps/": "The Fantastic Four: First Steps",
+    "shows/eyes-of-wakanda/": "Eyes of Wakanda",
+    "shows/marvel-zombies/": "Marvel Zombies",
+    "shows/wonder-man/": "Wonder Man",
+    "shows/daredevil-born-again-season-2/": "Daredevil: Born Again (Season 2)",
+    "shows/the-punisher-one-last-kill/": "The Punisher: One Last Kill",
+    "shows/x-men-97-season-2/": "X-Men '97 (Season 2)",
+    "movies/spider-man-brand-new-day/": "Spider-Man: Brand New Day",
+    "shows/visionquest/": "VisionQuest",
+    "movies/avengers-doomsday/": "Avengers: Doomsday",
+    "shows/your-friendly-neighborhood-spider-man-season-2/": "Your Friendly Neighborhood Spider-Man (Season 2)",
+    "movies/avengers-secret-wars/": "Avengers: Secret Wars",
+    "movies/x-men/": "X-Men",
+    "movies/x2-x-men-united/": "X2: X-Men United",
+    "movies/x-men-the-last-stand/": "X-Men: The Last Stand",
+    "movies/x-men-origins-wolverine/": "X-Men Origins: Wolverine",
+    "movies/x-men-first-class/": "X-Men: First Class",
+    "movies/the-wolverine/": "The Wolverine",
+    "movies/x-men-days-of-future-past/": "X-Men: Days of Future Past",
+    "movies/deadpool/": "Deadpool",
+    "movies/x-men-apocalypse/": "X-Men: Apocalypse",
+    "movies/logan/": "Logan",
+    "movies/deadpool-2/": "Deadpool 2",
+    "movies/dark-phoenix/": "Dark Phoenix",
+    "movies/the-new-mutants/": "The New Mutants",
+    "movies/the-fantastic-four/": "The Fantastic Four",
+    "movies/fantastic-four-2005/": "Fantastic Four",
+    "movies/fantastic-four-rise-of-the-silver-surfer/": "Fantastic Four: Rise of the Silver Surfer",
+    "movies/fantastic-four-2015/": "Fantastic Four",
+    "movies/spider-man/": "Spider-Man",
+    "movies/spider-man-2/": "Spider-Man 2",
+    "movies/spider-man-3/": "Spider-Man 3",
+    "movies/the-amazing-spider-man/": "The Amazing Spider-Man",
+    "movies/the-amazing-spider-man-2/": "The Amazing Spider-Man 2",
+    "movies/venom/": "Venom",
+    "movies/venom-let-there-be-carnage/": "Venom: Let There Be Carnage",
+    "movies/morbius/": "Morbius",
+    "movies/madame-web/": "Madame Web",
+    "movies/venom-the-last-dance/": "Venom: The Last Dance",
+    "movies/kraven-the-hunter/": "Kraven the Hunter",
+    "movies/spider-man-into-the-spider-verse/": "Spider-Man: Into the Spider-Verse",
+    "movies/spider-man-across-the-spider-verse/": "Spider-Man: Across the Spider-Verse",
+    "movies/spider-man-beyond-the-spider-verse/": "Spider-Man: Beyond the Spider-Verse",
+    "movies/howard-the-duck/": "Howard the Duck",
+    "movies/the-punisher-1989/": "The Punisher",
+    "movies/captain-america/": "Captain America",
+    "movies/blade/": "Blade",
+    "movies/blade-ii/": "Blade II",
+    "movies/daredevil/": "Daredevil",
+    "movies/hulk/": "Hulk",
+    "movies/the-punisher-2004/": "The Punisher",
+    "movies/blade-trinity/": "Blade: Trinity",
+    "movies/elektra/": "Elektra",
+    "movies/man-thing/": "Man-Thing",
+    "movies/ghost-rider/": "Ghost Rider",
+    "movies/punisher-war-zone/": "Punisher: War Zone",
+    "movies/ghost-rider-spirit-of-vengeance/": "Ghost Rider: Spirit of Vengeance",
+    "shows/agents-of-shield/": "Agents of S.H.I.E.L.D.",
+    "shows/agent-carter/": "Agent Carter",
+    "shows/daredevil/": "Daredevil",
+    "shows/jessica-jones/": "Jessica Jones",
+    "shows/luke-cage/": "Luke Cage",
+    "shows/iron-fist/": "Iron Fist",
+    "shows/the-defenders/": "The Defenders",
+    "shows/the-punisher/": "The Punisher",
+    "shows/inhumans/": "Inhumans",
+    "shows/legion/": "Legion",
+    "shows/the-gifted/": "The Gifted",
+    "shows/runaways/": "Runaways",
+    "shows/cloak-and-dagger/": "Cloak & Dagger",
+    "shows/helstrom/": "Helstrom",
+    "shows/spider-man/": "Spider-Man",
+    "shows/x-men-the-animated-series/": "X-Men: The Animated Series",
+    "shows/spider-man-the-animated-series/": "Spider-Man: The Animated Series"
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "92bd70d8e1bd4cb19e467f925398ca491d7a3a6b",
+  "worlds": 8,
+  "comparison_sets": 6,
+  "versions": 17,
+  "new_routes": 52,
+  "journey_routes": 46,
+  "route_register": {
+    "doomsday-quick": {
+      "name": "Doomsday · short core route",
+      "note": "A short editorial route covering the Avengers aftermath, mutant crossover and Fantastic Four. Not an official prerequisite list.",
+      "titles": [
+        "movies/avengers-endgame/",
+        "movies/deadpool-and-wolverine/",
+        "movies/thunderbolts/",
+        "movies/the-fantastic-four-first-steps/"
+      ]
+    },
+    "doomsday-combined": {
+      "name": "Doomsday · all three perspectives",
+      "note": "Broader editorial preparation combining Avengers, X-Men, Fantastic Four and multiverse context. Not a prediction of the film.",
+      "titles": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/",
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/spider-man-no-way-home/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "shows/loki-season-2/",
+        "movies/the-marvels/",
+        "movies/deadpool-and-wolverine/",
+        "movies/captain-america-brave-new-world/",
+        "movies/thunderbolts/",
+        "movies/the-fantastic-four-first-steps/"
+      ]
+    },
+    "spider-crossovers": {
+      "name": "Three live-action Spider-Men",
+      "note": "Separate original stories followed by the shared crossover. This is a selected viewing route.",
+      "titles": [
+        "movies/spider-man/",
+        "movies/spider-man-2/",
+        "movies/spider-man-3/",
+        "movies/the-amazing-spider-man/",
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-homecoming/",
+        "movies/spider-man-far-from-home/",
+        "movies/spider-man-no-way-home/"
+      ]
+    },
+    "spider-animation": {
+      "name": "Animated Spider-Verse",
+      "note": "Released animated theatrical films in order.",
+      "titles": [
+        "movies/spider-man-into-the-spider-verse/",
+        "movies/spider-man-across-the-spider-verse/"
+      ]
+    },
+    "fantastic-adaptations": {
+      "name": "Fantastic Four adaptations",
+      "note": "Compare separate released film adaptations; no shared biography assumed.",
+      "titles": [
+        "movies/fantastic-four-2005/",
+        "movies/fantastic-four-rise-of-the-silver-surfer/",
+        "movies/fantastic-four-2015/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "movies/the-fantastic-four-first-steps/"
+      ]
+    },
+    "saved-only": {
+      "name": "My saved watchlist",
+      "note": "Schedule released titles from your existing local watchlist. Unreleased titles are excluded.",
+      "titles": []
+    },
+    "journey-encyclopedia-space-stone": {
+      "name": "Space Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/the-avengers/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-mind-stone": {
+      "name": "Mind Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-reality-stone": {
+      "name": "Reality Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor-the-dark-world/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-power-stone": {
+      "name": "Power Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-time-stone": {
+      "name": "Time Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-soul-stone": {
+      "name": "Soul Stone",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-lokis-scepter": {
+      "name": "Loki’s scepter",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/"
+      ]
+    },
+    "journey-encyclopedia-the-orb": {
+      "name": "The Orb",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-nano-gauntlet": {
+      "name": "Nano Gauntlet",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-cloak-of-levitation": {
+      "name": "Cloak of Levitation",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    "journey-encyclopedia-yaka-arrow": {
+      "name": "Yaka arrow",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/guardians-of-the-galaxy-vol-3/"
+      ]
+    },
+    "journey-encyclopedia-kimoyo-beads": {
+      "name": "Kimoyo beads",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/black-panther/",
+        "movies/avengers-infinity-war/",
+        "movies/black-panther-wakanda-forever/"
+      ]
+    },
+    "journey-encyclopedia-heart-shaped-herb": {
+      "name": "Heart-shaped herb",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/"
+      ]
+    },
+    "journey-encyclopedia-black-panther-suit": {
+      "name": "Black Panther suit",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-civil-war/",
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/"
+      ]
+    },
+    "journey-encyclopedia-iron-man-armor": {
+      "name": "Iron Man armor",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/iron-man/",
+        "movies/iron-man-3/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-war-machine-armor": {
+      "name": "War Machine armor",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/iron-man-2/",
+        "movies/iron-man-3/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-widows-bite": {
+      "name": "Widow’s Bite",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/iron-man-2/",
+        "movies/avengers-age-of-ultron/",
+        "movies/black-widow/"
+      ]
+    },
+    "journey-encyclopedia-bucky-metal-arm": {
+      "name": "Bucky Barnes’s prosthetic arm",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ]
+    },
+    "journey-encyclopedia-ant-man-suit": {
+      "name": "Ant-Man suit",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-wasp-suit": {
+      "name": "Wasp suit",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/ant-man-and-the-wasp-quantumania/"
+      ]
+    },
+    "journey-encyclopedia-tempad": {
+      "name": "TemPad",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ]
+    },
+    "journey-encyclopedia-pruning-baton": {
+      "name": "TVA pruning baton",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ]
+    },
+    "journey-encyclopedia-gungnir": {
+      "name": "Gungnir",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor/",
+        "movies/thor-ragnarok/"
+      ]
+    },
+    "journey-encyclopedia-eternal-flame": {
+      "name": "Eternal Flame",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor-ragnarok/"
+      ]
+    },
+    "journey-encyclopedia-mjolnir": {
+      "name": "Mjölnir",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-endgame/",
+        "movies/thor-love-and-thunder/"
+      ]
+    },
+    "journey-encyclopedia-stormbreaker": {
+      "name": "Stormbreaker",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/",
+        "movies/thor-love-and-thunder/"
+      ]
+    },
+    "journey-encyclopedia-captain-america-shield": {
+      "name": "Captain America’s shield",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ]
+    },
+    "journey-encyclopedia-tesseract": {
+      "name": "Tesseract",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/the-avengers/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/"
+      ]
+    },
+    "journey-encyclopedia-infinity-gauntlet": {
+      "name": "Infinity Gauntlet",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-encyclopedia-eye-of-agamotto": {
+      "name": "Eye of Agamotto",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    "journey-characters-iron-man": {
+      "name": "Tony Stark · Iron Man",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/iron-man/",
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-characters-captain-america-steve-rogers": {
+      "name": "Steve Rogers · Captain America",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/"
+      ]
+    },
+    "journey-characters-captain-america-sam-wilson": {
+      "name": "Sam Wilson · Captain America",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/",
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/captain-america-brave-new-world/"
+      ]
+    },
+    "journey-characters-loki": {
+      "name": "Loki",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor/",
+        "movies/the-avengers/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ]
+    },
+    "journey-characters-scarlet-witch": {
+      "name": "Wanda Maximoff",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-age-of-ultron/",
+        "movies/avengers-infinity-war/",
+        "shows/wandavision/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    "journey-characters-vision": {
+      "name": "Vision",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/avengers-age-of-ultron/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/",
+        "shows/wandavision/"
+      ]
+    },
+    "journey-characters-doctor-strange": {
+      "name": "Stephen Strange",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    "journey-characters-thor": {
+      "name": "Thor",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/thor/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/thor-love-and-thunder/"
+      ]
+    },
+    "journey-characters-black-widow": {
+      "name": "Natasha Romanoff",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-avengers/",
+        "movies/avengers-endgame/",
+        "movies/black-widow/"
+      ]
+    },
+    "journey-characters-shuri": {
+      "name": "Shuri",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/black-panther/",
+        "movies/avengers-infinity-war/",
+        "movies/black-panther-wakanda-forever/"
+      ]
+    },
+    "journey-characters-spider-man": {
+      "name": "Peter Parker · Tom Holland",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/captain-america-civil-war/",
+        "movies/spider-man-homecoming/",
+        "movies/avengers-endgame/",
+        "movies/spider-man-no-way-home/"
+      ]
+    },
+    "journey-characters-spider-man-tobey-maguire": {
+      "name": "Peter Parker · Tobey Maguire",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/spider-man/",
+        "movies/spider-man-2/",
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/"
+      ]
+    },
+    "journey-characters-spider-man-andrew-garfield": {
+      "name": "Peter Parker · Andrew Garfield",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-amazing-spider-man/",
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/"
+      ]
+    },
+    "journey-characters-mister-fantastic": {
+      "name": "Reed Richards",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-fantastic-four-first-steps/"
+      ]
+    },
+    "journey-characters-invisible-woman": {
+      "name": "Sue Storm",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/the-fantastic-four-first-steps/"
+      ]
+    },
+    "journey-characters-beast": {
+      "name": "Beast · Hank McCoy",
+      "note": "Selected journey screen contexts in release order. May contain multiple versions, not an exhaustive or required watch order.",
+      "titles": [
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "movies/the-marvels/"
+      ]
+    }
+  },
+  "scope": "Selected comparison notes drawn from released screen stories and existing dossiers. Different adaptations, branches, mantles and constructed identities are labeled separately. No unreleased Doomsday plot asserted.",
+  "planner": "Reuse existing watch-state, released-title filters, estimated/sourced runtimes and episode scheduling. Local planner preferences are independent of watch history.",
+  "qa": "Data destinations validated; smoke tests added, deployment results pending."
+}
