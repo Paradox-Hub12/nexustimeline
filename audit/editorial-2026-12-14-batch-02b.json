@@ -1,0 +1,247 @@
+{
+  "scope": "Targeted character review",
+  "source_commit": "1298780988658d54bdb78e482e122505e07b11d6",
+  "records": [
+    {
+      "path": "docs/characters/the-thing/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Alive with the Fantastic Four after the Galactus crisis."
+      },
+      "corrections": [
+        {
+          "previous": "Reed&#x27;s best friend, turned to stone by cosmic rays.",
+          "revised": "Reed’s friend and teammate, transformed into a rock-skinned superhuman by cosmic radiation."
+        },
+        {
+          "previous": "Guards Franklin during Galactus&#x27;s attack.",
+          "revised": "Helps his family protect Franklin and Earth during the Galactus crisis."
+        },
+        {
+          "previous": "Heads to the main MCU.",
+          "revised": "Announced to return in Doomsday; the exact travel sequence is unconfirmed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "NME · First Steps ending",
+          "url": "https://www.nme.com/news/film/fantastic-four-first-steps-ending-explained-galactus-3880525",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · ending",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-ending-galactus-franklin-power-cosmic-doomsday/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/professor-x/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Earth-10005: died 2029 · Earth-838 variant killed",
+        "revised": "Xavier dies in Logan and the Earth-838 variant is killed. The returning Doomsday incarnation is not established."
+      },
+      "corrections": [
+        {
+          "previous": "World&#x27;s strongest telepath",
+          "revised": "Powerful telepath"
+        },
+        {
+          "previous": "Cast in the next Avengers.",
+          "revised": "Patrick Stewart is announced to return; which Xavier history applies remains unknown."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Looper · revised X-Men timeline",
+          "url": "https://www.looper.com/858798/the-ending-of-x-men-days-of-future-past-explained/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/magneto/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Fox version · announced for Avengers: Doomsday",
+        "revised": "Ian McKellen returns in Doomsday; the specific continuity and location remain unconfirmed."
+      },
+      "corrections": [
+        {
+          "previous": "Leads the Brotherhood against humanity.",
+          "revised": "Leads the Brotherhood in opposition to human persecution; also cooperates with Xavier against the Sentinel threat."
+        },
+        {
+          "previous": "Cast in the next Avengers.",
+          "revised": "Ian McKellen is announced to return; the exact history of this Magneto remains unresolved."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Looper · revised timeline",
+          "url": "https://www.looper.com/858798/the-ending-of-x-men-days-of-future-past-explained/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/gambit/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Fate unknown",
+        "revised": "Alive in separately released footage following the Void battle; his destination is unknown."
+      },
+      "corrections": [
+        {
+          "previous": "Fights in the Void.",
+          "revised": "Joins the resistance in the Void. A separately released clip shows him surviving and hints at a portal."
+        },
+        {
+          "previous": "Cast in the next Avengers.",
+          "revised": "Channing Tatum is announced to return; the intervening journey remains unconfirmed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Entertainment Weekly · Gambit footage",
+          "url": "https://ew.com/deadpool-and-wolverine-gambit-secret-post-credits-scene-revealed-ryan-reynolds-8701767",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/monica-rambeau/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Trapped on another Earth",
+        "revised": "Stranded in a parallel reality, where she encounters Beast and an alternate Maria Rambeau dressed as Binary."
+      },
+      "corrections": [
+        {
+          "previous": "Saves Carol but is stranded in a universe where the X-Men exist.",
+          "revised": "Helps close a breach between universes and becomes stranded on its other side."
+        }
+      ],
+      "sources": [
+        {
+          "label": "TVLine · The Marvels ending",
+          "url": "https://www.tvline.com/lists/the-marvels-ending-explained-mid-credits-scene-x-men-kate-bishop-cameos/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/shang-chi/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Active with the Ten Rings; their mysterious signal remains unexplained."
+      },
+      "corrections": [
+        {
+          "previous": "Defeats the Dweller-in-Darkness and claims the Ten Rings.",
+          "revised": "Survives the Ta Lo crisis and wields the Ten Rings. Wong, Carol Danvers and Bruce Banner subsequently investigate a mysterious signal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SYFY · Ten Rings credits scene",
+          "url": "https://www.syfy.com/syfy-wire/shang-chi-ten-rings-end-credits-scene-explained",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/ant-man/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active — back home with Cassie",
+        "revised": "Back with his family after Quantumania; concerned about Kang’s warning."
+      },
+      "corrections": [
+        {
+          "previous": "Battles Kang the Conqueror in the Quantum Realm.",
+          "revised": "Helps prevent Kang’s escape and returns home with his family, but remains troubled by Kang’s warning."
+        }
+      ],
+      "sources": [
+        {
+          "label": "GamesRadar+ · Quantumania ending",
+          "url": "https://www.gamesradar.com/ant-man-and-the-wasp-quantumania-ending-explained-kang-dead/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Digital Spy · Scott’s concerns",
+          "url": "https://www.digitalspy.com/movies/a42933964/ant-man-quantumania-ending-credit-scene-explained/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/peggy-carter/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Died in 2016 · also lived a second life with Steve",
+        "revised": "The original elderly Peggy dies in 2016. A Peggy reunited with Steve is visited by Loki in released Encore footage; the exact timeline relationship remains unresolved."
+      },
+      "corrections": [
+        {
+          "previous": "<span class=\"y\">1946</span><p>Co-founds S.H.I.E.L.D.<small>Background</small>",
+          "revised": "<span class=\"y\">1946</span><p>Works for the SSR after the war; her later S.H.I.E.L.D. founding role is distinct from this date.<small>Agent Carter</small>"
+        },
+        {
+          "previous": "Steve stays in the past and they finally share their dance.",
+          "revised": "Steve returns to the past and reunites with Peggy; Encore adds a visit from Loki."
+        },
+        {
+          "previous": "Credited in the cast of Avengers: Doomsday.",
+          "revised": "Hayley Atwell is confirmed as Peggy Carter; do not assume Captain Carter is the returning incarnation."
+        }
+      ],
+      "sources": [
+        {
+          "label": "D23 · Agent Carter",
+          "url": "https://d23.com/a-to-z/marvels-agent-carter-television/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · Encore",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · Peggy Carter confirmation",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    }
+  ]
+}

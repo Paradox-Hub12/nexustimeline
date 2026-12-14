@@ -1,0 +1,240 @@
+{
+  "scope": "Targeted character review",
+  "source_commit": "1298780988658d54bdb78e482e122505e07b11d6",
+  "records": [
+    {
+      "path": "docs/characters/yelena-belova/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active — leads the New Avengers",
+        "revised": "Member of the New Avengers; her formal leadership role in Doomsday is unconfirmed."
+      },
+      "corrections": [
+        {
+          "previous": "Leads the Thunderbolts, who become the New Avengers.",
+          "revised": "Helps the team confront the Void and reach Bob; the group emerges as the New Avengers."
+        }
+      ],
+      "sources": [
+        {
+          "label": "D23 · Thunderbolts characters",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · Bob and the New Avengers",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/red-guardian/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Part of the New Avengers after Thunderbolts*."
+      },
+      "corrections": [
+        {
+          "previous": "Joins the Thunderbolts.",
+          "revised": "Rejoins Yelena and helps the operatives face the Void."
+        }
+      ],
+      "sources": [
+        {
+          "label": "D23 · Black Widow characters",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-black-widow/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · Thunderbolts characters",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · New Avengers",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/us-agent/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Member of the New Avengers following Thunderbolts*."
+      },
+      "corrections": [
+        {
+          "previous": "Named Captain America, takes the serum, and is stripped of the title.",
+          "revised": "Receives the Captain America mantle, takes the serum and loses the title; later operates as U.S. Agent."
+        },
+        {
+          "previous": "Joins the Thunderbolts.",
+          "revised": "Joins the surviving operatives in their confrontation with the Void."
+        }
+      ],
+      "sources": [
+        {
+          "label": "D23 · Thunderbolts characters",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · New Avengers",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/ghost/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Member of the New Avengers; her long-term quantum condition is not fully established."
+      },
+      "corrections": [
+        {
+          "previous": "Tries to steal the Pyms&#x27; lab to cure herself.",
+          "revised": "Seeks quantum energy to stabilize her condition during Ant-Man and the Wasp."
+        },
+        {
+          "previous": "Joins the Thunderbolts.",
+          "revised": "Joins the operatives confronting the Void."
+        }
+      ],
+      "sources": [
+        {
+          "label": "D23 · Thunderbolts characters",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · New Avengers",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/shuri/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active — Black Panther",
+        "revised": "Black Panther; last shown meeting her nephew in Haiti after agreeing to a truce with Talokan."
+      },
+      "corrections": [
+        {
+          "previous": "Becomes Black Panther and defeats Namor.",
+          "revised": "Becomes Black Panther and spares Namor to end the conflict between their nations."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SYFY · Wakanda Forever ending",
+          "url": "https://www.syfy.com/syfy-wire/black-panther-wakanda-forever-ending-explained-namor-tchalla-son",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/namor/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active — King of Talokan",
+        "revised": "Ruler of Talokan; the last established diplomatic arrangement with Wakanda is a truce."
+      },
+      "corrections": [
+        {
+          "previous": "Attacks Wakanda, then becomes Shuri&#x27;s ally.",
+          "revised": "Fights Wakanda and agrees to stop the war. He anticipates strategic benefits from the truce."
+        }
+      ],
+      "sources": [
+        {
+          "label": "SYFY · Wakanda Forever ending",
+          "url": "https://www.syfy.com/syfy-wire/black-panther-wakanda-forever-ending-explained-namor-tchalla-son",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · Namor’s reasoning",
+          "url": "https://www.gamesradar.com/black-panther-wakanda-forever-ending-explained/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/invisible-woman/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Alive after First Steps; four years later she finds Doom beside Franklin at home."
+      },
+      "corrections": [
+        {
+          "previous": "Gives birth to Franklin and drives Galactus away.",
+          "revised": "Gives birth to Franklin and helps force Galactus through a portal; Franklin revives her after the battle."
+        },
+        {
+          "previous": "Heads to the main MCU.",
+          "revised": "Announced to return in Doomsday; her journey between worlds is not established."
+        }
+      ],
+      "sources": [
+        {
+          "label": "NME · First Steps ending",
+          "url": "https://www.nme.com/news/film/fantastic-four-first-steps-ending-explained-galactus-3880525",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · credits scene",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-ending-galactus-franklin-power-cosmic-doomsday/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    },
+    {
+      "path": "docs/characters/human-torch/index.html",
+      "review_date": "2026-12-14",
+      "status": {
+        "previous": "Active",
+        "revised": "Alive with the Fantastic Four after First Steps; crossover journey unconfirmed."
+      },
+      "corrections": [
+        {
+          "previous": "Decodes Galactus&#x27;s language.",
+          "revised": "Studies the Silver Surfer’s language and uses his understanding of her history to reach her."
+        },
+        {
+          "previous": "Heads to the main MCU.",
+          "revised": "Announced to return in Doomsday; his journey between worlds is unknown."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official Johnny Storm clip",
+          "url": "https://www.youtube.com/watch?v=nAtnCBE5XyE",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · ending",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-ending-galactus-franklin-power-cosmic-doomsday/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Disney · cast",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract reviewed"
+        }
+      ]
+    }
+  ]
+}
