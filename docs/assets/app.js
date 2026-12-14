@@ -54,6 +54,45 @@ function nexusOpenArchive(root=document) {
   if(root===document)document.querySelectorAll('meta[name=description],meta[property="og:description"]').forEach(m=>{m.content=clean(m.content)});
 }
 
+
+/* Milestone 25 — one navigation state for every archive route. */
+function nexusNavigationSection(path) {
+ const p=path.replace(/index\.html$/i,'').replace(/\/+$/,'')||'/';
+ const key=p.split('/').filter(Boolean)[0]||'';
+ const explained=new Set(['explained','infinity-stones','marvel-events','sacred-timeline-explained','road-to-doomsday','doctor-doom-explained','doomsday-character-guide','doomsday-post-credit-scenes','marvel-post-credit-scenes','multiverse-saga-post-credit-scenes','avengers-doomsday-guide','multiverse-earth-numbers']);
+ if(!key)return '/';
+ if(explained.has(key))return '/explained/';
+ if(key==='my-nexus'||key==='marvel-wrapped')return '/my-nexus/';
+ if(key==='watch-planner')return '/watch-planner/';
+ if(key==='mcu-watch-order')return '/mcu-watch-order/';
+ if(key==='updates'||key==='weekly-nexus')return '/updates/';
+ if(key==='release-calendar')return '/release-calendar/';
+ if(['about','privacy-policy','editorial-standards','404.html'].includes(key))return '';
+ return '/explore/';
+}
+function nexusNavigation(){
+ const section=nexusNavigationSection(location.pathname);
+ const nav=document.querySelector('#main-tabs');
+ if(nav)for(const a of nav.querySelectorAll('a[href]')){
+   if(a.getAttribute('href')===section)a.setAttribute('aria-current','page');
+   else a.removeAttribute('aria-current');
+ }
+ const dock=document.querySelector('.mobile-dock');
+ if(dock){
+   if(!dock.querySelector('a[href="/explained/"]')){
+     const a=document.createElement('a');a.href='/explained/';
+     a.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2zm0 0v15"/></svg><span>Explained</span>';
+     dock.querySelector('a[href="/release-calendar/"]')?.before(a);
+   }
+   const mobile=section==='/watch-planner/'?'/mcu-watch-order/':section==='/updates/'?'/explore/':section;
+   for(const a of dock.querySelectorAll('a[href]')){
+     if(a.getAttribute('href')===mobile)a.setAttribute('aria-current',section===mobile?'page':'location');
+     else a.removeAttribute('aria-current');
+   }
+ }
+}
+
+  nexusNavigation();
   nexusOpenArchive();
 
   /* ---------- release status that changes over time ---------- */

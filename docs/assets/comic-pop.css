@@ -136,3 +136,28 @@ body .comic-edition .n6-sources .eyebrow{color:#8f2525!important}
 
 /* Milestone 24: visible editorial sections, not spoiler boxes. */
 .open-archive-section{min-width:0;margin:16px 0;padding:0;color:var(--comic-ink);overflow-wrap:anywhere}.open-archive-heading{font-family:var(--f-body);font-size:clamp(17px,2vw,22px);font-weight:800;line-height:1.3;margin:0 0 10px;color:#171721}.open-archive-section .n11-spoiler-inner{min-width:0}.open-archive-status{margin:0}.facts dd .open-archive-section{margin:0}.n18-card .open-archive-section,.n19-card .open-archive-section,.n17-scene .open-archive-section{border-top:2px solid #171721;padding-top:14px}.open-archive-section .plot{color:var(--comic-ink)}.n11-spoiler-warning,#n19-hide,#n20-hide,.n5-preferences:has(#n5-reveal){display:none!important}
+
+/* Milestone 25 — beginner-friendly tracking and navigation. */
+body .nav .tabs a[aria-current="page"],body .nav .tabs a[aria-current="page"]:hover{background:#171721!important;color:#fff7df!important;box-shadow:2px 2px 0 #ff514c!important}
+body .mobile-dock a:is([aria-current="page"],[aria-current="location"]){background:#ffcf36!important;color:#171721!important;box-shadow:inset 0 0 0 2px #171721}
+.nexus-start{margin:24px 0 30px;padding:clamp(18px,3vw,30px);border:2px solid #171721;border-radius:4px;background:#fffdf4;box-shadow:4px 4px #171721}
+.nexus-start h2{font-size:clamp(25px,4vw,36px);margin:0 0 18px}
+.nexus-step-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nexus-step-grid>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;padding:16px;border:2px solid #171721;border-radius:4px;background:#ffedb0}
+.nexus-step-grid>div:nth-child(2){background:#b9f3df}.nexus-step-grid>div:nth-child(3){background:#d9d0ff}
+.nexus-step-num{display:grid;place-items:center;width:34px;height:34px;border:2px solid #171721;background:#171721;color:#fff7df;border-radius:50%;font-weight:800}
+.nexus-step-grid h3{font-size:20px;margin:0}.nexus-step-grid p{font-size:15px;line-height:1.55;margin:0 0 6px;color:#171721}.nexus-step-grid .btn{margin-top:auto}
+.nexus-help-note{font-size:14px;margin:16px 0 0;color:#49434a}
+#your-library{scroll-margin-top:100px}
+.nexus-route-toolbar{padding:14px;gap:14px;background:#fffdf4!important}
+.nexus-route-toolbar>label:first-child{font-weight:800;flex:1 1 200px}
+.nexus-route-toolbar select{flex:2 1 250px}
+.nexus-plan-heading{margin:24px 0 12px;font-size:clamp(20px,3vw,28px)}
+#n5-plan-status{background:#fffdf4;border:2px solid #171721;padding:12px 14px;border-radius:4px;color:#171721!important;line-height:1.6}
+body .n3-library-row{padding:14px;gap:12px;margin-bottom:8px}
+body .n5-session .n3-library-row{box-shadow:none!important}
+body .n3-phase-progress>div{background:#fffdf4;border:2px solid #171721;border-radius:4px}
+body .n3-progress{background:#fff7df!important}body .n3-progress i{background:#16836a!important}
+@media(max-width:800px){.nexus-step-grid{grid-template-columns:1fr}.nexus-step-grid>div{padding:14px}.nexus-start{margin-bottom:20px}}
+@media(max-width:700px){body .mobile-dock:has(a[href="/explained/"]){grid-template-columns:repeat(6,minmax(0,1fr))}body .mobile-dock:has(a[href="/explained/"]) a{font-size:10px;gap:3px}body .mobile-dock:has(a[href="/explained/"]) a span{font-size:inherit}}
+@media(max-width:370px){body .mobile-dock:has(a[href="/explained/"]) a{font-size:9px}}
