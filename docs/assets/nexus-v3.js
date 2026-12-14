@@ -69,7 +69,7 @@ const mnPred={"movies":x=>x.type==='Film'&&x.group!=='Spider-Verse (animated)',
 function mnRows(id){return rows.filter(mnPred[id]||(()=>true));}
 function mnRefresh(){
  const watched=new Set(state.watched),saved=new Set(state.saved);
- for(const box of $('[data-mn-collection]')){
+ for(const box of $$('[data-mn-collection]')){
   const id=box.dataset.mnCollection,all=mnRows(id),available=all.filter(released);
   const n=available.filter(x=>watched.has(x.path)).length,total=available.length;
   const count=$('[data-mn-count]',box),bar=$('.mn-bar',box);
@@ -79,7 +79,7 @@ function mnRefresh(){
  const lib=$('[data-mn-library]');if(!lib)return;
  const id=lib.dataset.mnLibrary,q=($('#mn-search')?.value||'').trim().toLowerCase(),mode=$('#mn-status')?.value||'all';
  let count=0;
- for(const card of $('[data-mn-title]',lib)){
+ for(const card of $$('[data-mn-title]',lib)){
   const p=card.dataset.mnTitle,x=byPath.get(p);if(!x)continue;
   const done=watched.has(p),want=saved.has(p),out=released(x);
   const personal=id==='watchlist'?want:id==='watched'?done:true;
