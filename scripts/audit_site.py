@@ -136,6 +136,48 @@ try:
         if r and not r[0].is_file(): flag(ROOT/'sitemap.xml','missing_sitemap_target',u,'error')
         elif r and r[0] in pages and 'noindex' in pages[r[0]].meta.get('robots',''): flag(ROOT/'sitemap.xml','noindex_in_sitemap',u)
 except Exception as e: flag(ROOT/'sitemap.xml','sitemap_parse',str(e),'error')
+# O1: verify sitemap coverage and metadata consistency on every release.
+# The sitemap describes intended public canonical URLs, not Google's actual index.
+from html import unescape
+expected_urls=set()
+excluded=[]
+seo_issues=[]
+def seo_flag(p,kind,detail):
+    seo_issues.append({'page':route(p),'type':kind,'detail':detail})
+    flag(p,kind,detail,'error')
+for p,parser in pages.items():
+    robots=parser.meta.get('robots','').lower()
+    canonical='https://nexustimeline.com'+route(p)
+    if 'noindex' in robots or p.name=='404.html':
+        excluded.append(route(p))
+        continue
+    if parser.canonical==[canonical]:
+        expected_urls.add(canonical)
+    title=' '.join(parser.title).strip()
+    description=parser.meta.get('description','').strip()
+    for k,v in [('og:title',title),('og:description',description),('og:url',canonical)]:
+        if parser.meta.get(k)!=v:
+            seo_flag(p,'seo_metadata_mismatch',k)
+    raw=p.read_text(encoding='utf-8')
+    for block in re.findall(r'<script\\b[^>]*type=["\\\']application/ld\\+json["\\\'][^>]*>([\\s\\S]*?)</script>',raw,re.I):
+        try:
+            json.loads(block)
+        except ValueError as e:
+            seo_flag(p,'invalid_json_ld',str(e))
+try:
+    sitemap_urls=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('.//{*}loc')]
+    for u,n in Counter(sitemap_urls).items():
+        if n>1:seo_flag(ROOT/'sitemap.xml','duplicate_sitemap_url',u)
+    for u in sorted(expected_urls-set(sitemap_urls)):
+        seo_flag(ROOT/'sitemap.xml','missing_public_canonical_in_sitemap',u)
+    for u in sorted(set(sitemap_urls)-expected_urls):
+        seo_flag(ROOT/'sitemap.xml','unexpected_sitemap_url',u)
+except Exception as e:
+    sitemap_urls=[]
+    seo_flag(ROOT/'sitemap.xml','seo_sitemap_parse',str(e))
+seo_summary={'html_pages':len(pages),'public_self_canonical_pages':len(expected_urls),'sitemap_entries':len(sitemap_urls),'excluded_routes':sorted(excluded),'issues':seo_issues,'scope':'Source-level checks only; actual Google index, traffic and rich results not verified.'}
+(OUT/'seo-audit.json').write_text(json.dumps(seo_summary,indent=2),encoding='utf-8')
+print('O1 SEO AUDIT',json.dumps(seo_summary))
 def writecsv(name,rows,fields):
     with (OUT/name).open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)

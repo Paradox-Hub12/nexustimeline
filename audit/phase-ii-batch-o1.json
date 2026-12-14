@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "150f4362fe1f85cad5b2383eb0dd39d73ad11e11",
+  "scope": "O1: descriptive metadata for existing pages; align OG title/description, preserve URLs and content. Add ongoing source-level SEO audit.",
+  "prior_release": {
+    "run": 49351943550,
+    "desktop_routes": 650,
+    "mobile_routes": 650,
+    "route_issues": 0,
+    "interactions_passed": 19,
+    "interactions_total": 19,
+    "technical_audit_issues": 0
+  },
+  "sitemap": {
+    "html_pages": 650,
+    "listed_urls": 624,
+    "omitted_routes": 26,
+    "scope": "source sitemap inventory, not confirmed Google indexing; omitted route categories are personal utilities and 404; representative noindex inspected; new automated audit verifies all."
+  },
+  "records": [
+    {
+      "path": "index.html",
+      "lane": "discovery",
+      "old_title": "Nexus Timeline: MCU Timeline, Watch Order, Characters &amp; Multiverse Guide",
+      "old_description": "A fan guide to the Marvel Cinematic Universe: every movie and series in story and release order, 179 character profiles, planets and realms, Earth numbers and the X-Men and Spider-Man films outside the MCU.",
+      "title": "Nexus Timeline: Marvel Watch Order, MCU Timeline & Multiverse",
+      "description": "Explore Marvel movies and shows in release or story order, compare universes, trace characters and artifacts, and plan your next watch."
+    },
+    {
+      "path": "encyclopedia/index.html",
+      "lane": "encyclopedia",
+      "old_title": "Marvel Encyclopedia | Nexus Timeline",
+      "old_description": "Marvel organisations, teams, artifacts, technology and important headquarters.",
+      "title": "Marvel Encyclopedia: Teams, Artifacts, Places & Technology | Nexus Timeline",
+      "description": "Discover Marvel screen-continuity dossiers on organizations, teams, artifacts, technology and locations, with related stories and supporting sources."
+    },
+    {
+      "path": "marvel-events/index.html",
+      "lane": "explanation",
+      "old_title": "Major MCU Events and Their Consequences | Nexus Timeline",
+      "old_description": "Follow the Battle of New York, Sokovia, Civil War and the Snap as connected story events.",
+      "title": "Marvel Events Explained: MCU & X-Men Story Connections | Nexus Timeline",
+      "description": "Explore major Marvel events, including Civil War, the Snap, the Blip and mutant persecution. Follow consequences across separate screen continuities."
+    },
+    {
+      "path": "character-journeys/index.html",
+      "lane": "interactive",
+      "old_title": "Marvel Character Journeys | Nexus Timeline",
+      "old_description": "Explore and compare selected Marvel character story milestones, alternate versions and viewing routes.",
+      "title": "Marvel Character Timelines & Alternate Versions | Nexus Timeline",
+      "description": "Compare 21 character journeys, including Loki, Wolverine, Professor X and the Avengers. Explore story milestones, alternate versions and viewing routes."
+    },
+    {
+      "path": "artifact-histories/index.html",
+      "lane": "interactive",
+      "old_title": "Marvel Artifact Histories | Nexus Timeline",
+      "old_description": "Compare selected Marvel artifact custody, usage and alternate versions through interactive story timelines.",
+      "title": "Marvel Artifact Histories: Infinity Stones, Darkhold & More | Nexus Timeline",
+      "description": "Trace 35 Marvel artifacts and technologies through screen stories, from the Infinity Stones to Cerebro. Compare versions, users and key milestones."
+    },
+    {
+      "path": "explore/index.html",
+      "lane": "discovery",
+      "old_title": "Explore the Marvel Universe | Nexus Timeline",
+      "old_description": "Explore Marvel worlds, characters, timelines and alternate universes.",
+      "title": "Explore Marvel: Character Timelines, Maps & Story Guides | Nexus Timeline",
+      "description": "Find Marvel story guides, character journeys, artifact histories, universe comparisons, interactive maps and the encyclopedia in one place."
+    },
+    {
+      "path": "road-to-doomsday/index.html",
+      "lane": "doomsday",
+      "old_title": "Road to Avengers: Doomsday – Avengers, X-Men &amp; Fantastic Four Recap | Nexus Timeline",
+      "old_description": "Catch up on three Marvel storylines before Doomsday: the Avengers after Endgame, the X-Men timelines, and the Fantastic Four. See how the multiverse connects them.",
+      "title": "Road to Avengers: Doomsday: Avengers, X-Men & Fantastic Four Recap | Nexus Timeline",
+      "description": "Catch up on the three teams' released stories, from Endgame and Days of Future Past to First Steps. Follow crossover clues without treating speculation as fact."
+    },
+    {
+      "path": "doctor-doom-explained/index.html",
+      "lane": "doomsday",
+      "old_title": "Doctor Doom &amp; Incursions Explained | Nexus Timeline",
+      "old_description": "Understand the confirmed Doctor Doom clues, branching timelines, incursions and the unanswered questions before Avengers: Doomsday.",
+      "title": "Doctor Doom & Incursions Explained: Marvel Multiverse Guide | Nexus Timeline",
+      "description": "Understand Doctor Doom's confirmed screen clues, the difference between branching timelines and incursions, and the questions still unresolved before Doomsday."
+    },
+    {
+      "path": "sacred-timeline-explained/index.html",
+      "lane": "explanation",
+      "old_title": "The Sacred Timeline and TVA Explained | Nexus Timeline",
+      "old_description": "A beginner guide to variants, branches, the TVA and Loki’s timeline.",
+      "title": "What Is the Sacred Timeline? Loki, TVA & Variants Explained | Nexus Timeline",
+      "description": "Understand Loki's escape, the TVA, variants, branching timelines and the Temporal Loom. Follow the changes across both seasons of Loki."
+    },
+    {
+      "path": "infinity-stones/index.html",
+      "lane": "explanation",
+      "old_title": "All Six Infinity Stones Explained | Nexus Timeline",
+      "old_description": "The Space, Mind, Reality, Power, Time and Soul Stones, their objects, roles and connected films.",
+      "title": "The 6 Infinity Stones Explained: Powers & MCU History | Nexus Timeline",
+      "description": "Learn the six Infinity Stones, their powers and screen histories. Compare Thanos's original set with the versions borrowed during the Endgame Time Heist."
+    },
+    {
+      "path": "encyclopedia/baxter-foundation/index.html",
+      "lane": "encyclopedia",
+      "old_title": "Baxter Foundation | Nexus Timeline",
+      "old_description": "The research institute led by Franklin Storm in the 2015 Fantastic Four adaptation.",
+      "title": "Baxter Foundation in Fantastic Four (2015) Explained | Nexus Timeline",
+      "description": "What is the Baxter Foundation? Follow the 2015 research institute, Quantum Gate and Planet Zero, and distinguish it from the Baxter Building and Future Foundation."
+    },
+    {
+      "path": "encyclopedia/darkhold/index.html",
+      "lane": "encyclopedia",
+      "old_title": "Darkhold | Nexus Timeline",
+      "old_description": "A dangerous collection of dark spells that corrupts its users, including Wanda Maximoff.",
+      "title": "What Is the Darkhold? Marvel Screen History Explained | Nexus Timeline",
+      "description": "Follow the Darkhold from WandaVision to Multiverse of Madness, including dreamwalking, Wundagore and the destruction of the book's copies."
+    },
+    {
+      "path": "multiverse-earth-numbers/index.html",
+      "lane": "explanation",
+      "old_title": "Marvel Multiverse Explained: Every Earth Number (616, 838, 10005…) | Nexus Timeline",
+      "old_description": "Every Marvel universe seen on screen and its Earth number: Earth-616, 838, 828, 10005, the Spider-Verse Earths, the Void and more, plus the TVA, Sacred Timeline and incursions explained.",
+      "title": "Marvel Multiverse Earth Numbers: 616, 838, 828 & More | Nexus Timeline",
+      "description": "Compare selected Marvel screen universes and their Earth numbers, including Earth-616, Earth-838 and Earth-828. See how continuities and variants differ."
+    },
+    {
+      "path": "watch-planner/index.html",
+      "lane": "interactive",
+      "old_title": "Marvel Watch Planner | Nexus Timeline",
+      "old_description": "Choose a Marvel viewing route and track your watch progress.",
+      "title": "Marvel Watch Planner: Build Your Movie & Show Watchlist | Nexus Timeline",
+      "description": "Choose a Marvel viewing route, plan your available watch time and track progress on your device. Explore crossover preparation and character journeys."
+    },
+    {
+      "path": "universe-comparison/index.html",
+      "lane": "interactive",
+      "old_title": "Marvel Universe Comparisons | Nexus Timeline",
+      "old_description": "Compare Marvel screen realities, alternate versions and selected viewing routes.",
+      "title": "Compare Marvel Universes, Character Variants & Adaptations | Nexus Timeline",
+      "description": "Compare Marvel screen realities and alternate versions of characters, including different Fantastic Four and Spider-Man adaptations. Find related viewing routes."
+    }
+  ],
+  "measurement": {
+    "search_console_export": "not recovered in current file search; do not claim traffic changes",
+    "priority_basis": "editorial search intent and crossover relevance, not measured keyword volumes",
+    "comparison": "28-day periods after release; clicks, impressions, CTR, average position; segment query and landing-page cohorts"
+  },
+  "references": [
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+  ],
+  "qa": "pending full workflow"
+}
