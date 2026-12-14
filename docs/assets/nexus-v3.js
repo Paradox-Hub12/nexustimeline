@@ -46,7 +46,56 @@ $('#n7-season-search')?.addEventListener('input',renderEpisodeDashboard);$('#n7-
 function renderRoad(){const summary=$('[data-road-summary]');if(!summary)return;const all=new Set();const hide=$('[data-road-hide]').checked;for(const section of $$('[data-road-route]')){const items=$$('[data-road-item]',section);let watched=0;for(const item of items){const p=item.dataset.roadItem;all.add(p);const on=state.watched.includes(p);if(on)watched++;item.hidden=hide&&on;}const bar=$('[data-road-bar]',section);bar.max=items.length;bar.value=watched;$('[data-road-count]',section).textContent=`${watched}/${items.length} watched`;$('[data-road-empty]',section).hidden=!(hide&&watched===items.length);}const titles=[...all],n=titles.filter(p=>state.watched.includes(p)).length,next=titles.find(p=>!state.watched.includes(p));const bar=$('[data-road-total-bar]');bar.max=titles.length;bar.value=n;$('[data-road-total]').textContent=`${n} of ${titles.length} unique titles watched`;$('[data-road-next]').textContent=next?`Next suggested title: ${byPath.get(next)?.title||next}`:'All recommended titles marked watched. You are caught up on these routes.';}
 $('[data-road-hide]')?.addEventListener('change',renderRoad);
 const requestedRoute=new URLSearchParams(location.search).get('route');const routeSelect=$('#n3-plan');if(routeSelect&&requestedRoute&&requestedRoute.startsWith('doomsday-')&&[...routeSelect.options].some(x=>x.value===requestedRoute))routeSelect.value=requestedRoute;
-function refresh(){renderRoad();renderEpisodes();renderEpisodeDashboard();updateJourney();renderStats();renderLibrary();renderPlan();syncButtons();document.dispatchEvent(new Event('nexus:watch-change'));}
+
+/* Milestone 26: collection pages use real static title cards and the original local watch state. */
+const mnPred={"movies":x=>x.type==='Film'&&x.group!=='Spider-Verse (animated)',
+"series":x=>x.type==='Series'||x.group==='Marvel Television (ABC, Netflix, Hulu, Fox TV)',
+"animation":x=>x.type==='Animated'||x.group==='Classic animation'||x.group==='Spider-Verse (animated)',
+"specials":x=>x.type==='Special',
+"mcu":x=>x.group==='MCU',
+"x-men":x=>x.group==="Fox's X-Men universe",
+"spider-man":x=>['Sony\'s Spider-Man films','Sony\'s Spider-Man Universe','Spider-Verse (animated)'].includes(x.group),
+"fantastic-four":x=>x.group==="Fox's Fantastic Four"||x.path==='movies/the-fantastic-four-first-steps/',
+"other":x=>['Blade & the early films','Marvel Television (ABC, Netflix, Hulu, Fox TV)','Classic animation'].includes(x.group),
+"all":x=>true,
+"watchlist":x=>true,
+"watched":x=>true,
+"phase-1":x=>x.group==='MCU'&&x.phase===1,
+"phase-2":x=>x.group==='MCU'&&x.phase===2,
+"phase-3":x=>x.group==='MCU'&&x.phase===3,
+"phase-4":x=>x.group==='MCU'&&x.phase===4,
+"phase-5":x=>x.group==='MCU'&&x.phase===5,
+"phase-6":x=>x.group==='MCU'&&x.phase===6};
+function mnRows(id){return rows.filter(mnPred[id]||(()=>true));}
+function mnRefresh(){
+ const watched=new Set(state.watched),saved=new Set(state.saved);
+ for(const box of $('[data-mn-collection]')){
+  const id=box.dataset.mnCollection,all=mnRows(id),available=all.filter(released);
+  const n=available.filter(x=>watched.has(x.path)).length,total=available.length;
+  const count=$('[data-mn-count]',box),bar=$('.mn-bar',box);
+  if(count)count.textContent=id==='watchlist'?saved.size+' saved titles':id==='watched'?watched.size+' completed titles':n+' / '+total+' watched · '+(total?Math.round(100*n/total):0)+'%';
+  if(bar)progress(bar,n,total);
+ }
+ const lib=$('[data-mn-library]');if(!lib)return;
+ const id=lib.dataset.mnLibrary,q=($('#mn-search')?.value||'').trim().toLowerCase(),mode=$('#mn-status')?.value||'all';
+ let count=0;
+ for(const card of $('[data-mn-title]',lib)){
+  const p=card.dataset.mnTitle,x=byPath.get(p);if(!x)continue;
+  const done=watched.has(p),want=saved.has(p),out=released(x);
+  const personal=id==='watchlist'?want:id==='watched'?done:true;
+  const status=mode==='all'||mode==='watched'&&done||mode==='saved'&&want||mode==='upcoming'&&!out||mode==='unwatched'&&out&&!done;
+  const match=!q||[x.title,x.group,x.date,x.type].join(' ').toLowerCase().includes(q);
+  card.hidden=!(personal&&status&&match);if(!card.hidden)count++;
+  card.dataset.mnState=done?'watched':want?'saved':out?'unwatched':'upcoming';
+  const label=$('[data-mn-status]',card);
+  if(label)label.textContent=done?'✓ Watched':want?'◇ On watchlist':out?'Not marked watched':'Upcoming';
+ }
+ const status=$('#mn-result-count'),empty=$('#mn-empty');if(status)status.textContent=count+' title'+(count===1?'':'s');if(empty)empty.hidden=count!==0;
+}
+$('#mn-search')?.addEventListener('input',mnRefresh);
+$('#mn-status')?.addEventListener('change',mnRefresh);
+
+function refresh(){renderRoad();renderEpisodes();renderEpisodeDashboard();updateJourney();renderStats();renderLibrary();renderPlan();syncButtons();mnRefresh();document.dispatchEvent(new Event('nexus:watch-change'));}
 read();refresh();
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-set]'),g=b?.closest('[data-watch]');if(!g)return;e.stopPropagation();const p=g.dataset.watch,k=b.dataset.set,x=byPath.get(p);if(!x||!['watched','saved'].includes(k)||(k==='watched'&&!released(x))||(k==='saved'&&state.watched.includes(p)))return;const active=state[k].includes(p);if(active){state[k]=state[k].filter(v=>v!==p);if(k==='watched'){delete state.marked[p];delete state.episodes[p];}}else{state[k].push(p);if(k==='watched'){state.marked[p]=today;if(seasons[p])state.episodes[p]=Array.from({length:seasons[p].count},(_,i)=>i+1);state.saved=state.saved.filter(v=>v!==p);}else{delete state.marked[p];state.watched=state.watched.filter(v=>v!==p);}}store();refresh();toast(persistent?(active?'Removed from '+(k==='watched'?'watched titles':'watchlist'):k==='watched'?'Marked watched':'Added to watchlist'):'Updated for this page only: browser storage unavailable.');});
 $('#n3-library-filter')?.addEventListener('change',()=>{renderLibrary();syncButtons();});$('#n3-library-search')?.addEventListener('input',()=>{renderLibrary();syncButtons();});$('#n3-plan')?.addEventListener('change',()=>{renderPlan();syncButtons();});$('#n3-unwatched')?.addEventListener('change',()=>{renderPlan();syncButtons();});
