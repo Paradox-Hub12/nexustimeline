@@ -1,5 +1,5 @@
 {
-  "scope": "Inventory of all catalog titles for entity coverage. Not a completed screen-by-screen review.",
+  "scope": "Inventory of all catalog titles for entity coverage; starter dossiers added, full screen-by-screen entity extraction pending.",
   "date": "2026-12-14",
   "total": 132,
   "titles": [
@@ -932,12 +932,6 @@
     "Avengers Tower",
     "Sanctum Sanctorum",
     "Xavier's School",
-    "S.W.O.R.D.",
-    "Stark Industries",
-    "Red Room",
-    "A.I.M.",
-    "Damage Control",
-    "Oscorp",
     "Illuminati",
     "X-Men",
     "Guardians of the Galaxy",
@@ -955,5 +949,15 @@
     "Celestials",
     "Watchers",
     "Eternity"
+  ],
+  "completed_batches": [
+    {
+      "batch": 1,
+      "entries": 12
+    },
+    {
+      "batch": 2,
+      "entries": 6
+    }
   ]
 }

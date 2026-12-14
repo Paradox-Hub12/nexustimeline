@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-14",
+  "scope": "Targeted organisation dossiers; indexed source extracts, not exhaustive verification",
+  "entries": [
+    {
+      "id": "stark-industries",
+      "name": "Stark Industries",
+      "continuity": "MCU · main continuity",
+      "sources": [
+        {
+          "label": "AFI Catalog · Iron Man plot",
+          "url": "https://catalog.afi.com/Film/55497-IRON-MAN",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Iron Man 2 · production and plot context",
+          "url": "https://en.wikipedia.org/wiki/Iron_Man_2",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Damage Control history · Popverse",
+          "url": "https://www.thepopverse.com/ms-marvel-episode-1-mid-credits-scene-explained",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/iron-man/",
+          "Iron Man"
+        ],
+        [
+          "movies/iron-man-2/",
+          "Iron Man 2"
+        ],
+        [
+          "movies/iron-man-3/",
+          "Iron Man 3"
+        ],
+        [
+          "movies/spider-man-homecoming/",
+          "Spider-Man: Homecoming"
+        ],
+        [
+          "movies/avengers-endgame/",
+          "Avengers: Endgame"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    },
+    {
+      "id": "sword",
+      "name": "S.W.O.R.D.",
+      "continuity": "MCU · main continuity",
+      "sources": [
+        {
+          "label": "ComicBook.com · screen acronym and founding",
+          "url": "https://comicbook.com/marvel/news/wandavision-reveals-new-sword-acronym/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "TIME · Hayward and White Vision",
+          "url": "https://time.com/5942708/wandavision-what-happened/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · comics comparison",
+          "url": "https://www.gamesradar.com/what-is-sword-and-how-could-it-appear-in-the-marvel-cinematic-universe/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "shows/wandavision/",
+          "WandaVision"
+        ],
+        [
+          "movies/captain-marvel/",
+          "Captain Marvel (Maria’s earlier story)"
+        ],
+        [
+          "movies/the-marvels/",
+          "The Marvels (Monica’s later story)"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    },
+    {
+      "id": "red-room",
+      "name": "Red Room",
+      "continuity": "MCU · main continuity",
+      "sources": [
+        {
+          "label": "D23 · Thunderbolts character guide and Red Room history",
+          "url": "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Marvel Comics · Yelena reading list (comics only)",
+          "url": "https://share.marvel.com/comics/discover/2490/yelena-belovas-most-traumatic-moments",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/black-widow/",
+          "Black Widow"
+        ],
+        [
+          "movies/thunderbolts/",
+          "Thunderbolts* (later character history)"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    },
+    {
+      "id": "aim",
+      "name": "A.I.M. (Advanced Idea Mechanics)",
+      "continuity": "MCU · Iron Man 3",
+      "sources": [
+        {
+          "label": "D23 · Killian and A.I.M.",
+          "url": "https://d23.com/5-things-to-watch-this-week-september-7-2020/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Marvel Comics · Iron Monger reading list (comics context)",
+          "url": "https://share.marvel.com/comics/discover/2505/iron-monger",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/iron-man-3/",
+          "Iron Man 3"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    },
+    {
+      "id": "damage-control",
+      "name": "Department of Damage Control (DODC)",
+      "continuity": "MCU · main continuity",
+      "sources": [
+        {
+          "label": "Popverse · Homecoming to Ms. Marvel",
+          "url": "https://www.thepopverse.com/ms-marvel-episode-1-mid-credits-scene-explained",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "NME · Brand New Day ending",
+          "url": "https://www.nme.com/news/film/spider-man-brand-new-day-ending-explained-peter-parker-3959873",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "The Guardian · mutant-response interpretation",
+          "url": "https://www.theguardian.com/film/2026/aug/03/spider-man-brand-new-day-new-characters-new-flaws-new-tech-and-brain-exploding-future-consequences-discuss-with-spoilers",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/spider-man-homecoming/",
+          "Spider-Man: Homecoming"
+        ],
+        [
+          "movies/spider-man-no-way-home/",
+          "Spider-Man: No Way Home"
+        ],
+        [
+          "shows/ms-marvel/",
+          "Ms. Marvel"
+        ],
+        [
+          "movies/spider-man-brand-new-day/",
+          "Spider-Man: Brand New Day"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    },
+    {
+      "id": "oscorp",
+      "name": "Oscorp",
+      "continuity": "Raimi and Webb Spider-Man continuities",
+      "sources": [
+        {
+          "label": "Sony · Spider-Man (2002)",
+          "url": "https://www.sonypictures.com/movies/spiderman",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Sony · The Amazing Spider-Man",
+          "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Sony · The Amazing Spider-Man 2",
+          "url": "https://www.sonypictures.com/movies/theamazingspiderman2",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "ComicBook.com · No Way Home continuity detail",
+          "url": "https://comicbook.com/marvel/news/spider-man-no-way-home-confirms-oscorp-doesnt-exist-in-the-mcu-spoiler-willem-dafoe/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/spider-man/",
+          "Spider-Man (2002)"
+        ],
+        [
+          "movies/the-amazing-spider-man/",
+          "The Amazing Spider-Man"
+        ],
+        [
+          "movies/the-amazing-spider-man-2/",
+          "The Amazing Spider-Man 2"
+        ],
+        [
+          "movies/spider-man-no-way-home/",
+          "Spider-Man: No Way Home"
+        ]
+      ],
+      "remaining": "Full source review and appearance inventory"
+    }
+  ]
+}
