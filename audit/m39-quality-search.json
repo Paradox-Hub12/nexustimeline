@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "5657556728a3b7a261201adaa4dbb75a5e28b82c",
+  "baseline": {
+    "run": 49338698801,
+    "desktop": 586,
+    "mobile": 586,
+    "route_issues": 0,
+    "interaction_pass": 11,
+    "interaction_fail": 2,
+    "failed": [
+      "M32 relationship search, navigation and filters",
+      "M33/M34 comparison, tracks, selection and viewing links"
+    ]
+  },
+  "search": {
+    "indexed": 563,
+    "alias_groups": 84,
+    "skipped_alias_targets": [],
+    "facets": 6,
+    "typo": "bounded Damerau-Levenshtein fallback only when direct matches absent"
+  },
+  "fixes": [
+    "Home character count corrected",
+    "Journey search includes route aliases",
+    "Graph selection exposes stable selected entity identifier",
+    "Failed smoke assertions now retain traceback if message empty",
+    "CI structural dataset and ranking checks",
+    "Browser audit summary"
+  ],
+  "limitations": [
+    "Latest browser failure root cause not yet verified; detailed test rerun required",
+    "Browser smoke remains nonblocking pending investigation",
+    "External source links and claim-level content not comprehensively audited",
+    "No automatic asset deletion without usage verification"
+  ],
+  "next": "Review new CI output; fix failed interactions before declaring release certified; prioritize remaining 77 thin/unlinked catalog records."
+}

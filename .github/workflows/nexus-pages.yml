@@ -63,6 +63,11 @@ jobs:
       - name: Milestone 29 site-wide content and technical audit
         run: python3 scripts/audit_site.py
 
+      - name: M39 search ranking and interactive data integrity
+        run: |
+          node scripts/test_search.cjs
+          python3 scripts/audit_interactive_data.py
+
       - name: Local Chromium browser smoke audit
         continue-on-error: true
         run: |
@@ -75,6 +80,23 @@ jobs:
         with:
           name: nexus-site-audit
           path: audit-results/
+
+      - name: Summarize browser audit visibly
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path('audit-results/browser-smoke.json')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Browser quality report\n')
+              if not p.exists():
+                  f.write('Browser report unavailable; runtime checks not certified.\n')
+              else:
+                  r=json.loads(p.read_text()); failed=[x for x in r['interactions'] if not x['pass']]
+                  f.write(f"Desktop routes: {r['desktop_routes']} · Mobile routes: {r['mobile_samples']} · Route issues: {len(r['issues'])} · Failed interactions: {len(failed)}\n\n")
+                  for x in failed: f.write('- FAILED: '+x['test']+'\n')
+          PY
 
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3

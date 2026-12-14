@@ -34,7 +34,7 @@ with sync_playwright() as pw:
         except Exception as e:issues.append({'page':route,'type':'navigation_error','detail':str(e)[:500]})
     def test(name,fn):
         try:fn();checks.append({'test':name,'pass':True})
-        except Exception as e:checks.append({'test':name,'pass':False,'detail':str(e)[:500]})
+        except Exception as e:checks.append({'test':name,'pass':False,'detail':str(e)[:500] or traceback.format_exc()[-900:]})
     def go(route):
         current[0]=route;page.goto(base+route,wait_until='load')
     def watch():
@@ -87,9 +87,10 @@ with sync_playwright() as pw:
         page.locator('#nx-query').fill('Cerebro')
         assert page.locator('#nx-results button').count()>0
         page.locator('#nx-neighbors button').first.click()
-        assert page.locator('#nx-back').is_enabled()
+        assert page.locator('#nx-back').is_enabled(), 'Back should be enabled after neighbor selection'
         page.locator('#nx-back').click()
-        assert page.locator('#nx-focus h2').inner_text()=='Cerebro'
+        page.locator('#nx-focus[data-nx-selected="encyclopedia/cerebro/"]').wait_for(timeout=10000)
+        assert page.locator('#nx-focus h2').inner_text()=='Cerebro', 'Back should restore Cerebro'
         page.locator('#nx-edge-kind').select_option('screen_context')
         assert page.locator('#nx-neighbors article').count()>0
         page.screenshot(path=str(OUT/'relationship-explorer-desktop.png'))
@@ -102,10 +103,10 @@ with sync_playwright() as pw:
         assert page.locator('.nj-track').count()==2
         page.locator('#nj-compare').select_option('encyclopedia/mjolnir/')
         assert page.locator('.nj-panel').count()==2
-        assert page.locator('.nj-track').count()==4
+        assert page.locator('.nj-track').count()==4, 'Expected two Space Stone tracks and two Mjolnir tracks'
         b=page.locator('.nj-milestone').first
         b.click()
-        assert b.get_attribute('aria-expanded')=='false'
+        assert b.get_attribute('aria-expanded')=='false', 'Milestone should collapse'
         page.locator('#nj-reset').click()
         assert page.locator('.nj-panel').count()==1
         go('/character-journeys/?entry=characters/loki/')
@@ -114,7 +115,7 @@ with sync_playwright() as pw:
         page.locator('#nj-search').fill('Spider-Man')
         page.locator('#nj-search').fill('Peter Parker')
         page.locator('#nj-primary').select_option('characters/spider-man/')
-        assert 'Tom Holland' in page.locator('.nj-panel h2').first.inner_text()
+        assert 'Tom Holland' in page.locator('.nj-panel h2').first.inner_text(), 'Search should select Tom Holland profile'
         assert page.locator('#nj-watch article').count()>0
     test('M33/M34 comparison, tracks, selection and viewing links',nexus_journeys)
 
@@ -160,6 +161,21 @@ with sync_playwright() as pw:
         page.locator('#n38-reset').click()
         assert page.locator('#n3-plan').input_value()=='release'
     test('M37/M38 comparisons, route selection and saved planner preferences',nexus_compare_planner)
+    def nexus_search():
+        go('/search/?q=wanda&type=Characters')
+        page.locator('.n39-page .search-results a').first.wait_for(timeout=10000)
+        assert page.locator('.n39-page .search-results a').first.get_attribute('href').endswith('/characters/scarlet-witch/'), 'Wanda alias rank'
+        page.locator('.n39-page input').fill('Cerebo')
+        page.locator('.n39-page select').select_option('Encyclopedia')
+        assert 'approximate' in page.locator('.n39-page .search-status').inner_text(), 'Typo fallback label'
+        assert page.locator('.n39-page .search-results a').first.get_attribute('href').endswith('/encyclopedia/cerebro/'), 'Cerebro typo rank'
+        page.locator('[data-search-open]').click()
+        page.locator('.archive-search input').fill('tva')
+        page.locator('.archive-search select').select_option('Encyclopedia')
+        assert page.locator('.archive-search .search-results a').first.get_attribute('href').endswith('/encyclopedia/time-variance-authority/'), 'TVA alias rank'
+        page.keyboard.press('Escape')
+        assert not page.locator('.archive-search').is_visible(), 'Search dialog closes'
+    test('M39 alias, typo tolerance, filters and keyboard dismissal',nexus_search)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

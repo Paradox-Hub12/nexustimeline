@@ -29,3 +29,7 @@ M35+M36: advanced interactive event and Atlas filters in existing routes, 18 eve
 ## Batch H — 14 December 2026
 
 M37+M38: dedicated side-by-side comparison of eight screen settings, six identity comparisons, expanded existing personalized planner, journey-derived routes, combined Doomsday preparation and local session preferences. Existing watch state retained. Next M39 and technical/content QA.
+
+## Batch I — 14 December 2026
+
+M39 intelligent search and technical QA: shared alias-aware ranking, bounded spelling fallback, facets, full search page, structural data checks, browser diagnostics and audit summary. Baseline G browser report: 586 desktop and mobile routes, no route issues, 11/13 interaction checks passed. Two failed tests still need rerun and root-cause verification. Future: factual/source audit and coverage expansion; performance and design refinements based on measurements.
