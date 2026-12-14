@@ -1469,6 +1469,215 @@
         "encyclopedia/time-stone/",
         "characters/doctor-strange/"
       ]
+    },
+    {
+      "id": "encyclopedia/darkhold/",
+      "name": "Darkhold",
+      "category": "Mystical text",
+      "summary": "Trace the book's use and destruction, without merging other television or comics versions.",
+      "tracks": [
+        {
+          "label": "Wanda and forbidden knowledge",
+          "continuity": "Main MCU and alternate copies",
+          "steps": [
+            {
+              "label": "The book in Westview",
+              "detail": "Agatha possesses the book; Wanda later studies it after accepting the Scarlet Witch identity.",
+              "title": "shows/wandavision/"
+            },
+            {
+              "label": "Dreamwalking",
+              "detail": "Wanda uses its knowledge to act through another universe's Wanda; destruction of one copy interrupts the spell.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            },
+            {
+              "label": "The source at Wundagore",
+              "detail": "Wanda accesses the inscriptions at the mountain, while Strange uses a different copy to intervene.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            },
+            {
+              "label": "Destruction across worlds",
+              "detail": "Wanda brings down Wundagore and destroys the Darkhold copies; later appearances of Wanda alone would not prove the book has returned.",
+              "title": "movies/doctor-strange-in-the-multiverse-of-madness/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/what-to-watch-before-you-see-doctor-strange-in-the-multiverse-of-madness/",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+        "https://nerdist.com/article/doctor-strange-multiverse-of-madness-questions-answered/"
+      ],
+      "related": [
+        "characters/scarlet-witch/",
+        "characters/doctor-strange/",
+        "encyclopedia/book-of-vishanti/"
+      ],
+      "viewing": [
+        "shows/wandavision/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ]
+    },
+    {
+      "id": "encyclopedia/cerebro/",
+      "name": "Cerebro",
+      "category": "Mutant technology",
+      "summary": "Distinguish Xavier's detection technology from a hostile adaptation of its design.",
+      "tracks": [
+        {
+          "label": "Xavier's system",
+          "continuity": "Fox screen continuity",
+          "steps": [
+            {
+              "label": "Finding other mutants",
+              "detail": "The technology extends Charles's capacity to locate mutants, supporting the formation of a team.",
+              "title": "movies/x-men-first-class/"
+            },
+            {
+              "label": "A design exploited",
+              "detail": "Stryker's plot demonstrates that the same underlying capability can be redirected against mutants.",
+              "title": "movies/x2-x-men-united/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/",
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ],
+      "related": [
+        "characters/professor-x/",
+        "encyclopedia/stryker-cerebro/",
+        "encyclopedia/x-men/"
+      ],
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-first-class/"
+      ]
+    },
+    {
+      "id": "encyclopedia/stryker-cerebro/",
+      "name": "Stryker's Cerebro",
+      "category": "Mutant technology",
+      "summary": "A separate installation designed to turn Xavier's abilities against mutantkind.",
+      "tracks": [
+        {
+          "label": "A weaponized installation",
+          "continuity": "Fox original trilogy",
+          "steps": [
+            {
+              "label": "A second machine",
+              "detail": "Stryker develops another Cerebro and uses his son's abilities to control Xavier.",
+              "title": "movies/x2-x-men-united/"
+            },
+            {
+              "label": "Competing agendas",
+              "detail": "Magneto intervenes and redirects the threat toward humans; the X-Men work to stop it.",
+              "title": "movies/x2-x-men-united/"
+            },
+            {
+              "label": "The operation ends",
+              "detail": "The crisis at the facility ends without the machine accomplishing either mass attack.",
+              "title": "movies/x2-x-men-united/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ],
+      "related": [
+        "encyclopedia/cerebro/",
+        "encyclopedia/alkali-lake/",
+        "characters/professor-x/"
+      ],
+      "viewing": [
+        "movies/x2-x-men-united/"
+      ]
+    },
+    {
+      "id": "encyclopedia/quantum-gate-2015/",
+      "name": "Quantum Gate · 2015",
+      "category": "Dimensional technology",
+      "summary": "The 2015 adaptation's dimensional experiment, not Earth-828 technology.",
+      "tracks": [
+        {
+          "label": "From experiment to catastrophe",
+          "continuity": "Fantastic Four · 2015 reboot",
+          "steps": [
+            {
+              "label": "Prototype becomes a program",
+              "detail": "Reed's work attracts the Baxter Foundation and develops into a larger dimensional project.",
+              "title": "movies/fantastic-four-2015/"
+            },
+            {
+              "label": "Unapproved expedition",
+              "detail": "Reed, Johnny, Victor and Ben use the gate to reach Planet Zero; the incident transforms their lives.",
+              "title": "movies/fantastic-four-2015/"
+            },
+            {
+              "label": "Return to the other world",
+              "detail": "The dimensional project becomes central to the later confrontation involving Victor and Planet Zero.",
+              "title": "movies/fantastic-four-2015/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.imdb.com/title/tt1502712/plotsummary/"
+      ],
+      "related": [
+        "encyclopedia/baxter-foundation/",
+        "encyclopedia/planet-zero/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "viewing": [
+        "movies/fantastic-four-2015/"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentinels/",
+      "name": "Sentinels",
+      "category": "Mutant-hunting technology",
+      "summary": "Follow the threatened future and the intervention intended to prevent it.",
+      "tracks": [
+        {
+          "label": "Original future and changed history",
+          "continuity": "Fox Days of Future Past",
+          "steps": [
+            {
+              "label": "The future catastrophe",
+              "detail": "Advanced Sentinels threaten mutant survival and leave the remaining X-Men with few options.",
+              "title": "movies/x-men-days-of-future-past/"
+            },
+            {
+              "label": "Intervention in 1973",
+              "detail": "The mission targets the circumstances surrounding Trask's program and Mystique's actions.",
+              "title": "movies/x-men-days-of-future-past/"
+            },
+            {
+              "label": "An altered outcome",
+              "detail": "The closing future differs from the catastrophic opening; the film does not establish a complete inventory of all subsequent Sentinel technology.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/"
+      ],
+      "related": [
+        "encyclopedia/sentinel-dystopia/",
+        "encyclopedia/trask-industries/",
+        "characters/mystique/"
+      ],
+      "viewing": [
+        "movies/x-men-days-of-future-past/"
+      ]
     }
   ],
   "characters": [
@@ -2189,6 +2398,305 @@
         "encyclopedia/x-men/",
         "encyclopedia/mutants/",
         "characters/monica-rambeau/"
+      ]
+    },
+    {
+      "id": "characters/professor-x/",
+      "name": "Professor X · Charles Xavier",
+      "category": "X-Men",
+      "summary": "Compare the young founder, the older teacher and the isolated future seen in Logan.",
+      "tracks": [
+        {
+          "label": "Founding and changing history",
+          "continuity": "Fox prequel films",
+          "steps": [
+            {
+              "label": "An uneasy partnership",
+              "detail": "Charles and Erik organize a team against a common danger, but disagree about the future of mutants.",
+              "title": "movies/x-men-first-class/"
+            },
+            {
+              "label": "A crisis of faith",
+              "detail": "A younger Charles must confront his loss of purpose when Wolverine arrives with news of the future.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        },
+        {
+          "label": "The school and its enemies",
+          "continuity": "Fox original trilogy",
+          "steps": [
+            {
+              "label": "A refuge under threat",
+              "detail": "Stryker targets the school and exploits Xavier's telepathy through a second Cerebro.",
+              "title": "movies/x2-x-men-united/"
+            },
+            {
+              "label": "The cure dispute",
+              "detail": "The mutant cure threatens the balance between Xavier's approach and Magneto's movement.",
+              "title": "movies/x-men-the-last-stand/"
+            }
+          ]
+        },
+        {
+          "label": "A vulnerable future",
+          "continuity": "Logan · future setting",
+          "steps": [
+            {
+              "label": "Care and decline",
+              "detail": "An older Xavier depends on Logan, reversing their earlier roles as teacher and student.",
+              "title": "movies/logan/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://en.wikipedia.org/wiki/X2_%28film%29",
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://www.20thcenturystudios.com/movies/logan"
+      ],
+      "related": [
+        "characters/magneto/",
+        "encyclopedia/cerebro/",
+        "encyclopedia/x-men/"
+      ],
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "movies/logan/"
+      ]
+    },
+    {
+      "id": "characters/magneto/",
+      "name": "Magneto · Erik Lehnsherr",
+      "category": "X-Men",
+      "summary": "Follow the tension between solidarity with mutants and his disagreement with Xavier.",
+      "tracks": [
+        {
+          "label": "Alliance and separation",
+          "continuity": "Fox prequel films",
+          "steps": [
+            {
+              "label": "A shared enemy",
+              "detail": "Erik joins Charles to confront a threat during the Cold War, but their alliance does not settle their differing beliefs.",
+              "title": "movies/x-men-first-class/"
+            },
+            {
+              "label": "The historical intervention",
+              "detail": "Erik becomes part of the struggle to avert the Sentinel future; his choices can also endanger the mission.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        },
+        {
+          "label": "Rival and occasional ally",
+          "continuity": "Fox original trilogy",
+          "steps": [
+            {
+              "label": "Temporary cooperation",
+              "detail": "Facing Stryker, Magneto works with his former enemies but pursues his own goals with the second Cerebro.",
+              "title": "movies/x2-x-men-united/"
+            },
+            {
+              "label": "The cure conflict",
+              "detail": "The prospect of a mutant cure drives a confrontation with humans and the X-Men.",
+              "title": "movies/x-men-the-last-stand/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://en.wikipedia.org/wiki/X2_%28film%29",
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/"
+      ],
+      "related": [
+        "characters/professor-x/",
+        "characters/mystique/",
+        "encyclopedia/stryker-cerebro/"
+      ],
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/"
+      ]
+    },
+    {
+      "id": "characters/wolverine/",
+      "name": "Wolverine · Logan",
+      "category": "X-Men",
+      "summary": "Separate the Weapon X origin, history-changing mission and later future story.",
+      "tracks": [
+        {
+          "label": "Early history and aftermath",
+          "continuity": "Fox Wolverine films",
+          "steps": [
+            {
+              "label": "Weapon X",
+              "detail": "The program exploits Logan's regenerative ability and gives him an adamantium skeleton.",
+              "title": "movies/x-men-origins-wolverine/"
+            },
+            {
+              "label": "A new ordeal in Japan",
+              "detail": "Logan faces a threat that forces him to reckon with his apparent immortality.",
+              "title": "movies/the-wolverine/"
+            }
+          ]
+        },
+        {
+          "label": "A changed past",
+          "continuity": "Days of Future Past",
+          "steps": [
+            {
+              "label": "The future's emissary",
+              "detail": "His consciousness is sent into his younger body so he can help prevent the Sentinel catastrophe.",
+              "title": "movies/x-men-days-of-future-past/"
+            },
+            {
+              "label": "A different outcome",
+              "detail": "He awakens to changed circumstances; the film preserves his memory of the previous history.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        },
+        {
+          "label": "The last mission",
+          "continuity": "Logan · future setting",
+          "steps": [
+            {
+              "label": "Responsibility for others",
+              "detail": "A weary Logan cares for Xavier and encounters a young mutant whose safety forces him back into action.",
+              "title": "movies/logan/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+        "https://www.20thcenturystudios.com/movies/the-wolverine",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://www.20thcenturystudios.com/movies/logan"
+      ],
+      "related": [
+        "characters/professor-x/",
+        "encyclopedia/sentinel-dystopia/",
+        "encyclopedia/consciousness-time-travel/"
+      ],
+      "viewing": [
+        "movies/x-men-origins-wolverine/",
+        "movies/the-wolverine/",
+        "movies/x-men-days-of-future-past/",
+        "movies/logan/"
+      ]
+    },
+    {
+      "id": "characters/mystique/",
+      "name": "Mystique · Raven",
+      "category": "X-Men",
+      "summary": "The choices of a shapeshifter become central to the changed mutant future.",
+      "tracks": [
+        {
+          "label": "Identity and historical choice",
+          "continuity": "Fox prequel films",
+          "steps": [
+            {
+              "label": "Choosing her identity",
+              "detail": "Raven moves away from Charles's protective approach and aligns with Erik's acceptance of visible mutation.",
+              "title": "movies/x-men-first-class/"
+            },
+            {
+              "label": "A pivotal decision",
+              "detail": "The attempt to change the future centers on preventing Mystique's killing of Trask and its consequences.",
+              "title": "movies/x-men-days-of-future-past/"
+            }
+          ]
+        },
+        {
+          "label": "Magneto's ally",
+          "continuity": "Fox original trilogy",
+          "steps": [
+            {
+              "label": "Escape and infiltration",
+              "detail": "Her abilities help free Magneto and infiltrate the operation targeting mutants.",
+              "title": "movies/x2-x-men-united/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ],
+      "related": [
+        "characters/magneto/",
+        "characters/professor-x/",
+        "encyclopedia/sentinels/"
+      ],
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/"
+      ]
+    },
+    {
+      "id": "characters/winter-soldier/",
+      "name": "Bucky Barnes · Winter Soldier",
+      "category": "MCU",
+      "summary": "From wartime friendship through coerced service to an effort to reclaim agency.",
+      "tracks": [
+        {
+          "label": "Friendship, control and recovery",
+          "continuity": "Main MCU",
+          "steps": [
+            {
+              "label": "Steve's wartime friend",
+              "detail": "Bucky serves alongside Steve and is presumed lost during a mission.",
+              "title": "movies/captain-america-the-first-avenger/"
+            },
+            {
+              "label": "HYDRA's weapon",
+              "detail": "Steve discovers that his friend survived and has been conditioned to serve as an assassin.",
+              "title": "movies/captain-america-the-winter-soldier/"
+            },
+            {
+              "label": "The cost of the past",
+              "detail": "Bucky's history becomes central to the Avengers' internal conflict; he seeks help in Wakanda.",
+              "title": "movies/captain-america-civil-war/"
+            },
+            {
+              "label": "Rebuilding a life",
+              "detail": "After the Blip, Bucky works on confronting the harm associated with his past and cooperates with Sam.",
+              "title": "shows/the-falcon-and-the-winter-soldier/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/Bucky_Barnes_%28Marvel_Cinematic_Universe%29"
+      ],
+      "related": [
+        "characters/captain-america-steve-rogers/",
+        "characters/captain-america-sam-wilson/",
+        "encyclopedia/bucky-metal-arm/",
+        "encyclopedia/hydra/"
+      ],
+      "viewing": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "shows/the-falcon-and-the-winter-soldier/"
       ]
     }
   ],

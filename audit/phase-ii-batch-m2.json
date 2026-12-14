@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "6facb1980d326f3cfe2e4bda8745d89c575f6faa",
+  "scope": "Mega M2: existing character and artifact hubs, new interactive tracks, planner routes and dossier backlinks; no new page URLs. Sources reviewed as selected search extracts, not exhaustive canon review.",
+  "before": {
+    "characters": 16,
+    "artifacts": 30
+  },
+  "after": {
+    "characters": 21,
+    "artifacts": 35
+  },
+  "new_records": [
+    {
+      "id": "characters/professor-x/",
+      "tracks": 3,
+      "milestones": 5,
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "movies/logan/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://en.wikipedia.org/wiki/X2_%28film%29",
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://www.20thcenturystudios.com/movies/logan"
+      ]
+    },
+    {
+      "id": "characters/magneto/",
+      "tracks": 2,
+      "milestones": 4,
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://en.wikipedia.org/wiki/X2_%28film%29",
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/"
+      ]
+    },
+    {
+      "id": "characters/wolverine/",
+      "tracks": 3,
+      "milestones": 5,
+      "viewing": [
+        "movies/x-men-origins-wolverine/",
+        "movies/the-wolverine/",
+        "movies/x-men-days-of-future-past/",
+        "movies/logan/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+        "https://www.20thcenturystudios.com/movies/the-wolverine",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://www.20thcenturystudios.com/movies/logan"
+      ]
+    },
+    {
+      "id": "characters/mystique/",
+      "tracks": 2,
+      "milestones": 3,
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ]
+    },
+    {
+      "id": "characters/winter-soldier/",
+      "tracks": 1,
+      "milestones": 4,
+      "viewing": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/Bucky_Barnes_%28Marvel_Cinematic_Universe%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/darkhold/",
+      "tracks": 1,
+      "milestones": 4,
+      "viewing": [
+        "shows/wandavision/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "sources": [
+        "https://d23.com/what-to-watch-before-you-see-doctor-strange-in-the-multiverse-of-madness/",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+        "https://nerdist.com/article/doctor-strange-multiverse-of-madness-questions-answered/"
+      ]
+    },
+    {
+      "id": "encyclopedia/cerebro/",
+      "tracks": 1,
+      "milestones": 2,
+      "viewing": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-first-class/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/",
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/stryker-cerebro/",
+      "tracks": 1,
+      "milestones": 3,
+      "viewing": [
+        "movies/x2-x-men-united/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ]
+    },
+    {
+      "id": "encyclopedia/quantum-gate-2015/",
+      "tracks": 1,
+      "milestones": 3,
+      "viewing": [
+        "movies/fantastic-four-2015/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.imdb.com/title/tt1502712/plotsummary/"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentinels/",
+      "tracks": 1,
+      "milestones": 3,
+      "viewing": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://www.imdb.com/title/tt1877832/plotsummary/",
+        "https://www.digitalspy.com/movies/a844881/x-men-chronological-order-timeline/"
+      ]
+    }
+  ],
+  "precommit": {
+    "missing_internal_targets": [],
+    "route_references": 77,
+    "planner_routes": 10,
+    "duplicate_ids": 0,
+    "full_release_gate": "pending"
+  }
+}
