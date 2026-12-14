@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-14",
+  "scope": "Artifact starter dossiers; selected indexed extracts and screen summaries",
+  "entries": [
+    {
+      "id": "mjolnir",
+      "name": "Mjölnir",
+      "continuity": "MCU · Asgard",
+      "sources": [
+        {
+          "label": "TheWrap · ending and wielders",
+          "url": "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · Jane and the hammer",
+          "url": "https://www.gamesradar.com/thor-love-and-thunder-ending-explained/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/thor/",
+          "Thor"
+        ],
+        [
+          "movies/thor-ragnarok/",
+          "Thor: Ragnarok"
+        ],
+        [
+          "movies/avengers-endgame/",
+          "Avengers: Endgame"
+        ],
+        [
+          "movies/thor-love-and-thunder/",
+          "Thor: Love and Thunder"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "stormbreaker",
+      "name": "Stormbreaker",
+      "continuity": "MCU · Nidavellir",
+      "sources": [
+        {
+          "label": "GamesRadar+ · Gorr and Stormbreaker",
+          "url": "https://www.gamesradar.com/thor-love-and-thunder-ending-explained/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "TheWrap · final ownership",
+          "url": "https://www.thewrap.com/thor-love-and-thunder-ending-explained/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/avengers-infinity-war/",
+          "Avengers: Infinity War"
+        ],
+        [
+          "movies/avengers-endgame/",
+          "Avengers: Endgame"
+        ],
+        [
+          "movies/thor-love-and-thunder/",
+          "Thor: Love and Thunder"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "captain-america-shield",
+      "name": "Captain America’s shield",
+      "continuity": "MCU · main continuity",
+      "sources": [
+        {
+          "label": "D23 · Steve’s choice and Sam’s mantle",
+          "url": "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "The Direct · prop master on the changed design",
+          "url": "https://thedirect.com/article/avengers-endgame-captain-america-marvel-design-change",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/captain-america-the-first-avenger/",
+          "Captain America: The First Avenger"
+        ],
+        [
+          "movies/captain-america-civil-war/",
+          "Captain America: Civil War"
+        ],
+        [
+          "movies/avengers-endgame/",
+          "Avengers: Endgame"
+        ],
+        [
+          "shows/the-falcon-and-the-winter-soldier/",
+          "The Falcon and the Winter Soldier"
+        ],
+        [
+          "movies/captain-america-brave-new-world/",
+          "Captain America: Brave New World"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "darkhold",
+      "name": "Darkhold",
+      "continuity": "MCU · multiverse",
+      "sources": [
+        {
+          "label": "D23 · Wanda’s use of the Darkhold",
+          "url": "https://d23.com/5-things-you-need-to-know-about-marvel-studios-doctor-strange-in-the-multiverse-of-madness/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Film plot reference",
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Den of Geek · VisionQuest finale",
+          "url": "https://www.denofgeek.com/tv/visionquest-finale-post-credits-cene-scarlet-witch-return-avengers-doomsday/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · Feige on Wanda’s return",
+          "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/ahead-of-avengers-doomsday-kevin-feige-finally-reveals-how-they-got-wanda-back-in-the-visionquest-finale/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "shows/wandavision/",
+          "WandaVision"
+        ],
+        [
+          "movies/doctor-strange-in-the-multiverse-of-madness/",
+          "Doctor Strange in the Multiverse of Madness"
+        ],
+        [
+          "shows/visionquest/",
+          "VisionQuest (finale context)"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "book-of-vishanti",
+      "name": "Book of Vishanti",
+      "continuity": "MCU · multiverse",
+      "sources": [
+        {
+          "label": "Film plot reference",
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/doctor-strange-in-the-multiverse-of-madness/",
+          "Doctor Strange in the Multiverse of Madness"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "ebony-blade",
+      "name": "Ebony Blade",
+      "continuity": "MCU · Eternals credits",
+      "sources": [
+        {
+          "label": "ComicBook.com · director’s comments",
+          "url": "https://comicbook.com/marvel/news/eternals-set-up-so-much-chloe-zhao/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "GamesRadar+ · credits scene",
+          "url": "https://www.gamesradar.com/eternals-post-credits-scenes-harry-styles-who-voice-blade/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Marvel Comics · Black Knight reading list",
+          "url": "https://share.marvel.com/comics/discover/1432/black-knight",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/eternals/",
+          "Eternals"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "infinity-gauntlet",
+      "name": "Infinity Gauntlet",
+      "continuity": "MCU · Infinity Saga",
+      "sources": [
+        {
+          "label": "TIME · Eitri and the credits scene",
+          "url": "https://time.com/5516692/marvel-post-credit-scenes-breakdown/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "ComicBook.com · Endgame creators on Nano Gauntlet",
+          "url": "https://comicbook.com/marvel/news/avengers-endgame-how-iron-man-used-infinity-gauntlet-powers-russo-mcfeely-markus/",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "Infinity Stones · film reference",
+          "url": "https://en.wikipedia.org/wiki/Infinity_Stones",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/avengers-age-of-ultron/",
+          "Avengers: Age of Ultron"
+        ],
+        [
+          "movies/avengers-infinity-war/",
+          "Avengers: Infinity War"
+        ],
+        [
+          "movies/avengers-endgame/",
+          "Avengers: Endgame"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    },
+    {
+      "id": "eye-of-agamotto",
+      "name": "Eye of Agamotto",
+      "continuity": "MCU · mystical relic",
+      "sources": [
+        {
+          "label": "CinemaBlend · Sam Raimi interview",
+          "url": "https://www.cinemablend.com/interviews/why-doctor-strange-still-wears-the-eye-of-agamotto-after-avengers-endgame-according-to-sam-raimi",
+          "access": "indexed extract reviewed"
+        },
+        {
+          "label": "D23 · Doctor Strange’s journey",
+          "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+          "access": "indexed extract reviewed"
+        }
+      ],
+      "screen_context": [
+        [
+          "movies/doctor-strange/",
+          "Doctor Strange"
+        ],
+        [
+          "movies/avengers-infinity-war/",
+          "Avengers: Infinity War"
+        ],
+        [
+          "movies/spider-man-no-way-home/",
+          "Spider-Man: No Way Home"
+        ],
+        [
+          "movies/doctor-strange-in-the-multiverse-of-madness/",
+          "Doctor Strange in the Multiverse of Madness"
+        ]
+      ],
+      "remaining": "Full appearance inventory"
+    }
+  ]
+}

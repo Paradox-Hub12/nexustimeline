@@ -932,12 +932,6 @@
     "Illuminati",
     "X-Men",
     "Guardians of the Galaxy",
-    "Mjolnir",
-    "Stormbreaker",
-    "Captain America's shield",
-    "Darkhold",
-    "Book of Vishanti",
-    "Ebony Blade",
     "Arc Reactor",
     "Super Soldier Serum",
     "Vibranium",
@@ -960,6 +954,10 @@
       "batch": 3,
       "entries": 5,
       "updated_existing": 1
+    },
+    {
+      "batch": 4,
+      "entries": 8
     }
   ]
 }
