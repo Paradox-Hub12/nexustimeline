@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "81b7c93db1a6ecbf24f8bcec1d97c9faa94318fb",
+  "map": {
+    "nodes": [
+      {
+        "id": "616",
+        "label": "Earth-616",
+        "sub": "Main MCU",
+        "type": "earth",
+        "x": 450,
+        "y": 245,
+        "color": "#7fb6ff",
+        "description": "The main MCU screen reality. Earth-199999 is a historical reference label, not a second mapped world.",
+        "evidence": "Screen designation · Multiverse of Madness",
+        "links": [
+          [
+            "/mcu-timeline/",
+            "MCU timeline"
+          ],
+          [
+            "/road-to-doomsday/#avengers",
+            "Avengers route"
+          ],
+          [
+            "/movies/doctor-strange-in-the-multiverse-of-madness/",
+            "Multiverse of Madness"
+          ]
+        ]
+      },
+      {
+        "id": "838",
+        "label": "Earth-838",
+        "sub": "Illuminati",
+        "type": "earth",
+        "x": 150,
+        "y": 120,
+        "color": "#9ddbd4",
+        "description": "A separate reality visited by Strange and America Chavez. Its Illuminati includes different versions of familiar heroes.",
+        "evidence": "Released story · Multiverse of Madness",
+        "links": [
+          [
+            "/encyclopedia/illuminati/",
+            "Illuminati"
+          ],
+          [
+            "/movies/doctor-strange-in-the-multiverse-of-madness/",
+            "Film"
+          ]
+        ]
+      },
+      {
+        "id": "828",
+        "label": "Earth-828",
+        "sub": "Fantastic Four",
+        "type": "earth",
+        "x": 750,
+        "y": 120,
+        "color": "#ffcf68",
+        "description": "The retro-futuristic world of First Steps. Its family, technology and Galactus crisis belong to a separate continuity. The Fantastic Four emblem in the Thunderbolts* credits is a crossover clue, not proof of a specific completed journey.",
+        "evidence": "Released story · First Steps; credits clue · Thunderbolts*",
+        "links": [
+          [
+            "/movies/the-fantastic-four-first-steps/",
+            "First Steps"
+          ],
+          [
+            "/encyclopedia/fantastic-four/",
+            "Fantastic Four"
+          ],
+          [
+            "/road-to-doomsday/#fantastic-four",
+            "Fantastic Four route"
+          ]
+        ]
+      },
+      {
+        "id": "10005",
+        "label": "Earth-10005",
+        "sub": "Fox / Deadpool",
+        "type": "earth",
+        "x": 750,
+        "y": 365,
+        "color": "#c7a8ff",
+        "description": "Wade Wilson’s home reality is identified in Deadpool & Wolverine. Fox films include changed histories and variants; the identity of each returning character still needs individual confirmation.",
+        "evidence": "Screen designation · Deadpool & Wolverine",
+        "links": [
+          [
+            "/x-men-timeline/",
+            "X-Men timeline"
+          ],
+          [
+            "/movies/deadpool-and-wolverine/",
+            "Deadpool & Wolverine"
+          ],
+          [
+            "/road-to-doomsday/#x-men",
+            "X-Men route"
+          ]
+        ]
+      },
+      {
+        "id": "1127",
+        "label": "Earth-1127",
+        "sub": "Identity unknown",
+        "type": "earth",
+        "x": 750,
+        "y": 505,
+        "color": "#ffaf95",
+        "description": "Entertainment Weekly and GamesRadar report this number in the released Endgame: Encore TVA scene, where it is threatened by an incursion involving Earth-10005. Its identity and ultimate fate remain unknown.",
+        "evidence": "Reported released scene · Endgame: Encore (2026)",
+        "links": [
+          [
+            "/movies/avengers-endgame/",
+            "Endgame"
+          ],
+          [
+            "/encyclopedia/incursions/",
+            "Incursions"
+          ],
+          [
+            "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224",
+            "Entertainment Weekly report"
+          ]
+        ]
+      },
+      {
+        "id": "raimi",
+        "label": "Raimi world",
+        "sub": "Tobey Maguire",
+        "type": "earth",
+        "x": 150,
+        "y": 330,
+        "color": "#f5a6bd",
+        "description": "The screen continuity of the original Spider-Man trilogy. No Way Home provides a direct crossover with the main MCU. Earth-96283 is retained in the existing directory as an archive label.",
+        "evidence": "Released crossover · No Way Home",
+        "links": [
+          [
+            "/movies/spider-man/",
+            "Spider-Man"
+          ],
+          [
+            "/movies/spider-man-no-way-home/",
+            "No Way Home"
+          ]
+        ]
+      },
+      {
+        "id": "webb",
+        "label": "Webb world",
+        "sub": "Andrew Garfield",
+        "type": "earth",
+        "x": 150,
+        "y": 485,
+        "color": "#f5a6bd",
+        "description": "The Amazing Spider-Man continuity. Its Spider-Man appears in No Way Home; Earth-120703 is an archive designation, not asserted as an on-screen label.",
+        "evidence": "Released crossover · No Way Home",
+        "links": [
+          [
+            "/movies/the-amazing-spider-man/",
+            "The Amazing Spider-Man"
+          ],
+          [
+            "/movies/spider-man-no-way-home/",
+            "No Way Home"
+          ]
+        ]
+      },
+      {
+        "id": "tva",
+        "label": "TVA",
+        "sub": "Outside ordinary time",
+        "type": "realm",
+        "x": 450,
+        "y": 70,
+        "color": "#a9e6bf",
+        "description": "The Time Variance Authority is an organisation and setting outside ordinary timeline travel. It is not a numbered Earth.",
+        "evidence": "Released story · Loki; Deadpool & Wolverine",
+        "links": [
+          [
+            "/encyclopedia/time-variance-authority/",
+            "TVA dossier"
+          ],
+          [
+            "/shows/loki-season-2/",
+            "Loki Season 2"
+          ],
+          [
+            "/places/tva/",
+            "Atlas"
+          ]
+        ]
+      },
+      {
+        "id": "void",
+        "label": "The Void",
+        "sub": "Not an Earth",
+        "type": "realm",
+        "x": 450,
+        "y": 445,
+        "color": "#a9e6bf",
+        "description": "A setting reached through pruning in Loki and revisited in Deadpool & Wolverine. It is not another numbered Earth.",
+        "evidence": "Released story · Loki; Deadpool & Wolverine",
+        "links": [
+          [
+            "/places/the-void/",
+            "Void atlas"
+          ],
+          [
+            "/movies/deadpool-and-wolverine/",
+            "Deadpool & Wolverine"
+          ]
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "a": "616",
+        "b": "838",
+        "kind": "screen",
+        "label": "Strange and America visit Earth-838",
+        "source": "Multiverse of Madness",
+        "url": "/movies/doctor-strange-in-the-multiverse-of-madness/"
+      },
+      {
+        "a": "616",
+        "b": "raimi",
+        "kind": "screen",
+        "label": "Raimi Spider-Man reaches the MCU",
+        "source": "No Way Home",
+        "url": "/movies/spider-man-no-way-home/"
+      },
+      {
+        "a": "616",
+        "b": "webb",
+        "kind": "screen",
+        "label": "Webb Spider-Man reaches the MCU",
+        "source": "No Way Home",
+        "url": "/movies/spider-man-no-way-home/"
+      },
+      {
+        "a": "616",
+        "b": "tva",
+        "kind": "screen",
+        "label": "A 2012 Loki variant enters the TVA story",
+        "source": "Loki Season 1",
+        "url": "/shows/loki-season-1/"
+      },
+      {
+        "a": "tva",
+        "b": "10005",
+        "kind": "screen",
+        "label": "TVA intervenes in Wade’s world",
+        "source": "Deadpool & Wolverine",
+        "url": "/movies/deadpool-and-wolverine/"
+      },
+      {
+        "a": "tva",
+        "b": "void",
+        "kind": "screen",
+        "label": "Pruning is linked to the Void",
+        "source": "Loki",
+        "url": "/shows/loki-season-1/"
+      },
+      {
+        "a": "10005",
+        "b": "void",
+        "kind": "screen",
+        "label": "Wade and Wolverine reach the Void",
+        "source": "Deadpool & Wolverine",
+        "url": "/movies/deadpool-and-wolverine/"
+      },
+      {
+        "a": "616",
+        "b": "828",
+        "kind": "clue",
+        "label": "Fantastic Four emblem appears on approaching craft; origin and arrival not proven by this image alone",
+        "source": "Thunderbolts* credits",
+        "url": "/movies/thunderbolts/"
+      },
+      {
+        "a": "10005",
+        "b": "1127",
+        "kind": "reported",
+        "label": "Reported incursion warning; final outcome not established",
+        "source": "Endgame: Encore · Entertainment Weekly",
+        "url": "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224"
+      }
+    ],
+    "scope": "Selected conceptual story links; no canonical distances or unreleased outcome.",
+    "sources": [
+      "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+      "https://en.wikipedia.org/wiki/Multiverse_%28Marvel_Cinematic_Universe%29",
+      "https://ew.com/avengers-endgame-encore-bonus-scenes-doomsday-12138224",
+      "https://www.gamesradar.com/entertainment/marvel-movies/5-predictions-we-have-for-avengers-doomsday-after-watching-avengers-endgame-encore/"
+    ]
+  },
+  "relationship": {
+    "nodes": 361,
+    "edges": 911,
+    "source": "docs/assets/relationship-seed.json",
+    "limitations": "Register-derived links, not verified exact relationships. One-hop graph with complete filtered list."
+  },
+  "qa": "Source route checks and browser smoke additions; runtime and live deployment pending."
+}

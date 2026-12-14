@@ -13,3 +13,7 @@ Incremental 12+13 release: 14 organization/institution dossiers, 18 event dossie
 ## Batch D — 14 December 2026
 
 25 new science/ability dossiers; 132 catalog records structurally checked against 13 versioned registers. 79 have registered dossier links; 53 have none, 24 have 1–2. This is a measurable gap queue, not full claim-level content verification. Relationship seed contains typed editorial edges with register provenance. Next: M31+M32 multiverse map and relationship explorer; preserve uncertainty and continuity boundaries.
+
+## Batch E — 14 December 2026
+
+M31 and M32: dedicated multiverse map and relationship explorer, source-labelled map edges, Earth-1127 reported context, searchable graph with filters, navigation integration, and browser interaction tests. Next: M33+M34 artifact histories and character journeys.

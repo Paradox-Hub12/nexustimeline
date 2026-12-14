@@ -67,6 +67,34 @@ with sync_playwright() as pw:
         for i, el in enumerate(page.locator('.map-canvas').all()):
             el.screenshot(path=str(OUT/f'atlas-desktop-{i+1}.png'))
     for name,fn in [('watch history across collections',watch),('planner populates',planner),('theory prediction persistence',theory),('explained navigation',explained),('atlas label contrast',atlas_labels)]:test(name,fn)
+
+    def nexus_map():
+        go('/multiverse-map/')
+        assert page.locator('[data-map-node]').count()==9
+        page.locator('[data-map-choice="1127"]').click()
+        assert page.locator('#world-1127').is_visible()
+        assert not page.locator('#world-616').is_visible()
+        page.locator('[data-map-filter="reported"]').uncheck()
+        assert page.locator('[data-map-record="reported"]').count()==1
+        assert not page.locator('[data-map-record="reported"]').is_visible()
+        page.locator('#nx-map-reset').click()
+        assert page.locator('#world-616').is_visible()
+        page.screenshot(path=str(OUT/'multiverse-map-desktop.png'))
+    def nexus_graph():
+        go('/relationship-explorer/?entry=encyclopedia/cerebro/')
+        page.locator('#nx-focus h2').filter(has_text='Cerebro').wait_for(timeout=10000)
+        assert page.locator('#nx-neighbors article').count()>0
+        page.locator('#nx-query').fill('Cerebro')
+        assert page.locator('#nx-results button').count()>0
+        page.locator('#nx-neighbors button').first.click()
+        assert page.locator('#nx-back').is_enabled()
+        page.locator('#nx-back').click()
+        assert page.locator('#nx-focus h2').inner_text()=='Cerebro'
+        page.locator('#nx-edge-kind').select_option('screen_context')
+        assert page.locator('#nx-neighbors article').count()>0
+        page.screenshot(path=str(OUT/'relationship-explorer-desktop.png'))
+    test('M31 multiverse selection and evidence filters',nexus_map)
+    test('M32 relationship search, navigation and filters',nexus_graph)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -90,6 +118,23 @@ with sync_playwright() as pw:
         checks.append({'test':'atlas mobile scrolling','pass':True})
     except Exception as e:
         checks.append({'test':'atlas mobile scrolling','pass':False,'detail':str(e)[:500]})
+    try:
+        mobile_current[0]='/multiverse-map/'
+        m.goto(base+'/multiverse-map/',wait_until='load')
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.locator('[data-map-choice="1127"]').tap()
+        assert m.locator('#world-1127').is_visible()
+        m.screenshot(path=str(OUT/'multiverse-map-mobile.png'))
+        mobile_current[0]='/relationship-explorer/'
+        m.goto(base+'/relationship-explorer/',wait_until='load')
+        m.locator('#nx-neighbors article').first.wait_for(timeout=10000)
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.locator('#nx-neighbors button').first.tap()
+        assert m.locator('#nx-back').is_enabled()
+        m.screenshot(path=str(OUT/'relationship-explorer-mobile.png'))
+        checks.append({'test':'M31/M32 mobile interaction and overflow','pass':True})
+    except Exception as e:
+        checks.append({'test':'M31/M32 mobile interaction and overflow','pass':False,'detail':str(e)[:500]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
