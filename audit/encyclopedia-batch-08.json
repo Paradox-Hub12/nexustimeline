@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-14",
+  "scope": "Expanded subject inventory; not an exhaustive catalog audit",
+  "entries": [
+    {
+      "id": "skrulls",
+      "name": "Skrulls",
+      "category": "Species & civilizations",
+      "continuity": "MCU · cosmic",
+      "intro": "Shape-shifting aliens whose displaced communities become entangled with Earth.",
+      "screen_context": [
+        "movies/captain-marvel/",
+        "shows/secret-invasion/",
+        "movies/the-marvels/"
+      ],
+      "source": "https://d23.com/meet-the-characters-of-marvel-studios-secret-invasion/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "kree",
+      "name": "Kree",
+      "category": "Species & civilizations",
+      "continuity": "MCU · cosmic",
+      "intro": "An interstellar civilization historically governed by the Supreme Intelligence.",
+      "screen_context": [
+        "movies/captain-marvel/",
+        "movies/guardians-of-the-galaxy/",
+        "movies/the-marvels/"
+      ],
+      "source": "https://d23.com/meet-the-characters-of-marvel-studios-the-marvels/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "chitauri",
+      "name": "Chitauri",
+      "category": "Species & civilizations",
+      "continuity": "MCU · Infinity Saga",
+      "intro": "An alien military force used by Loki and Thanos.",
+      "screen_context": [
+        "movies/the-avengers/",
+        "movies/avengers-endgame/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "asgardians",
+      "name": "Asgardians",
+      "category": "Species & civilizations",
+      "continuity": "MCU · Nine Realms",
+      "intro": "The people of Asgard, including its royal family and surviving refugees.",
+      "screen_context": [
+        "movies/thor/",
+        "movies/thor-ragnarok/",
+        "movies/thor-love-and-thunder/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "frost-giants",
+      "name": "Frost Giants",
+      "category": "Species & civilizations",
+      "continuity": "MCU · Jotunheim",
+      "intro": "The inhabitants of Jotunheim led by Laufey in Thor.",
+      "screen_context": [
+        "movies/thor/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "dark-elves",
+      "name": "Dark Elves",
+      "category": "Species & civilizations",
+      "continuity": "MCU · Svartalfheim",
+      "intro": "An ancient people whose leader Malekith seeks to restore darkness.",
+      "screen_context": [
+        "movies/thor-the-dark-world/"
+      ],
+      "source": "https://d23.com/a-to-z/thor-the-dark-world-film/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "eternals",
+      "name": "Eternals",
+      "category": "Teams",
+      "continuity": "MCU · cosmic",
+      "intro": "Celestial-created beings sent to Earth to protect humans from Deviants.",
+      "screen_context": [
+        "movies/eternals/"
+      ],
+      "source": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "deviants",
+      "name": "Deviants",
+      "category": "Species & civilizations",
+      "continuity": "MCU · cosmic",
+      "intro": "Creatures introduced as the ancient adversaries of the Eternals.",
+      "screen_context": [
+        "movies/eternals/"
+      ],
+      "source": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "nova-corps",
+      "name": "Nova Corps",
+      "category": "Organisations",
+      "continuity": "MCU · Xandar",
+      "intro": "The security force associated with Xandar and the Nova Empire.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-infinity-war/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "ravagers",
+      "name": "Ravagers",
+      "category": "Teams",
+      "continuity": "MCU · cosmic",
+      "intro": "Loose spacefaring crews with their own codes and leaders.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/guardians-of-the-galaxy-vol-3/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "dora-milaje",
+      "name": "Dora Milaje",
+      "category": "Teams",
+      "continuity": "MCU · Wakanda",
+      "intro": "Wakanda’s elite all-female warriors associated with the protection of the nation and its leadership.",
+      "screen_context": [
+        "movies/black-panther/",
+        "movies/avengers-infinity-war/",
+        "movies/black-panther-wakanda-forever/"
+      ],
+      "source": "https://d23.com/meet-the-new-characters-of-black-panther-wakanda-forever/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "masters-of-the-mystic-arts",
+      "name": "Masters of the Mystic Arts",
+      "category": "Organisations",
+      "continuity": "MCU · Earth",
+      "intro": "Sorcerers who train at Kamar-Taj and protect Earth from magical threats.",
+      "screen_context": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "source": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "the-hand",
+      "name": "The Hand",
+      "category": "Organisations",
+      "continuity": "Marvel Television · Defenders stories",
+      "intro": "A secretive organization of antagonists in the street-level Marvel series.",
+      "screen_context": [
+        "shows/daredevil/",
+        "shows/iron-fist/",
+        "shows/the-defenders/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_teams_and_organizations",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "spider-society",
+      "name": "Spider Society",
+      "category": "Teams",
+      "continuity": "Sony · animated Spider-Verse",
+      "intro": "Miguel O’Hara’s organization of Spider-People from across realities.",
+      "screen_context": [
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "source": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "incursions",
+      "name": "Incursions",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · multiverse",
+      "intro": "A destructive collision or overlap between universes.",
+      "screen_context": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "source": "https://comicbook.com/movies/feature/everything-you-need-to-know-about-the-mcu-multiverse-before-avengers-doomsday/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "anchor-beings",
+      "name": "Anchor beings",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · Deadpool & Wolverine",
+      "intro": "Individuals described by Paradox as important to the stability of a particular universe.",
+      "screen_context": [
+        "movies/deadpool-and-wolverine/",
+        "movies/logan/"
+      ],
+      "source": "https://comicbook.com/movies/news/deadpool-and-wolverine-anchor-being-mcu-iron-man-robert-downey-jr-kevin-feige/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "nexus-events",
+      "name": "Nexus events",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · Loki",
+      "intro": "Deviations that the original TVA treats as threats to its preferred timeline.",
+      "screen_context": [
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ],
+      "source": "https://comicbook.com/movies/feature/everything-you-need-to-know-about-the-mcu-multiverse-before-avengers-doomsday/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "canon-events",
+      "name": "Canon events",
+      "category": "Cosmic concepts",
+      "continuity": "Sony · animated Spider-Verse",
+      "intro": "Recurring experiences that Miguel O’Hara believes are necessary for Spider-People’s realities.",
+      "screen_context": [
+        "movies/spider-man-across-the-spider-verse/"
+      ],
+      "source": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "dreamwalking",
+      "name": "Dreamwalking",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · mystical multiverse",
+      "intro": "Darkhold-associated magic allowing a practitioner to inhabit an alternate self.",
+      "screen_context": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "sentinels",
+      "name": "Sentinels",
+      "category": "Technology",
+      "continuity": "Fox X-Men · alternate timelines",
+      "intro": "Robotic weapons designed to identify and pursue mutants.",
+      "screen_context": [
+        "movies/x-men-days-of-future-past/",
+        "shows/x-men-97/"
+      ],
+      "source": "https://www.rottentomatoes.com/m/x_men_days_of_future_past",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "weapon-x",
+      "name": "Weapon X",
+      "category": "Organisations",
+      "continuity": "Fox X-Men · separate histories",
+      "intro": "A covert experimentation programme associated with Wolverine.",
+      "screen_context": [
+        "movies/x-men-origins-wolverine/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-apocalypse/"
+      ],
+      "source": "https://www.filmsite.org/series-xmen7.html",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "time-ripper",
+      "name": "Time Ripper",
+      "category": "Technology",
+      "continuity": "MCU · Deadpool & Wolverine",
+      "intro": "A fictional machine created by Paradox’s rogue TVA operation to accelerate a timeline’s destruction.",
+      "screen_context": [
+        "movies/deadpool-and-wolverine/"
+      ],
+      "source": "https://comicbook.com/movies/news/deadpool-and-wolverine-anchor-being-mcu-iron-man-robert-downey-jr-kevin-feige/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "bloodstone",
+      "name": "Bloodstone",
+      "category": "Artifacts",
+      "continuity": "MCU · supernatural",
+      "intro": "A magical object inherited by the Bloodstone family and contested by monster hunters.",
+      "screen_context": [
+        "shows/werewolf-by-night/"
+      ],
+      "source": "https://www.gamesradar.com/werewolf-by-night-bloodstone-marvel/",
+      "verification": "starter dossier; claim-level checks pending"
+    },
+    {
+      "id": "sling-rings",
+      "name": "Sling Rings",
+      "category": "Artifacts",
+      "continuity": "MCU · mystical arts",
+      "intro": "Devices used by sorcerers to open magical portals.",
+      "screen_context": [
+        "movies/doctor-strange/",
+        "movies/spider-man-no-way-home/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "source": "https://www.gamespot.com/articles/deadpool-and-wolverine-ending-explained-what-it-means-for-the-mcus-x-men/1100-6525300/",
+      "verification": "starter dossier; claim-level checks pending"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "scope": "Initial seven-batch subject queue addressed; systematic screen-title extraction and claim verification remain pending.",
+  "scope": "Initial seven batches and expanded eighth batch completed as starter dossiers; full catalog extraction and claim verification remain pending.",
   "date": "2026-12-14",
   "total": 132,
   "titles": [
@@ -958,6 +958,10 @@
     {
       "batch": 7,
       "entries": 3
+    },
+    {
+      "batch": 8,
+      "entries": 24
     }
   ]
 }
