@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "6bae0d4eb0206c35c07e55a4c3abb3cc7328e5e3",
+  "scope": "Mega M, first depth pass: existing guides and dossiers; no new URLs or changes to search/sitemap inventory. Selected source extracts and editorial interpretation; no unreleased story claims.",
+  "records": [
+    {
+      "path": "docs/road-to-doomsday/index.html",
+      "heading": "What each team brings to the crossover",
+      "sections": 4,
+      "words": 231,
+      "internal_links": 12,
+      "sources": [
+        "https://d23.com/captain-america-civil-war-what-you-need-to-know-before-you-see-it/",
+        "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://thewaltdisneycompany.com/news/kevin-feige-fantastic-four/"
+      ]
+    },
+    {
+      "path": "docs/x-men-timeline/index.html",
+      "heading": "Why Days of Future Past changes the viewing order",
+      "sections": 3,
+      "words": 153,
+      "internal_links": 9,
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-first-class",
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past"
+      ]
+    },
+    {
+      "path": "docs/sacred-timeline-explained/index.html",
+      "heading": "How Loki changes the rules of the TVA",
+      "sections": 3,
+      "words": 165,
+      "internal_links": 7,
+      "sources": [
+        "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+        "https://ew.com/tv/loki-season-2-finale-explained/",
+        "https://www.gamesradar.com/loki-season-2-episode-6-ending-explained-recap-yggdrasil-renslayer/"
+      ]
+    },
+    {
+      "path": "docs/infinity-stones/index.html",
+      "heading": "The Time Heist: why there are two histories for each Stone",
+      "sections": 3,
+      "words": 147,
+      "internal_links": 6,
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.gamesradar.com/mcu-recap-marvel-cinematic-universe/4/"
+      ]
+    },
+    {
+      "path": "docs/marvel-events/index.html",
+      "heading": "How the Avengers' victories create later conflicts",
+      "sections": 3,
+      "words": 162,
+      "internal_links": 7,
+      "sources": [
+        "https://d23.com/captain-america-civil-war-what-you-need-to-know-before-you-see-it/",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/"
+      ]
+    },
+    {
+      "path": "docs/encyclopedia/baxter-foundation/index.html",
+      "heading": "How the Foundation creates the 2015 team",
+      "sections": 3,
+      "words": 139,
+      "internal_links": 6,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+        "https://www.rogerebert.com/reviews/fantastic-four-2015",
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
+      ]
+    },
+    {
+      "path": "docs/encyclopedia/darkhold/index.html",
+      "heading": "From Westview to Wundagore: what the book changes",
+      "sections": 3,
+      "words": 142,
+      "internal_links": 6,
+      "sources": [
+        "https://d23.com/5-things-you-need-to-know-about-marvel-studios-doctor-strange-in-the-multiverse-of-madness/",
+        "https://www.radiotimes.com/movies/doctor-strange-2-ending-explained/",
+        "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+      ]
+    },
+    {
+      "path": "docs/doctor-doom-explained/index.html",
+      "heading": "A practical guide to multiverse mechanisms",
+      "sections": 3,
+      "words": 128,
+      "internal_links": 7,
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+        "https://www.denofgeek.com/movies/doctor-strange-multiverse-of-madness-ending-mcu/"
+      ]
+    }
+  ],
+  "precommit": {
+    "unique_changed_pages": 8,
+    "internal_targets_validated_against_base_tree": true,
+    "omitted_missing_targets": [],
+    "full_browser_and_release_gate": "pending GitHub workflow",
+    "external_claim_review": "partial, not exhaustive"
+  }
+}
