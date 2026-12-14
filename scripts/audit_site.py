@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Nexus M29: reproducible full-tree technical/content inventory. Not factual certification."""
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+from collections import Counter, defaultdict
+import json, re, csv, subprocess, shutil, sys
+from datetime import date
+ROOT=Path('docs').resolve()
+OUT=Path('audit-results'); OUT.mkdir(exist_ok=True)
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.ids=[]; self.refs=[]; self.headings=[]; self.title=[]; self.main=[]; self.meta={}; self.canonical=[]; self.alt_missing=0; self.images=0; self.details=[]; self.inmain=0; self.skip=0; self.intitle=False; self.inheading=None; self.insummary=False; self.summary=[]; self.detailsstack=[]; self.hasviewport=False; self.lang=''; self.active=[]; self.nav=False
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='html': self.lang=a.get('lang','')
+        if tag=='main': self.inmain+=1
+        if tag in ('script','style','svg'): self.skip+=1
+        if tag=='title': self.intitle=True
+        if tag in ('h1','h2','h3'): self.inheading=[tag,'']
+        if a.get('id'): self.ids.append(a['id'])
+        if tag=='meta':
+            k=a.get('name') or a.get('property')
+            if k: self.meta[k]=a.get('content','')
+        if tag=='link' and a.get('rel')=='canonical': self.canonical.append(a.get('href',''))
+        for k in ('href','src','poster','action'):
+            if a.get(k): self.refs.append((tag,k,a[k],self.getpos()[0]))
+        if tag=='img':
+            self.images+=1
+            if 'alt' not in a: self.alt_missing+=1
+        if tag=='details': self.detailsstack.append(a.get('class',''))
+        if tag=='summary': self.insummary=True; self.summary=[]
+        if tag=='a' and a.get('aria-current')=='page': self.active.append(a.get('href',''))
+    def handle_endtag(self,tag):
+        if tag=='main': self.inmain=max(0,self.inmain-1)
+        if tag in ('script','style','svg'): self.skip=max(0,self.skip-1)
+        if tag=='title': self.intitle=False
+        if self.inheading and self.inheading[0]==tag: self.headings.append(self.inheading); self.inheading=None
+        if tag=='summary':
+            self.details.append((' '.join(self.summary).strip(),self.detailsstack[-1] if self.detailsstack else ''))
+            self.insummary=False
+        if tag=='details' and self.detailsstack: self.detailsstack.pop()
+    def handle_data(self,data):
+        if self.intitle: self.title.append(data)
+        if self.inheading and not self.skip: self.inheading[1]+=data
+        if self.insummary and not self.skip: self.summary.append(data)
+        if self.inmain and not self.skip: self.main.append(data)
+def route(path):
+    s=path.relative_to(ROOT).as_posix()
+    return '/'+(s[:-10] if s.endswith('index.html') else s)
+def resolve(p,url):
+    u=urlsplit(url)
+    if u.scheme not in ('','http','https') or (u.netloc and u.netloc not in ('nexustimeline.com','www.nexustimeline.com')): return None
+    path=unquote(u.path)
+    if not path: dest=p
+    elif path.startswith('/'): dest=ROOT/path.lstrip('/')
+    else: dest=p.parent/path
+    dest=dest.resolve()
+    if not dest.is_relative_to(ROOT): return None
+    if dest.is_dir() or path.endswith('/'): dest=dest/'index.html'
+    return dest,unquote(u.fragment)
+pages={}; issue=[]; inventory=[]; ext=Counter(); duplicate_titles=defaultdict(list); duplicate_copy=defaultdict(list)
+def flag(p,kind,detail,severity='review'):
+    issue.append({'page':route(p),'type':kind,'severity':severity,'detail':detail})
+for p in sorted(ROOT.rglob('*.html')):
+    raw=p.read_text(encoding='utf-8'); parser=Page()
+    try: parser.feed(raw); parser.close()
+    except Exception as e: flag(p,'parse_error',str(e),'error')
+    pages[p]=parser
+    title=' '.join(parser.title).strip(); content=' '.join(' '.join(parser.main).split())
+    h1=[h[1].strip() for h in parser.headings if h[0]=='h1']
+    private='noindex' in parser.meta.get('robots','').lower()
+    description=parser.meta.get('description','')
+    if not title: flag(p,'missing_title','No document title','error')
+    else: duplicate_titles[title].append(p)
+    if not description and not private and p.name!='404.html': flag(p,'missing_description','No meta description')
+    if len(h1)!=1: flag(p,'h1_count',str(len(h1)))
+    if not parser.lang: flag(p,'missing_lang','No HTML language')
+    if 'viewport' not in parser.meta: flag(p,'missing_viewport','No viewport metadata')
+    if parser.alt_missing: flag(p,'missing_image_alt',str(parser.alt_missing))
+    for ident,n in Counter(parser.ids).items():
+        if n>1: flag(p,'duplicate_id',f'{ident}: {n}','error')
+    for label,cls in parser.details:
+        if 'spoiler' in (label+' '+cls).lower() or re.match(r'^Reveal (?:story recap|recap|connection|the scene|life timeline|current status)',label,re.I): flag(p,'legacy_spoiler_markup',label)
+    for pat in (r'why he has Tony Stark.s face',r'both universes are destroyed',r'Earth-838 was wrecked',r'spoiler-controlled',r'hidden until revealed'):
+        if re.search(pat,content,re.I): flag(p,'editorial_review_phrase',pat)
+    words=len(content.split())
+    if words<35 and p.name!='404.html': flag(p,'thin_or_dynamic_page',f'{words} main-content words')
+    if len(content)>150 and not private: duplicate_copy[content].append(p)
+    if not private and p.name!='404.html':
+        if len(parser.canonical)!=1: flag(p,'canonical_count',str(len(parser.canonical)))
+        elif parser.canonical[0]!='https://nexustimeline.com'+route(p): flag(p,'canonical_mismatch',parser.canonical[0])
+    exturls=sorted(set(u for _,_,u,_ in parser.refs if urlsplit(u).netloc not in ('','nexustimeline.com','www.nexustimeline.com')))
+    ext.update(exturls)
+    section=p.relative_to(ROOT).parts[0] if p.parent!=ROOT else 'root'
+    inventory.append({'page':route(p),'section':section,'title':title,'h1':' | '.join(h1),'words':words,'bytes':p.stat().st_size,'description':description,'external_links':len(exturls),'images':parser.images,'noindex':private,'factual_review':'pending claim-by-claim verification' if not private else 'private utility / functionality review','content_excerpt':content[:260]})
+for p,parser in pages.items():
+    for tag,k,u,line in parser.refs:
+        try: result=resolve(p,u)
+        except ValueError as e: flag(p,'malformed_url',f'{u}: {e}'); continue
+        if result is None: continue
+        dest,fragment=result
+        if not dest.is_file(): flag(p,'missing_internal_target',f'{u} (line {line})','error')
+        elif fragment and dest in pages and fragment not in pages[dest].ids and not fragment.startswith(':~:text='):
+            flag(p,'missing_fragment',f'{u} (line {line})','review')
+for title,ps in duplicate_titles.items():
+    if len(ps)>1:
+        for p in ps: flag(p,'duplicate_title',title)
+for content,ps in duplicate_copy.items():
+    if len(ps)>1:
+        for p in ps: flag(p,'duplicate_main_text',' | '.join(route(x) for x in ps))
+# Parse every JS asset with the installed Node runtime, without executing site code.
+jsfiles=list(ROOT.rglob('*.js'))
+for p in jsfiles:
+    r=subprocess.run(['node','--check',str(p)],capture_output=True,text=True)
+    if r.returncode: flag(p,'javascript_syntax',r.stderr[:600],'error')
+# Catalog and search integrity, parse their JSON assignments rather than evaluating JS.
+for name,key in [('catalog.js','NEXUS_CATALOG'),('search-index.js','NEXUS_SEARCH')]:
+    p=ROOT/'assets'/name
+    try:
+        raw=p.read_text(); start=raw.index('window.'+key+'=')+len('window.'+key+'=')
+        data,_=json.JSONDecoder().raw_decode(raw[start:].lstrip())
+        urls=[x['path'] if isinstance(x,dict) else x[1] for x in data]
+        for u,n in Counter(urls).items():
+            if n>1: flag(p,'duplicate_index_entry',f'{u}: {n}')
+        for u in urls:
+            r=resolve(p,'/'+u)
+            if r and not r[0].is_file(): flag(p,'missing_index_target',u,'error')
+    except Exception as e: flag(p,'index_parse',str(e),'error')
+from xml.etree import ElementTree as ET
+try:
+    urls=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('.//{*}loc')]
+    for u in urls:
+        r=resolve(ROOT/'index.html',u)
+        if r and not r[0].is_file(): flag(ROOT/'sitemap.xml','missing_sitemap_target',u,'error')
+        elif r and r[0] in pages and 'noindex' in pages[r[0]].meta.get('robots',''): flag(ROOT/'sitemap.xml','noindex_in_sitemap',u)
+except Exception as e: flag(ROOT/'sitemap.xml','sitemap_parse',str(e),'error')
+def writecsv(name,rows,fields):
+    with (OUT/name).open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
+writecsv('page-inventory.csv',inventory,list(inventory[0]))
+writecsv('issues.csv',issue,['page','type','severity','detail'])
+writecsv('external-source-register.csv',[{'url':u,'page_references':n,'verification':'pending external verification'} for u,n in ext.most_common()],['url','page_references','verification'])
+summary={'pages':len(pages),'files':sum(p.is_file() for p in ROOT.rglob('*')),'js_checked':len(jsfiles),'css_files':len(list(ROOT.rglob('*.css'))),'sections':dict(Counter(x['section'] for x in inventory)),'issues_by_type':dict(Counter(x['type'] for x in issue)),'issues_by_severity':dict(Counter(x['severity'] for x in issue)),'unique_external_urls':len(ext),'largest_pages':sorted([{'page':x['page'],'bytes':x['bytes']} for x in inventory],key=lambda x:-x['bytes'])[:10],'scope':'Every HTML page parsed; technical and editorial triage only. External link response, real browser behavior, factual accuracy and computed contrast not certified.'}
+(OUT/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
+print('M29 AUDIT SUMMARY')
+print(json.dumps(summary,indent=2))
+print('M29 ISSUE SAMPLE')
+for x in issue[:40]: print(json.dumps(x,ensure_ascii=False))
