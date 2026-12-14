@@ -285,3 +285,26 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 
 /* O4: informative image figures and editorial credit. */
 .nux-guide-illustration{margin:20px 0 26px;min-width:0}.nux-guide-illustration img{display:block;width:100%;height:auto;border:2px solid #171721}.nux-guide-illustration figcaption,.nux-editorial-credit{font-size:14px;line-height:1.5;color:#49434a}.nux-guide-illustration figcaption{margin-top:8px}.nux-editorial-credit a{color:#8f2525;text-decoration:underline;text-underline-offset:3px}
+
+/* O6A: shareable reference sections, no external scripts or tracking. */
+.nux-reference{margin:24px 0 30px;padding:clamp(14px,3vw,26px);border:2px solid #171721;background:#fffdf4;color:#171721;box-shadow:3px 3px #171721;min-width:0;scroll-margin-top:100px}
+.nux-reference h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:7px 0 12px}
+.nux-reference p{max-width:72ch;line-height:1.65;font-size:16px}
+.nux-reference h3{font-size:18px;margin:12px 0 6px}
+.nux-reference a{color:#171721;text-decoration:underline;text-underline-offset:3px}
+.nux-reference-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));list-style:none;padding:0;gap:12px}
+.nux-reference-steps li,.nux-reference-grid article{min-width:0;padding:12px;border:1px solid #171721;background:#fff7df}
+.nux-reference-steps li p,.nux-reference-grid article p{margin:6px 0;font-size:15px}
+.nux-reference-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.nux-reference-table{overflow-x:auto;max-width:100%;overscroll-behavior-inline:contain}
+.nux-reference-table table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px;text-align:left}
+.nux-reference-table caption{text-align:left;font-weight:700;padding:6px}
+.nux-reference-table :is(th,td){padding:10px;border:1px solid #b8b0a2;vertical-align:top;line-height:1.45}
+.nux-reference-table thead{background:#ffcf36}.nux-reference-table tbody th{white-space:nowrap}
+.nux-reference .nux-ref-note{font-size:13px;color:#49434a}
+.nux-reference-share{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-top:18px}
+.nux-reference-share label{display:flex;flex-direction:column;gap:4px;flex:1 1 200px;min-width:0;font-size:13px;font-weight:700}
+.nux-reference-share input{width:100%;min-width:0;padding:9px;border:1px solid #171721;background:#fff7df;color:#171721;font-size:14px}
+.nux-reference-share button{min-height:44px}.nux-reference-share [role=status]{flex-basis:100%;font-size:13px}
+@media(max-width:600px){.nux-reference{padding:14px}.nux-reference-share button{width:100%}}
+@media print{.nux-reference{box-shadow:none;border:1px solid #222;break-inside:avoid}.nux-reference-table{overflow:visible}.nux-reference-table table{min-width:0;font-size:10px}.nux-reference-share button{display:none}}

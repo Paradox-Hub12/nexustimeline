@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "f2da35ad89914b2658ded6157f0ceaea7287b7ee",
+  "scope": "O6A: useful reference material and shareable anchors on existing public pages. Continue people-first development without assuming a new site's early search results represent long-term demand.",
+  "places": [
+    {
+      "slug": "sokovia",
+      "steps": 3,
+      "sources": [
+        "https://d23.com/what-to-know-before-you-watch-hawkeye/",
+        "https://d23.com/wanda-maximoff-and-visions-mcu-origins-explained/"
+      ]
+    },
+    {
+      "slug": "madripoor",
+      "steps": 2,
+      "sources": [
+        "https://d23.com/marvel-televisions-visionquest-paul-bettany-and-james-spader-on-visions-journey-of-self-discovery/"
+      ]
+    },
+    {
+      "slug": "xandar",
+      "steps": 2,
+      "sources": [
+        "https://d23.com/a-to-z/guardians-of-the-galaxy-film/",
+        "https://d23.com/epcots-guardians-of-the-galaxy-cosmic-rewind-sets-launch-date/"
+      ]
+    },
+    {
+      "slug": "westview",
+      "steps": 2,
+      "sources": [
+        "https://d23.com/what-to-watch-before-you-see-doctor-strange-in-the-multiverse-of-madness/",
+        "https://d23.com/9-mind-bending-details-from-the-wandavision-press-conference/"
+      ]
+    },
+    {
+      "slug": "kamar-taj",
+      "steps": 2,
+      "sources": [
+        "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+        "https://d23.com/a-to-z/doctor-strange-film/"
+      ]
+    }
+  ],
+  "earth_labels": 10,
+  "public_pages_changed": 8,
+  "internal_link_occurrences_validated": 34,
+  "distinct_internal_targets": 33,
+  "new_urls": 0,
+  "share": "Clipboard with selectable URL fallback, no tracking",
+  "limits": "No actual traffic forecast, backlinks acquired, or complete claim-level verification. Selected primary-source extracts and existing screen guide context; historical incident remains open. Visual and browser release tests pending.",
+  "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+}

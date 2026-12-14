@@ -251,6 +251,21 @@ with sync_playwright() as pw:
             assert page.locator('.nux-editorial-credit').is_visible()
             image.screenshot(path=str(OUT/('o4-'+route.strip('/')+'.png')))
     test('O4 original visual guide rendering and editorial credit',seo_image_guides)
+    def o6_reference_sections():
+        for slug in ('sokovia','madripoor','xandar','westview','kamar-taj'):
+            go('/places/'+slug+'/')
+            ref=page.locator('#story-reference')
+            assert ref.count()==1
+            assert ref.locator('.nux-reference-steps li').count()>=2
+            assert ref.locator('input').input_value().endswith('/'+slug+'/#story-reference')
+            ref.locator('[data-nux-copy-reference]').click()
+            page.wait_for_function("document.querySelector('.nux-reference-share [role=status]').textContent.length>0")
+        go('/multiverse-earth-numbers/')
+        assert page.locator('#earth-number-reference tbody tr').count()==10
+        assert page.locator('#universe-explorer .n4-world').count()==10
+        go('/places/')
+        assert page.locator('main a[href="/places/sokovia/#story-reference"]').count()==1
+    test('O6 shareable location and Earth-number references',o6_reference_sections)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
