@@ -216,6 +216,15 @@ with sync_playwright() as pw:
         go('/movies/fantastic-four-2015/')
         assert page.locator('.nux-profile-nav a').count()==2
     test('N2 visual story diagrams and profile shortcuts',nux_visual_stories)
+    def seo_disney_route():
+        go('/avengers-doomsday-guide/')
+        assert page.locator('#disney-watch-guide ol li').count()==16
+        assert page.locator('#disney-watch-guide a[href="/watch-planner/?route=doomsday-disney"]').count()==1
+        go('/watch-planner/?route=doomsday-disney')
+        assert page.locator('#n3-plan').input_value()=='doomsday-disney'
+        assert page.evaluate("window.NEXUS_ROUTES['doomsday-disney'].length")==16
+        assert page.locator('#n3-plan-list article').count()>0
+    test('O2 Disney-based viewing route and source list',seo_disney_route)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

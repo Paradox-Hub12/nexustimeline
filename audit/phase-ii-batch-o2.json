@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "a0a8ca1f51d563e40e0cb03b73d213c6d11f93a7",
+  "prior_release_blocker": {
+    "run": 49356745841,
+    "metadata_variants": 47,
+    "sitemap_expected": 624,
+    "sitemap_actual": 624,
+    "fix": "Report social wording differences as informational, fail missing metadata and incorrect canonical URLs; repair JSON-LD regex."
+  },
+  "scope": "Existing URLs, Disney-based route, direct answers, topic navigation, static crawl graph and accurate lastmod.",
+  "official_source": {
+    "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+    "revised": "2026-11-25",
+    "checked": "2026-12-14",
+    "productions": 15,
+    "planner_entries": 16,
+    "order": "release",
+    "encore": "shares Endgame record"
+  },
+  "route": [
+    "movies/x-men/",
+    "movies/x2-x-men-united/",
+    "movies/captain-america-the-first-avenger/",
+    "movies/the-avengers/",
+    "movies/avengers-infinity-war/",
+    "movies/avengers-endgame/",
+    "shows/loki-season-1/",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/",
+    "movies/spider-man-no-way-home/",
+    "movies/doctor-strange-in-the-multiverse-of-madness/",
+    "movies/black-panther-wakanda-forever/",
+    "shows/loki-season-2/",
+    "movies/deadpool-and-wolverine/",
+    "movies/captain-america-brave-new-world/",
+    "movies/thunderbolts/",
+    "movies/the-fantastic-four-first-steps/"
+  ],
+  "meaningful_updates": [
+    "docs/avengers-doomsday-guide/index.html",
+    "docs/road-to-doomsday/index.html",
+    "docs/watch-planner/index.html",
+    "docs/mcu-watch-order/index.html",
+    "docs/mcu-timeline/index.html",
+    "docs/encyclopedia/incursions/index.html",
+    "docs/encyclopedia/index.html",
+    "docs/explained/index.html"
+  ],
+  "precommit": {
+    "validated_route_entries": 16,
+    "sitemap_lastmod_updates": 8,
+    "release_gate": "pending",
+    "actual_google_traffic": "not available",
+    "field_performance": "not measured"
+  }
+}

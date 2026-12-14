@@ -142,6 +142,7 @@ from html import unescape
 expected_urls=set()
 excluded=[]
 seo_issues=[]
+social_variants=[]
 def seo_flag(p,kind,detail):
     seo_issues.append({'page':route(p),'type':kind,'detail':detail})
     flag(p,kind,detail,'error')
@@ -155,11 +156,16 @@ for p,parser in pages.items():
         expected_urls.add(canonical)
     title=' '.join(parser.title).strip()
     description=parser.meta.get('description','').strip()
-    for k,v in [('og:title',title),('og:description',description),('og:url',canonical)]:
-        if parser.meta.get(k)!=v:
-            seo_flag(p,'seo_metadata_mismatch',k)
+    for k,v in [('og:title',title),('og:description',description)]:
+        value=parser.meta.get(k,'').strip()
+        if not value:
+            seo_flag(p,'missing_social_metadata',k)
+        elif value!=v:
+            social_variants.append({'page':route(p),'field':k})
+    if parser.meta.get('og:url')!=canonical:
+        seo_flag(p,'seo_canonical_social_url_mismatch','og:url')
     raw=p.read_text(encoding='utf-8')
-    for block in re.findall(r'<script\\b[^>]*type=["\\\']application/ld\\+json["\\\'][^>]*>([\\s\\S]*?)</script>',raw,re.I):
+    for block in re.findall(r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>([\s\S]*?)</script>""",raw,re.I):
         try:
             json.loads(block)
         except ValueError as e:
@@ -175,7 +181,33 @@ try:
 except Exception as e:
     sitemap_urls=[]
     seo_flag(ROOT/'sitemap.xml','seo_sitemap_parse',str(e))
-seo_summary={'html_pages':len(pages),'public_self_canonical_pages':len(expected_urls),'sitemap_entries':len(sitemap_urls),'excluded_routes':sorted(excluded),'issues':seo_issues,'scope':'Source-level checks only; actual Google index, traffic and rich results not verified.'}
+# Crawl graph: count real hrefs, excluding images, assets, fragments and noindex destinations.
+public={p for p in pages if 'https://nexustimeline.com'+route(p) in expected_urls}
+edges={p:set() for p in public}
+incoming={p:set() for p in public}
+for p in public:
+    for tag,k,u,_ in pages[p].refs:
+        if tag!='a' or k!='href':continue
+        try: dest=resolve(p,u)
+        except ValueError:continue
+        if dest and dest[0] in public and dest[0]!=p:
+            edges[p].add(dest[0]);incoming[dest[0]].add(p)
+from collections import deque
+home=ROOT/'index.html'
+depth={home:0};queue=deque([home])
+while queue:
+    p=queue.popleft()
+    for target in edges.get(p,()):
+        if target not in depth:
+            depth[target]=depth[p]+1;queue.append(target)
+description_groups=defaultdict(list)
+for p in public:
+    d=' '.join(pages[p].meta.get('description','').split())
+    if d:description_groups[d].append(route(p))
+crawl_report={'reachable_from_home':len(public & set(depth)),'unreachable_public_routes':sorted(route(p) for p in public if p not in depth),'depth_distribution':dict(Counter(str(depth[p]) for p in public if p in depth)),'few_inbound_links':sorted([{'page':route(p),'inbound_pages':len(incoming[p])} for p in public if len(incoming[p])<=1 and p!=home],key=lambda x:(x['inbound_pages'],x['page'])),'duplicate_descriptions':[sorted(v) for v in description_groups.values() if len(v)>1],'scope':'Static crawlable anchors including navigation; not a Google crawl or ranking metric. Review low-link pages for genuinely useful context links.'}
+(OUT/'seo-crawl-graph.json').write_text(json.dumps(crawl_report,indent=2),encoding='utf-8')
+print('O2 CRAWL GRAPH',json.dumps({'reachable':crawl_report['reachable_from_home'],'unreachable':len(crawl_report['unreachable_public_routes']),'depth_distribution':crawl_report['depth_distribution'],'few_inbound_links':len(crawl_report['few_inbound_links']),'duplicate_description_groups':len(crawl_report['duplicate_descriptions'])}))
+seo_summary={'html_pages':len(pages),'public_self_canonical_pages':len(expected_urls),'sitemap_entries':len(sitemap_urls),'excluded_routes':sorted(excluded),'issues':seo_issues,'social_title_description_variants':social_variants,'scope':'Source-level checks only; actual Google index, traffic and rich results not verified.'}
 (OUT/'seo-audit.json').write_text(json.dumps(seo_summary,indent=2),encoding='utf-8')
 print('O1 SEO AUDIT',json.dumps(seo_summary))
 def writecsv(name,rows,fields):
