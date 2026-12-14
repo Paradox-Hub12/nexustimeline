@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "7b16d0ba71af48003457fc942c493525180dfff8",
+  "prior_o4_blocker": {
+    "run": 49361490408,
+    "cause": "Escaped regex failed to recognize real img tags; fix escaping for img and schema regexes, retain image integrity gate."
+  },
+  "scope": "Private Search Console analysis CLI and synthetic tests, browser image regression, documented measurement procedure.",
+  "inputs": [
+    "CSV",
+    "CSV directory",
+    "CSV ZIP",
+    "XLSX (optional openpyxl)"
+  ],
+  "actual_export": "unavailable",
+  "actual_metrics": null,
+  "connected_search_console": false,
+  "indexnow": "dry run in CI only; no submission",
+  "test_status": "pending CI",
+  "limits": "No live GSC credentials; do not publish private reports; no measured traffic claims."
+}

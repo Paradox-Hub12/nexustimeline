@@ -264,11 +264,11 @@ try:
             if not target or not target[0].is_file():raise ValueError('Missing image: '+str(src))
             path=urlsplit(src).path
             if not any(tag=='img' and k=='src' and u==path for tag,k,u,_ in pages[p].refs):raise ValueError('Image not in page: '+path)
-            tags=re.findall(r'<img\\b[^>]*>',raw,re.I)
+            tags=re.findall(r'<img\b[^>]*>',raw,re.I)
             tag=next((t for t in tags if 'src="'+path+'"' in t),'')
             if not re.search(r'alt="[^"]+"',tag) or 'width="1280"' not in tag or 'height="720"' not in tag:raise ValueError('Missing dimensions or meaningful alt: '+path)
             if 'max-image-preview:large' not in pages[p].meta.get('robots',''):raise ValueError('Large preview not enabled: '+url)
-            schemas=[json.loads(b) for b in re.findall(r'<script[^>]*type="application/ld\\+json"[^>]*>([\\s\\S]*?)</script>',raw)]
+            schemas=[json.loads(b) for b in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>([\s\S]*?)</script>',raw)]
             if not any(s.get('@type')=='Article' and s.get('image')==src and s.get('author',{}).get('name')=='Nexus Timeline' for s in schemas):raise ValueError('Missing article image/author: '+url)
             if 'nux-editorial-credit' not in raw:raise ValueError('No visible editorial credit: '+url)
 except Exception as e:

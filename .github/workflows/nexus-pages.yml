@@ -68,6 +68,11 @@ jobs:
           node scripts/test_search.cjs
           python3 scripts/audit_interactive_data.py
 
+      - name: Verify private SEO analysis using synthetic fixtures
+        run: |
+          python3 scripts/test_search_console.py
+          python3 scripts/submit_indexnow.py
+
       - name: Local Chromium browser smoke audit
         continue-on-error: true
         run: |

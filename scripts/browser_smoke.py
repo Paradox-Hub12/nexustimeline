@@ -240,6 +240,17 @@ with sync_playwright() as pw:
         page.keyboard.press('Escape')
         page.locator('.archive-search').wait_for(state='hidden',timeout=5000)
     test('O3 contextual links and homepage loading',seo_contextual_links)
+    def seo_image_guides():
+        for route in ('/road-to-doomsday/','/x-men-timeline/','/infinity-stones/','/sacred-timeline-explained/'):
+            go(route)
+            image=page.locator('.nux-guide-illustration img')
+            assert image.count()==1
+            image.scroll_into_view_if_needed()
+            page.wait_for_function("document.querySelector('.nux-guide-illustration img').complete && document.querySelector('.nux-guide-illustration img').naturalWidth===1280")
+            assert image.get_attribute('alt')
+            assert page.locator('.nux-editorial-credit').is_visible()
+            image.screenshot(path=str(OUT/('o4-'+route.strip('/')+'.png')))
+    test('O4 original visual guide rendering and editorial credit',seo_image_guides)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
