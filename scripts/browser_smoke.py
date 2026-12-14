@@ -202,6 +202,20 @@ with sync_playwright() as pw:
         assert article.is_visible()
         assert float(article.locator('.open-archive-section p').first.evaluate("n=>parseFloat(getComputedStyle(n).lineHeight)"))>=27
     test('N1 discovery and editorial readability',nux_discovery)
+    def nux_visual_stories():
+        for route in ('/road-to-doomsday/','/x-men-timeline/','/infinity-stones/','/sacred-timeline-explained/','/encyclopedia/baxter-foundation/'):
+            go(route)
+            figure=page.locator('.nux-storymap')
+            assert figure.count()==1
+            assert figure.locator('.nux-map-row').count()>=2
+            assert figure.locator('.nux-map-flow a').count()>=4
+            assert figure.locator('figcaption').is_visible()
+            figure.screenshot(path=str(OUT/('n2-'+route.strip('/').replace('/','-')+'.png')))
+        go('/characters/professor-x/')
+        assert page.locator('.nux-profile-nav a').count()==2
+        go('/movies/fantastic-four-2015/')
+        assert page.locator('.nux-profile-nav a').count()==2
+    test('N2 visual story diagrams and profile shortcuts',nux_visual_stories)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -304,6 +318,8 @@ with sync_playwright() as pw:
             assert m.locator('.nav-toggle').get_attribute('aria-expanded')=='true'
             assert m.locator('#main-tabs a[href="/explore/"]').is_visible()
             m.locator('#main-tabs a[href="/explore/"]').tap()
+            m.wait_for_url(base+'/explore/',timeout=10000)
+            m.locator('.nux-explore-group').first.wait_for(timeout=10000)
             assert m.locator('.nux-explore-group').count()>=3
             assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
             assert m.locator('.mobile-dock a').count()==6

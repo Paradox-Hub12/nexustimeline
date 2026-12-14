@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "cc1176fccedba5a9c714b26b53402b21364c80b7",
+  "scope": "N2: linked accessible HTML diagrams and existing profile shortcuts, no new URLs. Summarizes existing story guides.",
+  "n1_failure": {
+    "run": 49350318262,
+    "desktop": 650,
+    "mobile": 650,
+    "route_issues": 0,
+    "passed": 16,
+    "total": 18,
+    "fixes": [
+      "style actual phase II sections regardless of wrapper",
+      "wait for destination URL and content after menu tap"
+    ]
+  },
+  "diagrams": [
+    {
+      "page": "road-to-doomsday",
+      "tracks": 3,
+      "nodes": 8
+    },
+    {
+      "page": "x-men-timeline",
+      "tracks": 3,
+      "nodes": 7
+    },
+    {
+      "page": "infinity-stones",
+      "tracks": 2,
+      "nodes": 6
+    },
+    {
+      "page": "sacred-timeline-explained",
+      "tracks": 2,
+      "nodes": 6
+    },
+    {
+      "page": "encyclopedia/baxter-foundation",
+      "tracks": 3,
+      "nodes": 6
+    }
+  ],
+  "profiles": [
+    "characters/professor-x",
+    "characters/magneto",
+    "characters/wolverine",
+    "characters/mystique",
+    "characters/winter-soldier",
+    "movies/x-men",
+    "movies/x-men-days-of-future-past",
+    "movies/fantastic-four-2015"
+  ],
+  "references": 54,
+  "missing": [],
+  "visual_review": "pending",
+  "release_gate": "pending"
+}
