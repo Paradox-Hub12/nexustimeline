@@ -57,7 +57,16 @@ with sync_playwright() as pw:
     def explained():
         go('/explained/')
         assert page.locator('#main-tabs a[href="/explained/"]').get_attribute('aria-current')=='page'
-    for name,fn in [('watch history across collections',watch),('planner populates',planner),('theory prediction persistence',theory),('explained navigation',explained)]:test(name,fn)
+    def atlas_labels():
+        go('/places/')
+        labels=page.locator('.map .pin text')
+        assert labels.count()>=30, 'Missing Atlas labels'
+        styles=labels.evaluate_all("""nodes=>nodes.map(n=>{const s=getComputedStyle(n);return {label:n.textContent,fill:s.fill,stroke:s.stroke,width:s.strokeWidth}})""")
+        assert all(x['fill']=='rgb(23, 23, 33)' and x['stroke']=='rgb(255, 253, 244)' and float(x['width'].replace('px',''))<=3 for x in styles), styles
+        assert page.locator('.map-canvas').count()==3
+        for i, el in enumerate(page.locator('.map-canvas').all()):
+            el.screenshot(path=str(OUT/f'atlas-desktop-{i+1}.png'))
+    for name,fn in [('watch history across collections',watch),('planner populates',planner),('theory prediction persistence',theory),('explained navigation',explained),('atlas label contrast',atlas_labels)]:test(name,fn)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -68,6 +77,19 @@ with sync_playwright() as pw:
             m.goto(base+route,wait_until='load',timeout=15000)
             if m.evaluate('document.documentElement.scrollWidth > innerWidth+4'):issues.append({'page':route,'type':'mobile_overflow','detail':'Horizontal overflow at 390px'})
         except Exception as e:issues.append({'page':route,'type':'mobile_navigation_error','detail':str(e)[:500]})
+    try:
+        mobile_current[0]='/places/'
+        m.goto(base+'/places/',wait_until='load')
+        maps=m.locator('.map-canvas')
+        assert maps.count()==3
+        assert maps.evaluate_all("nodes=>nodes.every(n=>n.scrollWidth>n.clientWidth)")
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        maps.first.evaluate("n=>n.scrollLeft=160")
+        assert maps.first.evaluate("n=>n.scrollLeft")>0
+        maps.first.screenshot(path=str(OUT/'atlas-mobile-scroll.png'))
+        checks.append({'test':'atlas mobile scrolling','pass':True})
+    except Exception as e:
+        checks.append({'test':'atlas mobile scrolling','pass':False,'detail':str(e)[:500]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
