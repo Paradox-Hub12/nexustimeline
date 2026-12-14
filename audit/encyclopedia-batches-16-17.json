@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "6e9adaf66c5a5d6a0e18b178d3106f459048593e",
+  "scope": "Science, technology and abilities starter dossiers",
+  "dossiers": [
+    {
+      "id": "mutants",
+      "name": "Mutants and the X-gene",
+      "category": "Biology & abilities",
+      "continuity": "Fox X-Men films; MCU main reality",
+      "screen": [
+        "movies/x-men/",
+        "movies/x-men-the-last-stand/",
+        "shows/ms-marvel/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "encyclopedia/mutant-cure/",
+        "characters/ms-marvel/",
+        "characters/professor-x/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/ms-marvel-mutant-x-men-mcu-origins/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882630/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "telepathy",
+      "name": "Telepathy",
+      "category": "Biology & abilities",
+      "continuity": "Multiple screen continuities",
+      "screen": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/spider-man-brand-new-day/"
+      ],
+      "related": [
+        "characters/professor-x/",
+        "characters/jean-grey-mcu/",
+        "encyclopedia/cerebro/",
+        "encyclopedia/telekinesis/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://en.wikipedia.org/wiki/X2_%28film%29",
+        "https://www.thewrap.com/creative-content/movies/spider-man-brand-new-day-jean-grey-explained/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "telekinesis",
+      "name": "Telekinesis",
+      "category": "Biology & abilities",
+      "continuity": "Fox X-Men films; MCU main reality",
+      "screen": [
+        "movies/x2-x-men-united/",
+        "movies/dark-phoenix/",
+        "movies/spider-man-brand-new-day/"
+      ],
+      "related": [
+        "encyclopedia/telepathy/",
+        "encyclopedia/phoenix-manifestations/",
+        "characters/jean-grey-mcu/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dark_Phoenix_%28film%29",
+        "https://www.thewrap.com/creative-content/movies/spider-man-brand-new-day-jean-grey-explained/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "mutant-cure",
+      "name": "Mutant cure",
+      "category": "Science & technology",
+      "continuity": "Fox original trilogy",
+      "screen": [
+        "movies/x-men-the-last-stand/"
+      ],
+      "related": [
+        "encyclopedia/mutants/",
+        "characters/mystique/",
+        "characters/rogue/",
+        "encyclopedia/brotherhood-of-mutants/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882630/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "cerebro",
+      "name": "Cerebro",
+      "category": "Science & technology",
+      "continuity": "Fox X-Men films",
+      "screen": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/"
+      ],
+      "related": [
+        "encyclopedia/telepathy/",
+        "characters/professor-x/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://en.wikipedia.org/wiki/X2_%28film%29"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "phoenix-manifestations",
+      "name": "Phoenix manifestations",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "Distinct Fox film timelines",
+      "screen": [
+        "movies/x-men-the-last-stand/",
+        "movies/dark-phoenix/"
+      ],
+      "related": [
+        "encyclopedia/telekinesis/",
+        "encyclopedia/telepathy/",
+        "encyclopedia/mutants/",
+        "encyclopedia/x-men/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+        "https://en.wikipedia.org/wiki/Dark_Phoenix_%28film%29"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "symbiotes",
+      "name": "Symbiotes",
+      "category": "Species & civilizations",
+      "continuity": "Sony Venom films",
+      "screen": [
+        "movies/venom/",
+        "movies/venom-let-there-be-carnage/",
+        "movies/venom-the-last-dance/"
+      ],
+      "related": [
+        "characters/venom/",
+        "encyclopedia/symbiote-codex/",
+        "encyclopedia/knull/",
+        "encyclopedia/xenophages/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/venom-3-the-last-dance-ending-explained/",
+        "https://ew.com/venom-the-last-dance-ending-explained-knull-andy-serkis-future-movies-8730882"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "symbiote-codex",
+      "name": "Symbiote Codex",
+      "category": "Biology & abilities",
+      "continuity": "Sony Venom: The Last Dance",
+      "screen": [
+        "movies/venom-the-last-dance/"
+      ],
+      "related": [
+        "encyclopedia/symbiotes/",
+        "encyclopedia/knull/",
+        "characters/venom/",
+        "encyclopedia/xenophages/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/venom-3-the-last-dance-ending-explained/",
+        "https://www.digitaltrends.com/movies/venom-the-last-dance-ending-explained/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "knull",
+      "name": "Knull",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "Sony Venom: The Last Dance",
+      "screen": [
+        "movies/venom-the-last-dance/"
+      ],
+      "related": [
+        "encyclopedia/symbiotes/",
+        "encyclopedia/symbiote-codex/",
+        "encyclopedia/xenophages/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/venom-3-the-last-dance-ending-explained/",
+        "https://ew.com/venom-the-last-dance-ending-explained-knull-andy-serkis-future-movies-8730882"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "xenophages",
+      "name": "Xenophages",
+      "category": "Species & civilizations",
+      "continuity": "Sony Venom: The Last Dance",
+      "screen": [
+        "movies/venom-the-last-dance/"
+      ],
+      "related": [
+        "encyclopedia/knull/",
+        "encyclopedia/symbiotes/",
+        "encyclopedia/symbiote-codex/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/venom-3-the-last-dance-ending-explained/",
+        "https://ew.com/venom-the-last-dance-ending-explained-knull-andy-serkis-future-movies-8730882"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "gamma-enhancement",
+      "name": "Gamma-associated enhancement",
+      "category": "Biology & abilities",
+      "continuity": "MCU main reality",
+      "screen": [
+        "movies/the-incredible-hulk/",
+        "shows/she-hulk-attorney-at-law/"
+      ],
+      "related": [
+        "characters/hulk/",
+        "characters/she-hulk/",
+        "characters/red-hulk/",
+        "encyclopedia/super-soldier-serum/"
+      ],
+      "sources": [
+        "https://www.syfy.com/syfy-wire/she-hulk-superpowers-science-behind-gamma-radiation"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "cosmic-ray-exposure",
+      "name": "Fantastic Four cosmic-ray exposure",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "First Steps · Earth-828",
+      "screen": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "encyclopedia/fantastic-four/",
+        "characters/mister-fantastic/",
+        "characters/invisible-woman/",
+        "characters/human-torch/",
+        "characters/the-thing/"
+      ],
+      "sources": [
+        "https://thewaltdisneycompany.com/news/fantastic-four-first-steps-cast/",
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "invisibility-force-fields",
+      "name": "Invisibility and force fields",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "First Steps · Earth-828",
+      "screen": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "characters/invisible-woman/",
+        "encyclopedia/cosmic-ray-exposure/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-fantastic-four-first-steps/",
+        "https://thewaltdisneycompany.com/news/fantastic-four-first-steps-cast/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "light-power-entanglement",
+      "name": "Light-power entanglement",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "MCU · The Marvels",
+      "screen": [
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "characters/captain-marvel/",
+        "characters/monica-rambeau/",
+        "characters/ms-marvel/",
+        "encyclopedia/quantum-bands/",
+        "encyclopedia/jump-points/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/the-marvels-ending-explained-dar-benn-hala-sun-monica-rambeau/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "cross-universe-portals",
+      "name": "America Chavez’s cross-universe portals",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "MCU multiverse",
+      "screen": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "related": [
+        "characters/america-chavez/",
+        "encyclopedia/sling-rings/",
+        "encyclopedia/jump-points/",
+        "encyclopedia/incursions/"
+      ],
+      "sources": [
+        "https://d23.com/xochitl-gomez-introduces-america-chavez-to-the-mcu/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "time-slipping",
+      "name": "Time-slipping",
+      "category": "Cosmic & anomalous abilities",
+      "continuity": "MCU · Loki Season 2",
+      "screen": [
+        "shows/loki-season-2/"
+      ],
+      "related": [
+        "characters/loki/",
+        "encyclopedia/temporal-aura-extractor/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/temporal-loom/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/loki-timeslipping-explained-marvel-tv-series/",
+        "https://en.wikipedia.org/wiki/Glorious_Purpose_%28Loki_season_2%29"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "temporal-aura-extractor",
+      "name": "Temporal Aura Extractor",
+      "category": "Science & technology",
+      "continuity": "MCU · TVA",
+      "screen": [
+        "shows/loki-season-2/"
+      ],
+      "related": [
+        "encyclopedia/time-slipping/",
+        "encyclopedia/temporal-loom/",
+        "encyclopedia/time-variance-authority/",
+        "characters/mobius-m-mobius/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/loki-timeslipping-explained-marvel-tv-series/",
+        "https://www.tvline.com/interviews/loki-season-2-premiere-recap-episode-1-explained-1235055246/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "barf",
+      "name": "B.A.R.F. holographic technology",
+      "category": "Science & technology",
+      "continuity": "MCU · Stark and Beck technology",
+      "screen": [
+        "movies/captain-america-civil-war/",
+        "movies/spider-man-far-from-home/"
+      ],
+      "related": [
+        "characters/mysterio/",
+        "characters/iron-man/",
+        "encyclopedia/edith/",
+        "encyclopedia/stark-industries/"
+      ],
+      "sources": [
+        "https://themoviespoiler.com/movies/spider-man-far-from-home/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "edith",
+      "name": "E.D.I.T.H.",
+      "category": "Science & technology",
+      "continuity": "MCU · Stark technology",
+      "screen": [
+        "movies/spider-man-far-from-home/"
+      ],
+      "related": [
+        "encyclopedia/barf/",
+        "characters/spider-man/",
+        "characters/mysterio/",
+        "encyclopedia/artificial-intelligence/"
+      ],
+      "sources": [
+        "https://themoviespoiler.com/movies/spider-man-far-from-home/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "stark-nanotechnology",
+      "name": "Stark nanotechnology",
+      "category": "Science & technology",
+      "continuity": "MCU · Stark armor",
+      "screen": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/iron-man-armor/",
+        "encyclopedia/nano-gauntlet/",
+        "encyclopedia/arc-reactor/",
+        "characters/iron-man/"
+      ],
+      "sources": [
+        "https://www.animationxpress.com/latest-news/how-weta-digital-shot-visual-effects-for-the-epic-climax-of-avengers-endgame/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "jarvis-ai",
+      "name": "J.A.R.V.I.S. (AI)",
+      "category": "Science & technology",
+      "continuity": "MCU · original film era",
+      "screen": [
+        "movies/iron-man/",
+        "movies/avengers-age-of-ultron/"
+      ],
+      "related": [
+        "encyclopedia/artificial-intelligence/",
+        "encyclopedia/friday-ai/",
+        "characters/vision/",
+        "characters/iron-man/"
+      ],
+      "sources": [
+        "https://d23.com/wanda-maximoff-and-visions-mcu-origins-explained/",
+        "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "friday-ai",
+      "name": "F.R.I.D.A.Y.",
+      "category": "Science & technology",
+      "continuity": "MCU · later film-era armor",
+      "screen": [
+        "movies/avengers-age-of-ultron/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/jarvis-ai/",
+        "encyclopedia/artificial-intelligence/",
+        "encyclopedia/iron-man-armor/"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-tv-shows/visionquest-showrunner-says-the-new-marvel-tv-show-will-offer-a-new-heartbreaking-perspective-on-iron-mans-death/",
+        "https://www.animationxpress.com/latest-news/how-weta-digital-shot-visual-effects-for-the-epic-climax-of-avengers-endgame/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "light-speed-engine",
+      "name": "Mar-Vell’s light-speed engine",
+      "category": "Science & technology",
+      "continuity": "MCU · Captain Marvel",
+      "screen": [
+        "movies/captain-marvel/"
+      ],
+      "related": [
+        "encyclopedia/project-pegasus/",
+        "encyclopedia/space-stone/",
+        "encyclopedia/tesseract/",
+        "characters/captain-marvel/"
+      ],
+      "sources": [
+        "https://comicbook.com/marvel/news/captain-marvel-tesseract-timeline-avengers-infinity-stone/",
+        "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "project-pegasus",
+      "name": "Project P.E.G.A.S.U.S.",
+      "category": "Science & technology",
+      "continuity": "MCU · Captain Marvel and Avengers context",
+      "screen": [
+        "movies/captain-marvel/",
+        "movies/the-avengers/"
+      ],
+      "related": [
+        "encyclopedia/light-speed-engine/",
+        "encyclopedia/tesseract/",
+        "encyclopedia/shield/",
+        "characters/captain-marvel/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+        "https://comicbook.com/marvel/news/captain-marvel-tesseract-timeline-avengers-infinity-stone/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    },
+    {
+      "id": "terrigenesis",
+      "name": "Terrigenesis",
+      "category": "Biology & abilities",
+      "continuity": "Agents of S.H.I.E.L.D. television continuity",
+      "screen": [
+        "shows/agents-of-shield/"
+      ],
+      "related": [
+        "encyclopedia/mutants/",
+        "encyclopedia/super-soldier-serum/",
+        "encyclopedia/shield/"
+      ],
+      "sources": [
+        "https://abcnews.com/Entertainment/agents-shield-recap-laws-nature/story?id=34147585",
+        "https://www.gamesradar.com/ms-marvel-mutant-x-men-mcu-origins/"
+      ],
+      "verification": "selected source extracts reviewed; full claim/appearance verification pending"
+    }
+  ]
+}
