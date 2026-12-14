@@ -596,6 +596,119 @@
         "https://movies.disney.com/the-fantastic-four-first-steps",
         "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
       ]
+    },
+    {
+      "id": "encyclopedia/mutant-registration-act/",
+      "name": "Mutant Registration Act",
+      "period": "Fox X-Men · original history",
+      "summary": "Senator Kelly advocates identifying mutants through compulsory registration.",
+      "outcome": "The proposed law embodies a conflict over civil rights and public fear; the film does not show the proposal becoming law.",
+      "era": "fox",
+      "screen": [
+        "movies/x-men/"
+      ],
+      "related": [
+        "encyclopedia/liberty-island-crisis/",
+        "encyclopedia/mutants/",
+        "encyclopedia/brotherhood-of-mutants/"
+      ],
+      "places": [],
+      "people": [
+        "characters/professor-x/",
+        "characters/magneto/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/"
+      ],
+      "order": 18
+    },
+    {
+      "id": "encyclopedia/liberty-island-crisis/",
+      "name": "Liberty Island crisis",
+      "period": "Fox X-Men · original history",
+      "summary": "Magneto attempts to forcibly transform world leaders using a machine powered by Rogue.",
+      "outcome": "The X-Men prevent the plan from succeeding, but the broader debate about mutant acceptance remains unresolved.",
+      "era": "fox",
+      "screen": [
+        "movies/x-men/"
+      ],
+      "related": [
+        "encyclopedia/mutant-registration-act/",
+        "encyclopedia/brotherhood-of-mutants/",
+        "encyclopedia/x-men/"
+      ],
+      "places": [],
+      "people": [
+        "characters/magneto/",
+        "characters/rogue/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ],
+      "order": 19
+    },
+    {
+      "id": "encyclopedia/mutant-cure/",
+      "name": "Mutant cure controversy",
+      "period": "Fox X-Men · original history",
+      "summary": "A treatment that suppresses mutant abilities divides mutants over identity, choice and coercion.",
+      "outcome": "The proposed cure becomes central to the confrontation in The Last Stand; its apparent effect is not necessarily permanent.",
+      "era": "fox",
+      "screen": [
+        "movies/x-men-the-last-stand/"
+      ],
+      "related": [
+        "encyclopedia/mutant-registration-act/",
+        "encyclopedia/x-men/",
+        "encyclopedia/brotherhood-of-mutants/"
+      ],
+      "places": [],
+      "people": [
+        "characters/magneto/",
+        "characters/professor-x/",
+        "characters/rogue/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ],
+      "order": 20
+    },
+    {
+      "id": "encyclopedia/sentinel-dystopia/",
+      "name": "Sentinel dystopia",
+      "period": "Fox X-Men · threatened future",
+      "summary": "Mutant survivors face a future dominated by advanced Sentinel technology.",
+      "outcome": "The mission to change events in 1973 produces a different future; it is not a guarantee against every later threat.",
+      "era": "fox",
+      "screen": [
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/mutant-registration-act/",
+        "encyclopedia/consciousness-time-travel/",
+        "encyclopedia/trask-industries/"
+      ],
+      "places": [],
+      "people": [
+        "characters/wolverine/",
+        "characters/mystique/",
+        "characters/professor-x/"
+      ],
+      "objects": [
+        "encyclopedia/sentinels/"
+      ],
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ],
+      "order": 21
     }
   ],
   "locations": [
@@ -1720,6 +1833,42 @@
         "encyclopedia/sam-wilson-captain-america/"
       ],
       "kind": "Thematic connection"
+    },
+    {
+      "id": "mutant-persecution",
+      "name": "Mutant rights and persecution",
+      "kind": "Thematic connection · Fox X-Men",
+      "description": "Registration, coerced transformation, the cure debate and the threatened Sentinel future explore different forms of discrimination. The final entry is an alternate historical outcome, not a guaranteed continuation.",
+      "steps": [
+        "encyclopedia/mutant-registration-act/",
+        "encyclopedia/liberty-island-crisis/",
+        "encyclopedia/mutant-cure/",
+        "encyclopedia/sentinel-dystopia/"
+      ]
+    },
+    {
+      "id": "avengers-succession",
+      "name": "The contested Avengers legacy",
+      "kind": "Institutional and thematic connection",
+      "description": "The original team's breakup, the Endgame turning point, Sam's acceptance of the shield and a newly branded team represent separate stages of leadership and public legitimacy.",
+      "steps": [
+        "encyclopedia/avengers-civil-war/",
+        "encyclopedia/battle-of-earth/",
+        "encyclopedia/sam-wilson-captain-america/",
+        "encyclopedia/new-avengers-formation/"
+      ]
+    },
+    {
+      "id": "security-accountability",
+      "name": "From secret security to public oversight",
+      "kind": "Thematic connection",
+      "description": "The collapse of S.H.I.E.L.D. and the subsequent oversight dispute expose different problems of trust in powerful institutions; one is not the sole cause of the other.",
+      "steps": [
+        "encyclopedia/fall-of-shield/",
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers-civil-war/"
+      ]
     }
   ],
   "names": {
@@ -1897,7 +2046,7 @@
     "encyclopedia/milano/": "Milano",
     "encyclopedia/mind-stone/": "Mind Stone",
     "encyclopedia/mjolnir/": "Mjölnir",
-    "encyclopedia/mutant-cure/": "Mutant cure",
+    "encyclopedia/mutant-cure/": "Mutant cure controversy",
     "encyclopedia/mutants/": "Mutants and the X-gene",
     "encyclopedia/nano-gauntlet/": "Nano Gauntlet",
     "encyclopedia/necrosword/": "Necrosword",
@@ -2165,7 +2314,10 @@
     "places/the-raft/": "The Raft",
     "places/soul-world/": "The Soul World",
     "places/noor-dimension/": "The Noor Dimension",
-    "places/tva/": "The TVA"
+    "places/tva/": "The TVA",
+    "encyclopedia/mutant-registration-act/": "Mutant Registration Act",
+    "encyclopedia/liberty-island-crisis/": "Liberty Island crisis",
+    "encyclopedia/sentinel-dystopia/": "Sentinel dystopia"
   },
   "journeyArtifacts": [
     "encyclopedia/space-stone/",
@@ -2197,7 +2349,12 @@
     "encyclopedia/captain-america-shield/",
     "encyclopedia/tesseract/",
     "encyclopedia/infinity-gauntlet/",
-    "encyclopedia/eye-of-agamotto/"
+    "encyclopedia/eye-of-agamotto/",
+    "encyclopedia/darkhold/",
+    "encyclopedia/cerebro/",
+    "encyclopedia/stryker-cerebro/",
+    "encyclopedia/quantum-gate-2015/",
+    "encyclopedia/sentinels/"
   ],
   "journeyCharacters": [
     "characters/iron-man/",
@@ -2215,7 +2372,12 @@
     "characters/spider-man-andrew-garfield/",
     "characters/mister-fantastic/",
     "characters/invisible-woman/",
-    "characters/beast/"
+    "characters/beast/",
+    "characters/professor-x/",
+    "characters/magneto/",
+    "characters/wolverine/",
+    "characters/mystique/",
+    "characters/winter-soldier/"
   ],
   "graphEntries": [
     "characters/abraham-erskine/",
@@ -2583,6 +2745,90 @@
     "shows/visionquest/",
     "shows/wandavision/",
     "shows/werewolf-by-night/",
-    "shows/x-men-97/"
+    "shows/x-men-97/",
+    "characters/jessica-jones/",
+    "shows/jessica-jones/",
+    "characters/kilgrave/",
+    "characters/luke-cage/",
+    "encyclopedia/alias-investigations/",
+    "shows/luke-cage/",
+    "characters/cottonmouth/",
+    "characters/iron-fist-danny-rand/",
+    "encyclopedia/kun-lun/",
+    "encyclopedia/harlems-paradise/",
+    "characters/foggy-nelson/",
+    "characters/daredevil/",
+    "characters/karen-page/",
+    "shows/the-punisher/",
+    "characters/punisher/",
+    "characters/bullseye-dex/",
+    "characters/kingpin/",
+    "characters/billy-russo/",
+    "characters/abraham-whistler/",
+    "movies/blade/",
+    "movies/blade-ii/",
+    "movies/blade-trinity/",
+    "characters/blade/",
+    "characters/deacon-frost/",
+    "encyclopedia/blade-vampires/",
+    "characters/jared-nomak/",
+    "encyclopedia/reapers/",
+    "characters/ghost-rider-johnny-blaze/",
+    "movies/ghost-rider/",
+    "movies/ghost-rider-spirit-of-vengeance/",
+    "characters/blackheart/",
+    "encyclopedia/spirit-of-vengeance/",
+    "characters/miles-morales-animated/",
+    "movies/spider-man-into-the-spider-verse/",
+    "characters/spider-gwen-animated/",
+    "characters/spider-man-2099/",
+    "characters/spot-animated/",
+    "encyclopedia/mutant-registration-act/",
+    "encyclopedia/liberty-island-crisis/",
+    "encyclopedia/alkali-lake/",
+    "encyclopedia/stryker-cerebro/",
+    "encyclopedia/hellfire-club/",
+    "characters/sebastian-shaw/",
+    "encyclopedia/division-x/",
+    "encyclopedia/trask-industries/",
+    "encyclopedia/sentinel-dystopia/",
+    "characters/bolivar-trask/",
+    "encyclopedia/consciousness-time-travel/",
+    "encyclopedia/four-horsemen/",
+    "characters/apocalypse/",
+    "encyclopedia/transigen/",
+    "characters/x-23/",
+    "encyclopedia/reavers/",
+    "encyclopedia/x24-clone-project/",
+    "encyclopedia/essex-corporation/",
+    "movies/the-new-mutants/",
+    "encyclopedia/demon-bear/",
+    "encyclopedia/soulsword/",
+    "characters/dani-moonstar/",
+    "characters/magik/",
+    "encyclopedia/baxter-foundation/",
+    "movies/fantastic-four-2015/",
+    "encyclopedia/quantum-gate-2015/",
+    "encyclopedia/planet-zero/",
+    "encyclopedia/von-doom-industries/",
+    "movies/fantastic-four-2005/",
+    "encyclopedia/von-doom-space-station/",
+    "characters/doctor-doom/",
+    "encyclopedia/silver-surfer-board-2007/",
+    "movies/fantastic-four-rise-of-the-silver-surfer/",
+    "characters/silver-surfer/",
+    "encyclopedia/goblin-enhancement/",
+    "characters/green-goblin/",
+    "encyclopedia/octavius-fusion-project/",
+    "characters/doctor-octopus/",
+    "encyclopedia/octavius-mechanical-arms/",
+    "encyclopedia/cross-species-genetics/",
+    "characters/lizard-curt-connors/",
+    "encyclopedia/nightstalkers/",
+    "characters/abigail-whistler/",
+    "characters/hannibal-king/",
+    "encyclopedia/san-venganza-contract/",
+    "characters/electro-max-dillon/",
+    "characters/sandman-flint-marko/"
   ]
 }

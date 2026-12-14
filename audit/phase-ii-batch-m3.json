@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "918c4a631013ec020dd2d2769312cb748843136a",
+  "scope": "M3: expand existing conflict and organization dossiers and interactive event chains; no new URLs. Selected web source excerpts checked; no unreleased plot assertions.",
+  "before": {
+    "events": 18,
+    "chains": 5
+  },
+  "after": {
+    "events": 22,
+    "chains": 8,
+    "journeyCharacters": 21,
+    "journeyArtifacts": 35,
+    "graphEntries": 450
+  },
+  "new_events": [
+    {
+      "id": "encyclopedia/mutant-registration-act/",
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/"
+      ]
+    },
+    {
+      "id": "encyclopedia/liberty-island-crisis/",
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ]
+    },
+    {
+      "id": "encyclopedia/mutant-cure/",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentinel-dystopia/",
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ]
+    }
+  ],
+  "new_chains": [
+    "mutant-persecution",
+    "avengers-succession",
+    "security-accountability"
+  ],
+  "expanded_dossiers": [
+    {
+      "id": "encyclopedia/hydra/",
+      "sections": 2,
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/a-to-z/captain-america-the-winter-soldier-film/"
+      ]
+    },
+    {
+      "id": "encyclopedia/shield/",
+      "sections": 2,
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/a-to-z/captain-america-the-winter-soldier-film/"
+      ]
+    },
+    {
+      "id": "encyclopedia/kree/",
+      "sections": 2,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+        "https://d23.com/meet-the-characters-of-marvel-studios-the-marvels/"
+      ]
+    },
+    {
+      "id": "encyclopedia/skrulls/",
+      "sections": 2,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+        "https://d23.com/meet-the-characters-of-marvel-studios-secret-invasion/"
+      ]
+    },
+    {
+      "id": "encyclopedia/blip/",
+      "sections": 2,
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/7-highlights-from-the-falcon-and-the-winter-soldier-press-conference/",
+        "https://www.tvline.com/recaps/falcon-and-the-winter-soldier-recap-episode-2-sam-bucky-reunite-1234654750/"
+      ]
+    },
+    {
+      "id": "encyclopedia/wakanda-talokan-conflict/",
+      "sections": 2,
+      "sources": [
+        "https://www.gamesradar.com/black-panther-wakanda-forever-ending-explained/",
+        "https://www.thewrap.com/black-panther-wakanda-forever-ending-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/avengers/",
+      "sections": 2,
+      "sources": [
+        "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+        "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+        "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
+      ]
+    },
+    {
+      "id": "encyclopedia/new-avengers/",
+      "sections": 2,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-thunderbolts/",
+        "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
+      ]
+    },
+    {
+      "id": "encyclopedia/mutant-registration-act/",
+      "sections": 2,
+      "sources": [
+        "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/",
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentinel-dystopia/",
+      "sections": 2,
+      "sources": [
+        "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+        "https://time.com/4674853/logan-wolverine-x-men-timeline/"
+      ]
+    }
+  ],
+  "precommit": {
+    "route_references": 111,
+    "missing": [],
+    "unique_event_ids": 22,
+    "full_release_gate": "pending"
+  }
+}
