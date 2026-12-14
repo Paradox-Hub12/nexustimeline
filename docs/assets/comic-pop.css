@@ -133,3 +133,6 @@ body .comic-edition :is(.n17-card,.n17-panel) .n17-ref{color:#49434a!important}
 body .comic-edition .detail-wrap .mbody .n8-reading a:not(.btn){color:#8f2525!important}
 body .comic-edition .n12-region a:not(.btn){color:#8f2525!important}
 body .comic-edition .n6-sources .eyebrow{color:#8f2525!important}
+
+/* Milestone 24: visible editorial sections, not spoiler boxes. */
+.open-archive-section{min-width:0;margin:16px 0;padding:0;color:var(--comic-ink);overflow-wrap:anywhere}.open-archive-heading{font-family:var(--f-body);font-size:clamp(17px,2vw,22px);font-weight:800;line-height:1.3;margin:0 0 10px;color:#171721}.open-archive-section .n11-spoiler-inner{min-width:0}.open-archive-status{margin:0}.facts dd .open-archive-section{margin:0}.n18-card .open-archive-section,.n19-card .open-archive-section,.n17-scene .open-archive-section{border-top:2px solid #171721;padding-top:14px}.open-archive-section .plot{color:var(--comic-ink)}.n11-spoiler-warning,#n19-hide,#n20-hide,.n5-preferences:has(#n5-reveal){display:none!important}
