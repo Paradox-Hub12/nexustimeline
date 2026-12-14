@@ -1,0 +1,61 @@
+{
+  "batch": "P5C-01",
+  "review_date": "2026-12-15",
+  "base_commit": "0b50b1da3022b33cff73c4f94b12533e1c8b017a",
+  "scope": "Release-week editorial consistency; not a full 650-page factual certification",
+  "inventory": {
+    "html_pages_previous_browser_run": 650,
+    "sitemap_urls": 624,
+    "encyclopedia": 225,
+    "characters": 180,
+    "movies": 85,
+    "places": 50,
+    "shows": 47,
+    "unresolved": "26-page numerical difference between browser inventory and sitemap requires route-level reconciliation; do not add noindex or private utility routes indiscriminately."
+  },
+  "reviewed_pages": [
+    "avengers-doomsday-guide",
+    "movies/avengers-doomsday",
+    "release-calendar",
+    "updates",
+    "movies/avengers-endgame",
+    "road-to-doomsday",
+    "doctor-doom-explained",
+    "doomsday-post-credit-scenes",
+    "doomsday-character-guide"
+  ],
+  "findings": [
+    {
+      "type": "regional dates",
+      "sources": [
+        "https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here",
+        "https://movies.disney.com/avengers-doomsday",
+        "https://www.disneyplus.com/en-sg/explore/articles/avengers-doomsday",
+        "https://ksa.voxcinemas.com/movies/avengers-doomsday"
+      ],
+      "decision": "Maintain US master date, add explicit UK, Singapore and VOX Saudi listings. Distinguish exhibitor listing from studio confirmation."
+    },
+    {
+      "type": "viewing guidance",
+      "sources": [
+        "https://www.disneyplus.com/explore/articles/avengers-doomsday"
+      ],
+      "decision": "Prior viewing optional. Preserve all watch-progress IDs and suggested routes; clarify earlier-film spoilers."
+    },
+    {
+      "type": "Encore precision",
+      "sources": [
+        "https://www.disneyplus.com/explore/articles/avengers-endgame-encore",
+        "https://press.disney.co.uk/news/marvel-studios-avengers-endgame-encore-debuts-friday-on-disney-plus"
+      ],
+      "decision": "Use additional scenes, about four extra minutes. Exact scene count not established by these sources."
+    }
+  ],
+  "static_checks_passed": 53,
+  "limitations": [
+    "No unreleased Doomsday plot claims added.",
+    "Prior weekly edition remains historical.",
+    "Cast/continuity audit still needed, including exact status of teaser-only characters and local runtime variations.",
+    "Full site factual audit and fresh full-browser validation remain open."
+  ]
+}
