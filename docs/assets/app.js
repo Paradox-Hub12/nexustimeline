@@ -7,96 +7,6 @@
   const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
 
-/* Milestone 24 — Open Archive. Story content is reading material, not a disclosure.
-   Keep FAQs, evidence, planner settings and game controls interactive. */
-function nexusOpenArchive(root=document) {
-  const clean = s => s
-    .replace(/\bA spoiler-controlled guide\b/g,'A complete guide')
-    .replace(/\bSpoiler-controlled guide\b/g,'Story guide')
-    .replace(/, spoiler controls\b/g,'')
-    .replace(/\bwith spoiler controls and\b/g,'with')
-    .replace(/\bspoiler-controlled recaps\b/gi,'story recaps')
-    .replace(/\s*— spoiler-controlled\b/gi,'')
-    .replace(/\bwithout major story spoilers\b/gi,'using character clues')
-    .replace(/\. Contains MCU spoilers\./g,'.')
-    .replace(/Story facts may contain spoilers\. /g,'')
-    .replace(/Ending spoilers for earlier titles\. /g,'')
-    .replace(/Scene counts and placements are visible first\. Reveal a film only when you are ready for spoilers\./g,'Scene counts, placements, recaps and connections are listed together.')
-    .replace(/Scene explanations are collapsed by default\. Choose a team or search for a title or character, then reveal the clue when you are ready\./g,'Choose a team or search for a title or character to explore the story clues.')
-    .replace(/Spoiler notice: individual story recaps and relationship details include earlier films and series\. /g,'')
-    .replace(/<strong>Recap spoilers:<\/strong>\s*/g,'');
-  root.querySelectorAll('.n11-spoiler-warning,#n19-hide,#n20-hide').forEach(n=>n.remove());
-  root.querySelectorAll('.n5-preferences').forEach(n=>{if(n.querySelector('#n5-reveal'))n.remove()});
-  root.querySelectorAll('p').forEach(n=>{
-    if(n.textContent.trim()==='Contains plot details through the Infinity Saga. Later viewing routes are collapsed.' ||
-       n.textContent.trim()==='Spoiler notice: detailed clues below discuss earlier films and the Encore re-release.')n.remove();
-  });
-  root.querySelectorAll('.n15-warning > strong').forEach(n=>{if(/^Recap spoilers:/i.test(n.textContent))n.remove()});
-  root.querySelectorAll('details').forEach(d=>{
-    const summary=Array.from(d.children).find(n=>n.tagName==='SUMMARY');
-    if(!summary)return;
-    const label=summary.textContent.trim();
-    const isStory=d.matches('.n11-spoiler,.n3-spoiler,[data-recap]') ||
-      /(?:\bspoilers?\b|^Reveal (?:connection explanations|story recap|the scene|recap &|current status|life timeline)|^Announced story information$)/i.test(label);
-    if(!isStory)return;
-    const section=document.createElement('div');
-    section.className='open-archive-section';
-    for(const a of Array.from(d.attributes))if(a.name!=='class'&&a.name!=='open'&&a.name!=='data-recap-state')section.setAttribute(a.name,a.value);
-    const title=label.replace(/^Read character biography/i,'Biography').replace(/^Reveal current status/i,'Current status').replace(/^Reveal life timeline/i,'Life timeline').replace(/^Reveal connection explanations/i,'Connection explanations').replace(/^Reveal story recap/i,'Story recap').replace(/^Reveal the scene/i,'Scene').replace(/^Reveal recap/i,'Recap').replace(/\s*\(spoilers?\)/gi,'').replace(/\s*·\s*(?:major\s+)?spoilers?\s*$/i,'');
-    if(!/^Current status$/i.test(title)){
-      const h=document.createElement('h3');h.className='open-archive-heading';h.textContent=title;section.append(h);
-    }else section.classList.add('open-archive-status');
-    while(d.firstChild){const n=d.firstChild;if(n===summary)n.remove();else section.append(n)}
-    d.replaceWith(section);
-  });
-  const walker=document.createTreeWalker(root===document?document.body:root,NodeFilter.SHOW_TEXT);
-  let t;while((t=walker.nextNode())){if(t.parentElement?.closest('script,style,textarea,code,pre,svg'))continue;const next=clean(t.nodeValue);if(next!==t.nodeValue)t.nodeValue=next}
-  if(root===document)document.querySelectorAll('meta[name=description],meta[property="og:description"]').forEach(m=>{m.content=clean(m.content)});
-}
-
-
-/* Milestone 25 — one navigation state for every archive route. */
-function nexusNavigationSection(path) {
- const p=path.replace(/index\.html$/i,'').replace(/\/+$/,'')||'/';
- const key=p.split('/').filter(Boolean)[0]||'';
- const explained=new Set(['explained','infinity-stones','marvel-events','sacred-timeline-explained','road-to-doomsday','doctor-doom-explained','doomsday-character-guide','doomsday-post-credit-scenes','marvel-post-credit-scenes','multiverse-saga-post-credit-scenes','avengers-doomsday-guide','multiverse-earth-numbers']);
- if(!key)return '/';
- if(key==='fan-theories')return '/fan-theories/';
- if(explained.has(key))return '/explained/';
- if(key==='my-nexus'||key==='marvel-wrapped')return '/my-nexus/';
- if(key==='watch-planner')return '/watch-planner/';
- if(key==='mcu-watch-order')return '/mcu-watch-order/';
- if(key==='updates'||key==='weekly-nexus')return '/updates/';
- if(key==='release-calendar')return '/release-calendar/';
- if(['about','privacy-policy','editorial-standards','404.html'].includes(key))return '';
- return '/explore/';
-}
-function nexusNavigation(){
- const section=nexusNavigationSection(location.pathname);
- const nav=document.querySelector('#main-tabs');
- if(nav&&!nav.querySelector('a[href="/fan-theories/"]')){const a=document.createElement('a');a.href='/fan-theories/';a.textContent='Fan theories';nav.querySelector('a[href="/explained/"]')?.after(a);}
- if(nav)for(const a of nav.querySelectorAll('a[href]')){
-   if(a.getAttribute('href')===section)a.setAttribute('aria-current','page');
-   else a.removeAttribute('aria-current');
- }
- const dock=document.querySelector('.mobile-dock');
- if(dock){
-   if(!dock.querySelector('a[href="/explained/"]')){
-     const a=document.createElement('a');a.href='/explained/';
-     a.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2zm0 0v15"/></svg><span>Explained</span>';
-     dock.querySelector('a[href="/release-calendar/"]')?.before(a);
-   }
-   const mobile=section==='/watch-planner/'?'/mcu-watch-order/':section==='/updates/'?'/explore/':section==='/fan-theories/'?'/explained/':section;
-   for(const a of dock.querySelectorAll('a[href]')){
-     if(a.getAttribute('href')===mobile)a.setAttribute('aria-current',section===mobile?'page':'location');
-     else a.removeAttribute('aria-current');
-   }
- }
-}
-
-  nexusNavigation();
-  nexusOpenArchive();
-
   /* ---------- release status that changes over time ---------- */
   const now = new Date();
   $$("[data-rel]").forEach(el => { if (dateOf(el.dataset.rel) <= now) el.textContent = "Released"; });
@@ -126,7 +36,6 @@ function nexusNavigation(){
   let lastFocus = null;
   function openModal(node, url) {
     if (modal.hidden) lastFocus = document.activeElement;
-    nexusOpenArchive(node);
     mBody.replaceChildren(node);
     const full = document.createElement("div"); full.className = "mfull";
     full.innerHTML = `<a class="btn" href="${url}">Open full page →</a>`;
