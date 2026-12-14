@@ -1,5 +1,5 @@
 {
-  "scope": "Inventory of all catalog titles for entity coverage; starter dossiers added, full screen-by-screen entity extraction pending.",
+  "scope": "Initial seven-batch subject queue addressed; systematic screen-title extraction and claim verification remain pending.",
   "date": "2026-12-14",
   "total": 132,
   "titles": [
@@ -928,19 +928,7 @@
       "priority": "normal"
     }
   ],
-  "queue": [
-    "Illuminati",
-    "X-Men",
-    "Guardians of the Galaxy",
-    "Arc Reactor",
-    "Super Soldier Serum",
-    "Vibranium",
-    "Adamantium",
-    "Fantasticar",
-    "Celestials",
-    "Watchers",
-    "Eternity"
-  ],
+  "queue": [],
   "completed_batches": [
     {
       "batch": 1,
@@ -958,6 +946,18 @@
     {
       "batch": 4,
       "entries": 8
+    },
+    {
+      "batch": 5,
+      "entries": 8
+    },
+    {
+      "batch": 6,
+      "entries": 5
+    },
+    {
+      "batch": 7,
+      "entries": 3
     }
   ]
 }

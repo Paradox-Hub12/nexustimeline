@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "scope": "Starter dossiers; full verification pending",
+  "entries": [
+    {
+      "id": "illuminati",
+      "name": "Illuminati",
+      "category": "Teams",
+      "continuity": "MCU · Earth-838",
+      "intro": "A council of heroes from the alternate Earth encountered in Multiverse of Madness.",
+      "source": "https://www.gamesradar.com/illuminati-doctor-strange-2-list/",
+      "screen_context": [
+        "doctor-strange-in-the-multiverse-of-madness"
+      ]
+    },
+    {
+      "id": "x-men",
+      "name": "X-Men",
+      "category": "Teams",
+      "continuity": "Fox films · animation · distinct continuities",
+      "intro": "Mutant heroes associated with Charles Xavier’s vision of coexistence.",
+      "source": "https://en.wikipedia.org/wiki/X-Men_in_film",
+      "screen_context": [
+        "x-men",
+        "x-men-first-class",
+        "x-men-days-of-future-past"
+      ]
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "name": "Guardians of the Galaxy",
+      "category": "Teams",
+      "continuity": "MCU · cosmic",
+      "intro": "Unlikely allies who become a family and protect worlds beyond Earth.",
+      "source": "https://d23.com/meet-the-characters-of-guardians-of-the-galaxy-vol-3/",
+      "screen_context": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "guardians-of-the-galaxy-vol-3"
+      ]
+    },
+    {
+      "id": "brotherhood-of-mutants",
+      "name": "Brotherhood of Mutants",
+      "category": "Teams",
+      "continuity": "Fox X-Men films",
+      "intro": "Magneto’s mutant faction, often opposed to Xavier’s approach to coexistence.",
+      "source": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+      "screen_context": [
+        "x-men",
+        "x-men-first-class",
+        "x-men-days-of-future-past"
+      ]
+    },
+    {
+      "id": "black-order",
+      "name": "Black Order / Children of Thanos",
+      "category": "Teams",
+      "continuity": "MCU · Infinity Saga",
+      "intro": "Thanos’s lieutenants Ebony Maw, Cull Obsidian, Proxima Midnight and Corvus Glaive.",
+      "source": "https://comicbook.com/marvel/news/black-order-children-of-thanos/",
+      "screen_context": [
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ]
+    }
+  ]
+}

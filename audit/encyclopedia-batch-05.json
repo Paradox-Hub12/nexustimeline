@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-14",
+  "scope": "Starter dossiers; full verification pending",
+  "entries": [
+    {
+      "id": "arc-reactor",
+      "name": "Arc Reactor",
+      "category": "Technology",
+      "continuity": "MCU · Stark technology",
+      "intro": "A compact fictional power source central to Tony Stark’s early survival and armor.",
+      "source": "https://catalog.afi.com/Film/55497-IRON-MAN",
+      "screen_context": [
+        "iron-man",
+        "iron-man-2",
+        "iron-man-3"
+      ]
+    },
+    {
+      "id": "super-soldier-serum",
+      "name": "Super Soldier Serum",
+      "category": "Technology",
+      "continuity": "MCU · main continuity",
+      "intro": "Fictional enhancement technology introduced through Project Rebirth.",
+      "source": "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+      "screen_context": [
+        "captain-america-the-first-avenger",
+        "captain-america-the-winter-soldier",
+        "captain-america-brave-new-world"
+      ]
+    },
+    {
+      "id": "vibranium",
+      "name": "Vibranium",
+      "category": "Technology",
+      "continuity": "MCU · Wakanda and Talokan",
+      "intro": "A fictional metal used in advanced defensive and energy-handling technology.",
+      "source": "https://editorial.rottentomatoes.com/article/7-ways-captain-america-brave-new-world-changes-the-future-of-the-mcu/",
+      "screen_context": [
+        "black-panther",
+        "black-panther-wakanda-forever",
+        "captain-america-brave-new-world"
+      ]
+    },
+    {
+      "id": "adamantium",
+      "name": "Adamantium",
+      "category": "Technology",
+      "continuity": "MCU and Fox · distinct continuities",
+      "intro": "A fictional durable metal with distinct screen origins.",
+      "source": "https://ew.com/captain-america-brave-new-world-adamantium-x-men-explained-11679272",
+      "screen_context": [
+        "eternals",
+        "captain-america-brave-new-world",
+        "x-men-origins-wolverine"
+      ]
+    },
+    {
+      "id": "fantasticar",
+      "name": "Fantasticar",
+      "category": "Technology",
+      "continuity": "First Steps · Earth-828",
+      "intro": "The Fantastic Four’s retro-futuristic flying vehicle.",
+      "source": "https://d23.com/marvel-studios-announces-the-return-of-robert-downey-jr-in-avengers-doomsday-among-other-san-diego-comic-con-highlights/",
+      "screen_context": [
+        "the-fantastic-four-first-steps"
+      ]
+    },
+    {
+      "id": "extremis",
+      "name": "Extremis",
+      "category": "Technology",
+      "continuity": "MCU · Iron Man 3",
+      "intro": "A fictional biological enhancement programme.",
+      "source": "https://en.wikipedia.org/wiki/Iron_Man_3",
+      "screen_context": [
+        "iron-man-3"
+      ]
+    },
+    {
+      "id": "quantum-technology",
+      "name": "Quantum technology",
+      "category": "Technology",
+      "continuity": "MCU · Pym family",
+      "intro": "Fictional technology enabling access to the Quantum Realm and unusual space-time effects.",
+      "source": "https://d23.com/7-things-to-know-about-ant-man-and-the-wasp-quantumania/",
+      "screen_context": [
+        "ant-man",
+        "ant-man-and-the-wasp",
+        "avengers-endgame",
+        "ant-man-and-the-wasp-quantumania"
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial intelligence in Marvel",
+      "category": "Technology",
+      "continuity": "MCU · main continuity",
+      "intro": "A story guide to Stark’s AI systems, Ultron and Vision.",
+      "source": "https://d23.com/mcu-robot-roundup/",
+      "screen_context": [
+        "iron-man",
+        "avengers-age-of-ultron"
+      ]
+    }
+  ]
+}

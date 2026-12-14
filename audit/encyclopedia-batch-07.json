@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "scope": "Starter dossiers; full verification pending",
+  "entries": [
+    {
+      "id": "celestials",
+      "name": "Celestials",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · cosmic",
+      "intro": "Ancient cosmic beings associated with the development of life.",
+      "source": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+      "screen_context": [
+        "guardians-of-the-galaxy",
+        "eternals",
+        "captain-america-brave-new-world"
+      ]
+    },
+    {
+      "id": "watchers",
+      "name": "Watchers",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · What If...? and cosmic films",
+      "intro": "Cosmic observers associated with observation rather than intervention.",
+      "source": "https://en.wikipedia.org/wiki/What_If...%3F_(TV_series)",
+      "screen_context": [
+        "guardians-of-the-galaxy-vol-2"
+      ]
+    },
+    {
+      "id": "eternity",
+      "name": "Eternity",
+      "category": "Cosmic concepts",
+      "continuity": "MCU · Thor: Love and Thunder",
+      "intro": "A cosmic entity encountered through a wish-granting realm.",
+      "source": "https://www.gamesradar.com/thor-love-and-thunder-ending-explained/",
+      "screen_context": [
+        "thor-love-and-thunder"
+      ]
+    }
+  ]
+}
