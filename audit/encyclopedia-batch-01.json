@@ -1,0 +1,301 @@
+{
+  "review_date": "2026-12-14",
+  "scope": "Starter dossiers; selected source support. Full catalogue entity extraction pending.",
+  "entries": [
+    {
+      "id": "future-foundation",
+      "name": "Future Foundation",
+      "category": "Organisations",
+      "continuity": "First Steps · Earth-828",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "sources": [
+        {
+          "label": "Production designer · Future Foundation",
+          "url": "https://zafron.com/case-fantastic-four.html",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Entertainment Weekly · set report",
+          "url": "https://ew.com/the-fantastic-four-first-steps-mcu-plot-character-details-cover-story-11712063",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Marvel Comics · reading list",
+          "url": "https://share.marvel.com/comics/discover/2508/the-future-foundation",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "baxter-building",
+      "name": "Baxter Building",
+      "category": "Headquarters",
+      "continuity": "First Steps · Earth-828",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "sources": [
+        {
+          "label": "Production designer · architecture and Foundation",
+          "url": "https://zafron.com/case-fantastic-four.html",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "GamesRadar+ · credits scene",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/fantastic-four-first-steps-post-credits-scene-explained/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Disney · film",
+          "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Comics background · Baxter Building",
+          "url": "https://en.wikipedia.org/wiki/Baxter_Building",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "fantastic-four",
+      "name": "Fantastic Four",
+      "category": "Teams",
+      "continuity": "First Steps · Earth-828",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "sources": [
+        {
+          "label": "Disney · First Steps",
+          "url": "https://movies.disney.com/the-fantastic-four-first-steps",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Disney · crossover interview",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "avengers",
+      "name": "Avengers",
+      "category": "Teams",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/",
+        "movies/captain-america-brave-new-world/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · The Avengers synopsis",
+          "url": "https://d23.com/a-to-z/avengers-marvels-the-film/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Disney · crossover interview",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "new-avengers",
+      "name": "New Avengers",
+      "category": "Teams",
+      "continuity": "MCU · Thunderbolts*",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/thunderbolts/"
+      ],
+      "sources": [
+        {
+          "label": "Disney · Bob and the team",
+          "url": "https://thewaltdisneycompany.com/news/bob-thunderbolts-lewis-pullman/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Disney · crossover interview",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "shield",
+      "name": "S.H.I.E.L.D.",
+      "category": "Organisations",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/the-avengers/",
+        "movies/captain-america-the-winter-soldier/",
+        "shows/agents-of-shield/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · international peacekeeping agency",
+          "url": "https://d23.com/a-to-z/avengers-marvels-the-film/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "Marvel Comics · S.H.I.E.L.D. vs. HYDRA (comics background)",
+          "url": "https://share.marvel.com/comics/discover/1689/shield-vs-hydra",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "hydra",
+      "name": "HYDRA",
+      "category": "Organisations",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/captain-america-the-winter-soldier/",
+        "movies/avengers-age-of-ultron/"
+      ],
+      "sources": [
+        {
+          "label": "Marvel Comics · S.H.I.E.L.D. vs. HYDRA (comics background)",
+          "url": "https://share.marvel.com/comics/discover/1689/shield-vs-hydra",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "time-variance-authority",
+      "name": "Time Variance Authority (TVA)",
+      "category": "Organisations",
+      "continuity": "MCU · outside ordinary timelines",
+      "status": "starter dossier",
+      "screen_context": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · Loki characters",
+          "url": "https://d23.com/meet-the-characters-of-loki/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "D23 · season two interview",
+          "url": "https://d23.com/loki-executive-producer-kevin-wright-on-crafting-a-twisty-second-season-for-the-marvel-series/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "TV Insider · finale interview",
+          "url": "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "ten-rings-organisation",
+      "name": "Ten Rings organisation",
+      "category": "Organisations",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/iron-man/",
+        "movies/shang-chi-and-the-legend-of-the-ten-rings/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · MCU connections",
+          "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "D23 · Wenwu and the organisation",
+          "url": "https://d23.com/meet-the-characters-of-shang-chi-and-the-legend-of-the-ten-rings/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "ten-rings-artifact",
+      "name": "The Ten Rings",
+      "category": "Artifacts",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/shang-chi-and-the-legend-of-the-ten-rings/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · Shang-Chi characters",
+          "url": "https://d23.com/meet-the-characters-of-shang-chi-and-the-legend-of-the-ten-rings/",
+          "access": "indexed extract or primary film reference"
+        },
+        {
+          "label": "D23 · MCU connections",
+          "url": "https://d23.com/exploring-shang-chis-ties-to-the-larger-mcu/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "temporal-loom",
+      "name": "Temporal Loom",
+      "category": "Technology",
+      "continuity": "MCU · TVA",
+      "status": "starter dossier",
+      "screen_context": [
+        "shows/loki-season-2/"
+      ],
+      "sources": [
+        {
+          "label": "TV Insider · finale creators interview",
+          "url": "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    },
+    {
+      "id": "pym-particles",
+      "name": "Pym Particles",
+      "category": "Technology",
+      "continuity": "MCU · main continuity",
+      "status": "starter dossier",
+      "screen_context": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/avengers-endgame/",
+        "movies/ant-man-and-the-wasp-quantumania/"
+      ],
+      "sources": [
+        {
+          "label": "D23 · Ant-Man filmmaking interview",
+          "url": "https://d23.com/big-adventure-small-hero-marvels-ant-man/",
+          "access": "indexed extract or primary film reference"
+        }
+      ],
+      "remaining": "Full appearance and chronology audit"
+    }
+  ]
+}

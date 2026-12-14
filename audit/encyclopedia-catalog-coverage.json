@@ -1,0 +1,959 @@
+{
+  "scope": "Inventory of all catalog titles for entity coverage. Not a completed screen-by-screen review.",
+  "date": "2026-12-14",
+  "total": 132,
+  "titles": [
+    {
+      "path": "movies/iron-man/",
+      "title": "Iron Man",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-incredible-hulk/",
+      "title": "The Incredible Hulk",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/iron-man-2/",
+      "title": "Iron Man 2",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/thor/",
+      "title": "Thor",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/captain-america-the-first-avenger/",
+      "title": "Captain America: The First Avenger",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-avengers/",
+      "title": "The Avengers",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/iron-man-3/",
+      "title": "Iron Man 3",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/thor-the-dark-world/",
+      "title": "Thor: The Dark World",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/captain-america-the-winter-soldier/",
+      "title": "Captain America: The Winter Soldier",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/guardians-of-the-galaxy/",
+      "title": "Guardians of the Galaxy",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/avengers-age-of-ultron/",
+      "title": "Avengers: Age of Ultron",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/ant-man/",
+      "title": "Ant-Man",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/captain-america-civil-war/",
+      "title": "Captain America: Civil War",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/doctor-strange/",
+      "title": "Doctor Strange",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/guardians-of-the-galaxy-vol-2/",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-homecoming/",
+      "title": "Spider-Man: Homecoming",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/thor-ragnarok/",
+      "title": "Thor: Ragnarok",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/black-panther/",
+      "title": "Black Panther",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/avengers-infinity-war/",
+      "title": "Avengers: Infinity War",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/ant-man-and-the-wasp/",
+      "title": "Ant-Man and the Wasp",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/captain-marvel/",
+      "title": "Captain Marvel",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/avengers-endgame/",
+      "title": "Avengers: Endgame",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/spider-man-far-from-home/",
+      "title": "Spider-Man: Far From Home",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/wandavision/",
+      "title": "WandaVision",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-falcon-and-the-winter-soldier/",
+      "title": "The Falcon and the Winter Soldier",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "shows/loki-season-1/",
+      "title": "Loki (Season 1)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/black-widow/",
+      "title": "Black Widow",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/what-if-season-1/",
+      "title": "What If...? (Season 1)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/shang-chi-and-the-legend-of-the-ten-rings/",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/eternals/",
+      "title": "Eternals",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/hawkeye/",
+      "title": "Hawkeye",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-no-way-home/",
+      "title": "Spider-Man: No Way Home",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/moon-knight/",
+      "title": "Moon Knight",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/doctor-strange-in-the-multiverse-of-madness/",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/ms-marvel/",
+      "title": "Ms. Marvel",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/thor-love-and-thunder/",
+      "title": "Thor: Love and Thunder",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/i-am-groot-season-1/",
+      "title": "I Am Groot (Season 1)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/she-hulk-attorney-at-law/",
+      "title": "She-Hulk: Attorney at Law",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/werewolf-by-night/",
+      "title": "Werewolf by Night",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/black-panther-wakanda-forever/",
+      "title": "Black Panther: Wakanda Forever",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-guardians-of-the-galaxy-holiday-special/",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/ant-man-and-the-wasp-quantumania/",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/guardians-of-the-galaxy-vol-3/",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/secret-invasion/",
+      "title": "Secret Invasion",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/i-am-groot-season-2/",
+      "title": "I Am Groot (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/loki-season-2/",
+      "title": "Loki (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "movies/the-marvels/",
+      "title": "The Marvels",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/what-if-season-2/",
+      "title": "What If...? (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/echo/",
+      "title": "Echo",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/x-men-97/",
+      "title": "X-Men '97",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/deadpool-and-wolverine/",
+      "title": "Deadpool & Wolverine",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/agatha-all-along/",
+      "title": "Agatha All Along",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/what-if-season-3/",
+      "title": "What If...? (Season 3)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/your-friendly-neighborhood-spider-man/",
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/captain-america-brave-new-world/",
+      "title": "Captain America: Brave New World",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/daredevil-born-again/",
+      "title": "Daredevil: Born Again",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/thunderbolts/",
+      "title": "Thunderbolts*",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "shows/ironheart/",
+      "title": "Ironheart",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-fantastic-four-first-steps/",
+      "title": "The Fantastic Four: First Steps",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "shows/eyes-of-wakanda/",
+      "title": "Eyes of Wakanda",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/marvel-zombies/",
+      "title": "Marvel Zombies",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/wonder-man/",
+      "title": "Wonder Man",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/daredevil-born-again-season-2/",
+      "title": "Daredevil: Born Again (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-punisher-one-last-kill/",
+      "title": "The Punisher: One Last Kill",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/x-men-97-season-2/",
+      "title": "X-Men '97 (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-brand-new-day/",
+      "title": "Spider-Man: Brand New Day",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/visionquest/",
+      "title": "VisionQuest",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/avengers-doomsday/",
+      "title": "Avengers: Doomsday",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "high"
+    },
+    {
+      "path": "shows/your-friendly-neighborhood-spider-man-season-2/",
+      "title": "Your Friendly Neighborhood Spider-Man (Season 2)",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/avengers-secret-wars/",
+      "title": "Avengers: Secret Wars",
+      "group": "MCU",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men/",
+      "title": "X-Men",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x2-x-men-united/",
+      "title": "X2: X-Men United",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men-the-last-stand/",
+      "title": "X-Men: The Last Stand",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men-origins-wolverine/",
+      "title": "X-Men Origins: Wolverine",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men-first-class/",
+      "title": "X-Men: First Class",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-wolverine/",
+      "title": "The Wolverine",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men-days-of-future-past/",
+      "title": "X-Men: Days of Future Past",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/deadpool/",
+      "title": "Deadpool",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/x-men-apocalypse/",
+      "title": "X-Men: Apocalypse",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/logan/",
+      "title": "Logan",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/deadpool-2/",
+      "title": "Deadpool 2",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/dark-phoenix/",
+      "title": "Dark Phoenix",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-new-mutants/",
+      "title": "The New Mutants",
+      "group": "Fox's X-Men universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-fantastic-four/",
+      "title": "The Fantastic Four",
+      "group": "Fox's Fantastic Four",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/fantastic-four-2005/",
+      "title": "Fantastic Four",
+      "group": "Fox's Fantastic Four",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/fantastic-four-rise-of-the-silver-surfer/",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "group": "Fox's Fantastic Four",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/fantastic-four-2015/",
+      "title": "Fantastic Four",
+      "group": "Fox's Fantastic Four",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man/",
+      "title": "Spider-Man",
+      "group": "Sony's Spider-Man films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-2/",
+      "title": "Spider-Man 2",
+      "group": "Sony's Spider-Man films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-3/",
+      "title": "Spider-Man 3",
+      "group": "Sony's Spider-Man films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-amazing-spider-man/",
+      "title": "The Amazing Spider-Man",
+      "group": "Sony's Spider-Man films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-amazing-spider-man-2/",
+      "title": "The Amazing Spider-Man 2",
+      "group": "Sony's Spider-Man films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/venom/",
+      "title": "Venom",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/venom-let-there-be-carnage/",
+      "title": "Venom: Let There Be Carnage",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/morbius/",
+      "title": "Morbius",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/madame-web/",
+      "title": "Madame Web",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/venom-the-last-dance/",
+      "title": "Venom: The Last Dance",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/kraven-the-hunter/",
+      "title": "Kraven the Hunter",
+      "group": "Sony's Spider-Man Universe",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-into-the-spider-verse/",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "group": "Spider-Verse (animated)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-across-the-spider-verse/",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "group": "Spider-Verse (animated)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/spider-man-beyond-the-spider-verse/",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "group": "Spider-Verse (animated)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/howard-the-duck/",
+      "title": "Howard the Duck",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-punisher-1989/",
+      "title": "The Punisher",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/captain-america/",
+      "title": "Captain America",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/blade/",
+      "title": "Blade",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/blade-ii/",
+      "title": "Blade II",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/daredevil/",
+      "title": "Daredevil",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/hulk/",
+      "title": "Hulk",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/the-punisher-2004/",
+      "title": "The Punisher",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/blade-trinity/",
+      "title": "Blade: Trinity",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/elektra/",
+      "title": "Elektra",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/man-thing/",
+      "title": "Man-Thing",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/ghost-rider/",
+      "title": "Ghost Rider",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/punisher-war-zone/",
+      "title": "Punisher: War Zone",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "movies/ghost-rider-spirit-of-vengeance/",
+      "title": "Ghost Rider: Spirit of Vengeance",
+      "group": "Blade & the early films",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/agents-of-shield/",
+      "title": "Agents of S.H.I.E.L.D.",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/agent-carter/",
+      "title": "Agent Carter",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/daredevil/",
+      "title": "Daredevil",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/jessica-jones/",
+      "title": "Jessica Jones",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/luke-cage/",
+      "title": "Luke Cage",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/iron-fist/",
+      "title": "Iron Fist",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-defenders/",
+      "title": "The Defenders",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-punisher/",
+      "title": "The Punisher",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/inhumans/",
+      "title": "Inhumans",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/legion/",
+      "title": "Legion",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/the-gifted/",
+      "title": "The Gifted",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/runaways/",
+      "title": "Runaways",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/cloak-and-dagger/",
+      "title": "Cloak & Dagger",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/helstrom/",
+      "title": "Helstrom",
+      "group": "Marvel Television (ABC, Netflix, Hulu, Fox TV)",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/spider-man/",
+      "title": "Spider-Man",
+      "group": "Classic animation",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/x-men-the-animated-series/",
+      "title": "X-Men: The Animated Series",
+      "group": "Classic animation",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    },
+    {
+      "path": "shows/spider-man-the-animated-series/",
+      "title": "Spider-Man: The Animated Series",
+      "group": "Classic animation",
+      "review_status": "pending full entity extraction",
+      "priority": "normal"
+    }
+  ],
+  "queue": [
+    "Avengers Tower",
+    "Sanctum Sanctorum",
+    "Xavier's School",
+    "S.W.O.R.D.",
+    "Stark Industries",
+    "Red Room",
+    "A.I.M.",
+    "Damage Control",
+    "Oscorp",
+    "Illuminati",
+    "X-Men",
+    "Guardians of the Galaxy",
+    "Mjolnir",
+    "Stormbreaker",
+    "Captain America's shield",
+    "Darkhold",
+    "Book of Vishanti",
+    "Ebony Blade",
+    "Arc Reactor",
+    "Super Soldier Serum",
+    "Vibranium",
+    "Adamantium",
+    "Fantasticar",
+    "Celestials",
+    "Watchers",
+    "Eternity"
+  ]
+}
