@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "9b1b413acd05690998ddcc3a96d6c4a4d82ba27d",
+  "scope": "P2: personalized next-watch and connected guides in My Nexus; entry points on homepage/explore, local viewing state snapshot, existing public guide data, offline core assets and privacy clarification.",
+  "catalogue_titles": 132,
+  "guide_counts": {
+    "character": 21,
+    "artifact": 35,
+    "event": 22
+  },
+  "unique_title_guide_links": 210,
+  "invalid_catalog_references": [],
+  "scopes": 6,
+  "limits": "Deterministic editorial recommendations, not an AI prediction or an exhaustive continuity sequence. No guarantee that linked guides avoid spoilers; no external analytics or account. Browser QA and deployment pending.",
+  "tests": "Seed watched/saved/started state, verify scope filters, next episode, watched exclusions, matched character guide and cold start."
+}

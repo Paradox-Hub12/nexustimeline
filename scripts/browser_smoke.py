@@ -298,6 +298,31 @@ with sync_playwright() as pw:
         page.locator('#n38-reset').click()
         assert page.locator('#n5-hours').input_value()=='4'
     test('O6B reusable viewing setup and private saved plans',o6_saved_setups)
+    def p2_personal_discovery():
+        go('/my-nexus/')
+        original=page.evaluate("localStorage.getItem('nexus-v3-watch-v1')")
+        try:
+            page.evaluate("""localStorage.setItem('nexus-v3-watch-v1',JSON.stringify({watched:['movies/iron-man/'],saved:['movies/x-men/'],episodes:{'shows/loki-season-1/':[1]}}))""")
+            page.reload(wait_until='load')
+            panel=page.locator('#personal-discovery')
+            assert panel.locator('[data-discovery-path="shows/loki-season-1/"]').first.is_visible()
+            assert 'next episode 2' in panel.locator('[data-discovery-path="shows/loki-season-1/"]').first.inner_text().lower()
+            assert 'From your watchlist' in panel.locator('[data-discovery-path="movies/x-men/"]').first.inner_text()
+            panel.locator('#nux-discovery-guides [data-discovery-path="characters/iron-man/"]').wait_for(timeout=10000)
+            panel.locator('#nux-discovery-scope').select_option('xmen')
+            assert panel.locator('#nux-discovery-watch [data-discovery-path="movies/x-men/"]').count()==1
+            assert panel.locator('#nux-discovery-watch [data-discovery-path="shows/loki-season-1/"]').count()==0
+            panel.locator('#nux-discovery-scope').select_option('mcu')
+            assert panel.locator('#nux-discovery-watch [data-discovery-path="movies/iron-man/"]').count()==0
+            assert panel.locator('#nux-discovery-watch [data-discovery-path="movies/x-men/"]').count()==0
+            page.evaluate("localStorage.setItem('nexus-v3-watch-v1',JSON.stringify({watched:[],saved:[],episodes:{}}))")
+            page.reload(wait_until='load')
+            assert panel.locator('#nux-discovery-watch [data-discovery-path="movies/iron-man/"]').count()==1
+            assert '0 of' in panel.locator('#nux-discovery-status').inner_text()
+            page.locator('#personal-discovery').screenshot(path=str(OUT/'p2-personal-discovery.png'))
+        finally:
+            page.evaluate("""original=>{if(original===null)localStorage.removeItem('nexus-v3-watch-v1');else localStorage.setItem('nexus-v3-watch-v1',original)}""",original)
+    test('P2 local discovery, progress, watchlist, scopes and cold start',p2_personal_discovery)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

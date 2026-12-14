@@ -321,3 +321,17 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 .nux-saved-actions{display:flex;flex-wrap:wrap;gap:8px}
 .nux-saved-actions .btn{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:600px){.nux-saved-actions{width:100%}.nux-saved-actions .btn{flex:1 1 auto;justify-content:center}}
+
+/* P2: local discovery, scoped to the personal panel. */
+.nux-discovery-quick{display:flex;flex-wrap:wrap;gap:8px}
+.nux-personal-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:12px 0}
+.nux-personal-controls label{display:flex;flex-direction:column;gap:5px;flex:1 1 190px;min-width:0;font-weight:750;font-size:14px}
+.nux-personal-controls select{width:100%;min-height:44px;border:2px solid #171721;background:#fff7df;color:#171721;padding:8px;font:inherit}
+.nux-personal-controls .btn{min-height:44px;display:inline-flex;align-items:center}
+.nux-personal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:10px 0 20px}
+.nux-personal-card{padding:13px;border:1.5px solid #171721;background:#fff7df;min-width:0}
+.nux-personal-card .eyebrow{font-size:11px;font-weight:800;letter-spacing:.05em;color:#73331f}
+.nux-personal-card h4{font-size:18px;line-height:1.25;margin:8px 0;overflow-wrap:anywhere}
+.nux-personal-card p{font-size:14px;line-height:1.5;margin:0}
+.nux-personal-group{margin-top:12px}
+@media(max-width:600px){.nux-personal-controls .btn{width:100%}.nux-personal-grid{grid-template-columns:1fr}}
