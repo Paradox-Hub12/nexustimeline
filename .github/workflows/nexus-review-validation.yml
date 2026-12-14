@@ -1,0 +1,117 @@
+name: Nexus review validation (no deployment)
+
+on:
+  push:
+    branches:
+      - 'review/2026-12-15-doomsday-editorial'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Verify website files
+        run: |
+          test -s docs/index.html
+          echo "HTML pages:"
+          find docs -type f -name '*.html' | wc -l
+          echo "Total website files:"
+          find docs -type f | wc -l
+
+      - name: Normalize legacy source markup
+        run: |
+          python3 scripts/clean_site.py
+          python3 scripts/audit_site.py
+          python3 -c "import json; s=json.load(open('audit-results/summary.json')); assert not s['issues_by_severity'].get('error',0), s; assert not s['issues_by_type'].get('legacy_spoiler_markup',0), s"
+
+      - name: Require normalized source in the triggering commit
+        run: |
+          git diff --exit-code -- docs
+
+      - name: Build ordered production CSS bundles
+        run: |
+          python3 scripts/test_css_bundles.py
+          python3 scripts/build_css_bundles.py
+
+      - name: Audit accessibility markup and prune unused page script
+        run: |
+          python3 scripts/test_accessible_markup.py
+          python3 scripts/optimize_accessible_markup.py
+
+      - name: Generate Comic Pop sharing previews
+        run: |
+          python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+          python3 scripts/build_social_previews.py
+
+      - name: Milestone 29 site-wide content and technical audit
+        run: python3 scripts/audit_site.py
+
+      - name: M39 search ranking and interactive data integrity
+        run: |
+          node scripts/test_search.cjs
+          python3 scripts/audit_interactive_data.py
+
+      - name: Verify private SEO analysis using synthetic fixtures
+        run: |
+          python3 scripts/test_search_console.py
+
+      - name: Local Chromium browser smoke audit
+        continue-on-error: true
+        run: |
+          python3 -m pip install --disable-pip-version-check playwright==1.56.0
+          python3 -m playwright install chromium
+          python3 scripts/browser_smoke.py
+
+      - name: Save audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-site-audit
+          path: audit-results/
+
+      - name: Summarize browser audit visibly
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path('audit-results/browser-smoke.json')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Browser quality report\n')
+              if not p.exists():
+                  f.write('Browser report unavailable; runtime checks not certified.\n')
+              else:
+                  r=json.loads(p.read_text()); failed=[x for x in r['interactions'] if not x['pass']]
+                  f.write(f"Desktop routes: {r['desktop_routes']} · Mobile routes: {r['mobile_samples']} · Route issues: {len(r['issues'])} · Failed interactions: {len(failed)}\n\n")
+                  for x in failed: f.write('- FAILED: '+x['test']+'\n')
+          PY
+
+      - name: Require passing browser quality report for review
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('audit-results/browser-smoke.json')
+          assert p.is_file(), 'Browser smoke report missing'
+          r=json.loads(p.read_text())
+          expected=len(list(Path('docs').rglob('*.html')))
+          assert r['desktop_routes']==expected and r['mobile_samples']==expected, 'Incomplete route coverage'
+          assert not r['issues'], r['issues'][:20]
+          failed=[x for x in r['interactions'] if not x['pass']]
+          assert r['interactions'] and not failed, failed
+          print('Browser release gate passed:', expected, 'routes,', len(r['interactions']), 'interaction checks')
+          PY
+
+      - name: Save validated review build
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-review-build
+          path: docs
+          retention-days: 7
