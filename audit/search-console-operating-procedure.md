@@ -21,3 +21,8 @@ Weekly check clicks, impressions, CTR, position and top changes; use finalized e
 - https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
 - https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data
 - https://developers.google.com/search/blog/2022/10/performance-data-deep-dive
+
+## Search visibility incident triage
+If a private export shows an abrupt, sustained ranking and impressions loss, pause broad expansion until diagnosis. Record the first affected date and equal-length before/after periods locally. Review Search Console Manual Actions, Security Issues, Page indexing, Crawl stats, property scope and URL Inspection (live and indexed); compare declared and Google-selected canonicals, HTTP/HTTPS redirects, robots and historical hosting/DNS changes. Compare against Google's Search Status Dashboard. Inspect actual priority pages and verify redirects from representative old URLs. Do not assume a penalty or migration fault from a chart alone. Maintain a private incident log and avoid mass URL/title changes until evidence supports them. See https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops and https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes.
+
+Zero-impression days may have blank position and CTR; treat these as undefined rather than inventing a ranking. A blank position with positive impressions remains invalid. Do not publish the user's private export or its figures in the repository.

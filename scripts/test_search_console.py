@@ -22,6 +22,15 @@ class TestSearchConsole(unittest.TestCase):
             out=root/'report.json'
             subprocess.run([sys.executable,'scripts/analyze_search_console.py',str(f),'--start','2026-11-01','--end','2026-11-28','--property','sc-domain:nexustimeline.com','--search-type','web','--out',str(out)],check=True)
             self.assertEqual(json.loads(out.read_text())['dimension_totals']['queries']['clicks'],2)
+    def test_zero_impression_day_blank_position(self):
+        with tempfile.TemporaryDirectory() as d:
+            f=Path(d)/'Chart.csv'
+            f.write_text('Date,Clicks,Impressions,CTR,Position\n2026-11-01,0,0,,\n2026-11-02,2,100,2%,7\n')
+            data,_,_=a.parse(f)
+            self.assertIsNone(data['dates'][('2026-11-01',)]['position'])
+            self.assertEqual(a.summarize(data['dates'])['position'],7)
+            f.write_text('Date,Clicks,Impressions,CTR,Position\n2026-11-02,2,100,2%,\n')
+            with self.assertRaises(ValueError):a.parse(f)
     def test_duplicate_rejected(self):
         with tempfile.TemporaryDirectory() as d:
             f=Path(d)/'Queries.csv';f.write_text('Query,Clicks,Impressions,Position\na,1,10,3\na,1,10,3\n')

@@ -68,7 +68,8 @@ def parse(path):
             if any(v is None or str(v).strip()=='' for v in raw):raise ValueError('Blank dimension in '+name)
             key=tuple(iso(v) if dim=='dates' else str(v).strip() for v in raw)
             if key in data:raise ValueError('Duplicate row key in '+name+': '+str(key))
-            c,i,pos=(number(vals.get(k)) for k in METRICS)
+            c,i=(number(vals.get(k)) for k in ('clicks','impressions'))
+            pos=number(vals.get('position')) if i or vals.get('position') not in (None,'') else 0
             if c!=int(c) or i!=int(i) or (i>0 and pos<1):raise ValueError('Invalid counts/position in '+name)
             if i==0 and c:raise ValueError('Clicks without impressions')
             data[key]={'clicks':int(c),'impressions':int(i),'position':pos if i else None,'ctr':c/i if i else None}
