@@ -225,6 +225,21 @@ with sync_playwright() as pw:
         assert page.evaluate("window.NEXUS_ROUTES['doomsday-disney'].length")==16
         assert page.locator('#n3-plan-list article').count()>0
     test('O2 Disney-based viewing route and source list',seo_disney_route)
+    def seo_contextual_links():
+        for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
+            go(source)
+            assert page.locator('main a[href="'+target+'"]').count()>=1,(source,target)
+        go('/')
+        assert page.locator('.comic-hero-art img').get_attribute('fetchpriority')=='high'
+        assert page.locator('img.n6-art[loading="lazy"]').count()==3
+        assert page.locator('script[src^="/assets/"]:not([defer])').count()==0
+        page.locator('[data-search-open]').click()
+        page.locator('.archive-search input').fill('wanda')
+        page.locator('.archive-search .search-results a').first.wait_for(timeout=10000)
+        assert page.locator('.archive-search .search-results a').first.get_attribute('href').endswith('/characters/scarlet-witch/')
+        page.keyboard.press('Escape')
+        page.locator('.archive-search').wait_for(state='hidden',timeout=5000)
+    test('O3 contextual links and homepage loading',seo_contextual_links)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

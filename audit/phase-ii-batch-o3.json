@@ -116,5 +116,10 @@
     "https://web.dev/learn/performance/optimize-resource-loading"
   ],
   "release_gate": "pending",
-  "expected_weak_inbound_after": "0 if all 17 additional source routes count; verify from next audit"
+  "expected_weak_inbound_after": "0 if all 17 additional source routes count; verify from next audit",
+  "browser_regression": {
+    "new_check": "17 contextual source-to-target anchors, homepage resource attributes, global search result and dismissal",
+    "status": "pending",
+    "implementation_commit": "682e03f05325708486760f176324f1ee10c83124"
+  }
 }
