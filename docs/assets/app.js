@@ -61,6 +61,7 @@ function nexusNavigationSection(path) {
  const key=p.split('/').filter(Boolean)[0]||'';
  const explained=new Set(['explained','infinity-stones','marvel-events','sacred-timeline-explained','road-to-doomsday','doctor-doom-explained','doomsday-character-guide','doomsday-post-credit-scenes','marvel-post-credit-scenes','multiverse-saga-post-credit-scenes','avengers-doomsday-guide','multiverse-earth-numbers']);
  if(!key)return '/';
+ if(key==='fan-theories')return '/fan-theories/';
  if(explained.has(key))return '/explained/';
  if(key==='my-nexus'||key==='marvel-wrapped')return '/my-nexus/';
  if(key==='watch-planner')return '/watch-planner/';
@@ -73,6 +74,7 @@ function nexusNavigationSection(path) {
 function nexusNavigation(){
  const section=nexusNavigationSection(location.pathname);
  const nav=document.querySelector('#main-tabs');
+ if(nav&&!nav.querySelector('a[href="/fan-theories/"]')){const a=document.createElement('a');a.href='/fan-theories/';a.textContent='Fan theories';nav.querySelector('a[href="/explained/"]')?.after(a);}
  if(nav)for(const a of nav.querySelectorAll('a[href]')){
    if(a.getAttribute('href')===section)a.setAttribute('aria-current','page');
    else a.removeAttribute('aria-current');
@@ -84,7 +86,7 @@ function nexusNavigation(){
      a.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2zm0 0v15"/></svg><span>Explained</span>';
      dock.querySelector('a[href="/release-calendar/"]')?.before(a);
    }
-   const mobile=section==='/watch-planner/'?'/mcu-watch-order/':section==='/updates/'?'/explore/':section;
+   const mobile=section==='/watch-planner/'?'/mcu-watch-order/':section==='/updates/'?'/explore/':section==='/fan-theories/'?'/explained/':section;
    for(const a of dock.querySelectorAll('a[href]')){
      if(a.getAttribute('href')===mobile)a.setAttribute('aria-current',section===mobile?'page':'location');
      else a.removeAttribute('aria-current');
