@@ -9,3 +9,7 @@ Incremental 12+13 release: 14 organization/institution dossiers, 18 event dossie
 ## Batch C — 14 December 2026
 
 24 new artifact dossiers, 14 new canonical character profiles, 5 upgraded artifact entries, dedicated artifact archive, individual stone links, source and search registration. Starter histories, not a complete appearance audit. Next: 16+17 technology and catalog coverage.
+
+## Batch D — 14 December 2026
+
+25 new science/ability dossiers; 132 catalog records structurally checked against 13 versioned registers. 79 have registered dossier links; 53 have none, 24 have 1–2. This is a measurable gap queue, not full claim-level content verification. Relationship seed contains typed editorial edges with register provenance. Next: M31+M32 multiverse map and relationship explorer; preserve uncertainty and continuity boundaries.
