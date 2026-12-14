@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - 'review/2026-12-15-doomsday-editorial'
+      - 'review/p5c-doomsday-readiness'
 
 permissions:
   contents: read
