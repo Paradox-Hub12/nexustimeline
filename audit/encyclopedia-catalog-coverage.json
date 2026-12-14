@@ -1,5 +1,5 @@
 {
-  "scope": "Initial seven batches and expanded eighth batch completed as starter dossiers; full catalog extraction and claim verification remain pending.",
+  "scope": "Nine starter batches complete; exhaustive catalog extraction and claim verification remain pending.",
   "date": "2026-12-14",
   "total": 132,
   "titles": [
@@ -961,6 +961,10 @@
     },
     {
       "batch": 8,
+      "entries": 24
+    },
+    {
+      "batch": 9,
       "entries": 24
     }
   ]

@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-14",
+  "scope": "Doomsday priority and vehicle expansion; not exhaustive",
+  "entries": [
+    {
+      "id": "helicarrier",
+      "name": "Helicarrier",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · S.H.I.E.L.D.",
+      "intro": "A flying aircraft carrier used as a mobile command centre.",
+      "screen_context": [
+        "movies/the-avengers/",
+        "movies/captain-america-the-winter-soldier/",
+        "movies/avengers-age-of-ultron/"
+      ],
+      "related": [
+        "shield",
+        "triskelion",
+        "project-insight"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "quinjet",
+      "name": "Quinjet",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · Earth",
+      "intro": "A family of advanced aircraft used by S.H.I.E.L.D. and Avengers teams.",
+      "screen_context": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/thor-ragnarok/"
+      ],
+      "related": [
+        "avengers",
+        "shield"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · Guardians",
+      "intro": "Peter Quill’s original principal spacecraft in the Guardians films.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/guardians-of-the-galaxy-vol-2/"
+      ],
+      "related": [
+        "guardians-of-the-galaxy",
+        "benatar"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "benatar",
+      "name": "Benatar",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · Guardians",
+      "intro": "A later Guardians spacecraft used during the Infinity Saga.",
+      "screen_context": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "milano",
+        "bowie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "bowie",
+      "name": "Bowie",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · Guardians Vol. 3",
+      "intro": "A large spacecraft used by the Guardians in their later adventures.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy-vol-3/",
+        "shows/the-guardians-of-the-galaxy-holiday-special/"
+      ],
+      "related": [
+        "benatar",
+        "guardians-of-the-galaxy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "excelsior",
+      "name": "Excelsior",
+      "category": "Vehicles & spacecraft",
+      "continuity": "First Steps · Earth-828",
+      "intro": "The Fantastic Four’s spacecraft, used for their cosmic expedition in First Steps.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "fantasticar",
+        "world-ship",
+        "herbie"
+      ],
+      "source": "https://zafron.com/case-fantastic-four.html",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "world-ship",
+      "name": "Galactus’ World Ship",
+      "category": "Vehicles & spacecraft",
+      "continuity": "First Steps · Earth-828",
+      "intro": "The vast vessel associated with Galactus in First Steps.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "excelsior",
+        "fantastic-four"
+      ],
+      "source": "https://zafron.com/case-fantastic-four.html",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "herbie",
+      "name": "H.E.R.B.I.E.",
+      "category": "Technology",
+      "continuity": "First Steps · Earth-828",
+      "intro": "The Fantastic Four’s robotic companion, part of their home and scientific environment.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "baxter-building",
+        "fantasticar",
+        "artificial-intelligence"
+      ],
+      "source": "https://press.disney.co.uk/news/the-fantastic-four-first-steps-final-trailer-and-new-poster-available-now",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "latveria",
+      "name": "Latveria",
+      "category": "Locations",
+      "continuity": "Comics · Doomsday promotion",
+      "intro": "The fictional nation traditionally associated with Victor von Doom.",
+      "screen_context": [
+        "movies/avengers-doomsday/"
+      ],
+      "related": [
+        "castle-doom",
+        "latverian-witches"
+      ],
+      "source": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "latverian-witches",
+      "name": "Latverian Witches",
+      "category": "Organisations",
+      "continuity": "Doomsday · official promotional evidence",
+      "intro": "A group identified by name in Disney’s official Doomsday film imagery.",
+      "screen_context": [
+        "movies/avengers-doomsday/"
+      ],
+      "related": [
+        "latveria",
+        "castle-doom"
+      ],
+      "source": "https://movies.disney.com/avengers-doomsday",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "franklin-richards",
+      "name": "Franklin Richards",
+      "category": "Characters & variants",
+      "continuity": "First Steps · Earth-828",
+      "intro": "Reed Richards and Sue Storm’s son, whose potential attracts Galactus.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/",
+        "movies/avengers-doomsday/"
+      ],
+      "related": [
+        "fantastic-four",
+        "excelsior",
+        "power-cosmic"
+      ],
+      "source": "https://ew.com/the-fantastic-four-first-steps-ending-explained-11777746",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "power-cosmic",
+      "name": "Power Cosmic",
+      "category": "Cosmic concepts",
+      "continuity": "First Steps · cosmic",
+      "intro": "A term associated with Franklin’s extraordinary potential and Galactus’s cosmic power.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "franklin-richards",
+        "world-ship"
+      ],
+      "source": "https://ew.com/the-fantastic-four-first-steps-ending-explained-11777746",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "project-insight",
+      "name": "Project Insight",
+      "category": "Technology",
+      "continuity": "MCU · The Winter Soldier",
+      "intro": "A surveillance and preemptive targeting programme tied to HYDRA’s infiltration of S.H.I.E.L.D.",
+      "screen_context": [
+        "movies/captain-america-the-winter-soldier/"
+      ],
+      "related": [
+        "helicarrier",
+        "hydra",
+        "triskelion"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "bifrost",
+      "name": "Bifrost",
+      "category": "Technology",
+      "continuity": "MCU · Asgard",
+      "intro": "The means by which Asgardians travel between realms.",
+      "screen_context": [
+        "movies/thor/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "asgardians",
+        "stormbreaker"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "tesseract",
+      "name": "Tesseract",
+      "category": "Artifacts",
+      "continuity": "MCU · Infinity Saga",
+      "intro": "The cube containing the Space Stone, distinct from the comics Cosmic Cube.",
+      "screen_context": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/the-avengers/",
+        "movies/avengers-infinity-war/",
+        "shows/loki-season-1/"
+      ],
+      "related": [
+        "infinity-gauntlet",
+        "nexus-events"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "casket-of-ancient-winters",
+      "name": "Casket of Ancient Winters",
+      "category": "Artifacts",
+      "continuity": "MCU · Jotunheim",
+      "intro": "A Frost Giant relic held in Odin’s vault.",
+      "screen_context": [
+        "movies/thor/",
+        "movies/thor-ragnarok/"
+      ],
+      "related": [
+        "frost-giants",
+        "asgardians"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "necrosword",
+      "name": "Necrosword",
+      "category": "Artifacts",
+      "continuity": "MCU · Thor: Love and Thunder",
+      "intro": "The supernatural sword wielded by Gorr.",
+      "screen_context": [
+        "movies/thor-love-and-thunder/"
+      ],
+      "related": [
+        "mjolnir",
+        "eternity"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "saber",
+      "name": "S.A.B.E.R.",
+      "category": "Organisations",
+      "continuity": "MCU · Earth orbit",
+      "intro": "The space-based operation led by Nick Fury in The Marvels.",
+      "screen_context": [
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "sword",
+        "jump-points"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Marvels",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "quantum-bands",
+      "name": "Quantum Bands",
+      "category": "Artifacts",
+      "continuity": "MCU · The Marvels",
+      "intro": "A pair of ancient bangles associated with the jump-point network.",
+      "screen_context": [
+        "shows/ms-marvel/",
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "jump-points",
+        "saber"
+      ],
+      "source": "https://comicbook.com/movies/news/the-marvels-mcu-ms-marvel-bangle-quantum-band-answers/",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "jump-points",
+      "name": "Jump points",
+      "category": "Technology",
+      "continuity": "MCU · cosmic travel",
+      "intro": "A network of passages used for rapid travel across space.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "quantum-bands",
+        "saber"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Marvels",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "universal-weapon",
+      "name": "Kree Universal Weapon",
+      "category": "Artifacts",
+      "continuity": "MCU · Kree",
+      "intro": "A powerful hammer-like artifact associated with Kree figures including Ronan and Dar-Benn.",
+      "screen_context": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "kree",
+        "quantum-bands"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Marvels",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "sanctuary-ii",
+      "name": "Sanctuary II",
+      "category": "Vehicles & spacecraft",
+      "continuity": "MCU · Infinity Saga",
+      "intro": "Thanos’s enormous flagship.",
+      "screen_context": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "black-order",
+        "infinity-gauntlet"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "blackbird",
+      "name": "Blackbird / X-Jet",
+      "category": "Vehicles & spacecraft",
+      "continuity": "Fox X-Men · distinct continuities",
+      "intro": "The aircraft associated with the X-Men’s missions.",
+      "screen_context": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/"
+      ],
+      "related": [
+        "xaviers-school",
+        "x-men"
+      ],
+      "source": "https://en.wikipedia.org/wiki/X-Men_in_film",
+      "verification": "starter dossier; full claim-level audit pending"
+    },
+    {
+      "id": "yancy-street",
+      "name": "Yancy Street",
+      "category": "Locations",
+      "continuity": "First Steps · Earth-828",
+      "intro": "A neighborhood associated with Ben Grimm and the film’s retro-futuristic New York.",
+      "screen_context": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "baxter-building",
+        "fantastic-four"
+      ],
+      "source": "https://zafron.com/case-fantastic-four.html",
+      "verification": "starter dossier; full claim-level audit pending"
+    }
+  ]
+}
