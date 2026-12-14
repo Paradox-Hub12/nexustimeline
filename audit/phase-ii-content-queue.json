@@ -1,0 +1,909 @@
+{
+  "date": "2026-12-14",
+  "base": "1d79a6158578e494ae81b98f2dcef8f991dd7ae7",
+  "baseline": {
+    "total": 132,
+    "withRegisteredDossiers": 79,
+    "zero": 53,
+    "thin": 24,
+    "links": 442,
+    "unresolved": 0
+  },
+  "scope": "All 77 zero/thin structural register records. Synopsis improvements are tracked separately from registered dossier coverage; no metric inflated. Announcement-only lane is for upcoming title checks, subject to release verification.",
+  "queue": [
+    {
+      "path": "movies/avengers-secret-wars/",
+      "title": "Avengers: Secret Wars",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "announcement_only"
+    },
+    {
+      "path": "movies/blade-ii/",
+      "title": "Blade II",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/blade-trinity/",
+      "title": "Blade: Trinity",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/blade/",
+      "title": "Blade",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/captain-america/",
+      "title": "Captain America",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/daredevil/",
+      "title": "Daredevil",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/elektra/",
+      "title": "Elektra",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/fantastic-four-2005/",
+      "title": "Fantastic Four",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/fantastic-four-2015/",
+      "title": "Fantastic Four",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/fantastic-four-rise-of-the-silver-surfer/",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/ghost-rider-spirit-of-vengeance/",
+      "title": "Ghost Rider: Spirit of Vengeance",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/ghost-rider/",
+      "title": "Ghost Rider",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/howard-the-duck/",
+      "title": "Howard the Duck",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/hulk/",
+      "title": "Hulk",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/kraven-the-hunter/",
+      "title": "Kraven the Hunter",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/madame-web/",
+      "title": "Madame Web",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/man-thing/",
+      "title": "Man-Thing",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/morbius/",
+      "title": "Morbius",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/punisher-war-zone/",
+      "title": "Punisher: War Zone",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/spider-man-2/",
+      "title": "Spider-Man 2",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/spider-man-3/",
+      "title": "Spider-Man 3",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/spider-man-beyond-the-spider-verse/",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "announcement_only"
+    },
+    {
+      "path": "movies/spider-man-into-the-spider-verse/",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/the-fantastic-four/",
+      "title": "The Fantastic Four",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/the-new-mutants/",
+      "title": "The New Mutants",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/the-punisher-1989/",
+      "title": "The Punisher",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/the-punisher-2004/",
+      "title": "The Punisher",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "movies/the-wolverine/",
+      "title": "The Wolverine",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/daredevil-born-again-season-2/",
+      "title": "Daredevil: Born Again (Season 2)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/daredevil-born-again/",
+      "title": "Daredevil: Born Again",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/helstrom/",
+      "title": "Helstrom",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/i-am-groot-season-1/",
+      "title": "I Am Groot (Season 1)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/i-am-groot-season-2/",
+      "title": "I Am Groot (Season 2)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/inhumans/",
+      "title": "Inhumans",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/ironheart/",
+      "title": "Ironheart",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/jessica-jones/",
+      "title": "Jessica Jones",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/legion/",
+      "title": "Legion",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/luke-cage/",
+      "title": "Luke Cage",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/marvel-zombies/",
+      "title": "Marvel Zombies",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/runaways/",
+      "title": "Runaways",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/spider-man-the-animated-series/",
+      "title": "Spider-Man: The Animated Series",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/spider-man/",
+      "title": "Spider-Man",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/the-gifted/",
+      "title": "The Gifted",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/the-punisher-one-last-kill/",
+      "title": "The Punisher: One Last Kill",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/the-punisher/",
+      "title": "The Punisher",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "street_and_legacy"
+    },
+    {
+      "path": "shows/what-if-season-1/",
+      "title": "What If...? (Season 1)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/what-if-season-2/",
+      "title": "What If...? (Season 2)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/what-if-season-3/",
+      "title": "What If...? (Season 3)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/wonder-man/",
+      "title": "Wonder Man",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/x-men-97-season-2/",
+      "title": "X-Men '97 (Season 2)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/x-men-the-animated-series/",
+      "title": "X-Men: The Animated Series",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/your-friendly-neighborhood-spider-man-season-2/",
+      "title": "Your Friendly Neighborhood Spider-Man (Season 2)",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/your-friendly-neighborhood-spider-man/",
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "priority": "normal",
+      "registered_dossier_count": 0,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/deadpool-2/",
+      "title": "Deadpool 2",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/deadpool/",
+      "title": "Deadpool",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/logan/",
+      "title": "Logan",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/spider-man/",
+      "title": "Spider-Man",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/the-amazing-spider-man-2/",
+      "title": "The Amazing Spider-Man 2",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/the-amazing-spider-man/",
+      "title": "The Amazing Spider-Man",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "synopsis_context_added; dossier extraction pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/the-incredible-hulk/",
+      "title": "The Incredible Hulk",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/venom-let-there-be-carnage/",
+      "title": "Venom: Let There Be Carnage",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/venom/",
+      "title": "Venom",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/agent-carter/",
+      "title": "Agent Carter",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/cloak-and-dagger/",
+      "title": "Cloak & Dagger",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/eyes-of-wakanda/",
+      "title": "Eyes of Wakanda",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/secret-invasion/",
+      "title": "Secret Invasion",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/the-guardians-of-the-galaxy-holiday-special/",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/visionquest/",
+      "title": "VisionQuest",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/werewolf-by-night/",
+      "title": "Werewolf by Night",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/x-men-97/",
+      "title": "X-Men '97",
+      "priority": "normal",
+      "registered_dossier_count": 1,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/black-widow/",
+      "title": "Black Widow",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/spider-man-across-the-spider-verse/",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "movies/thor-the-dark-world/",
+      "title": "Thor: The Dark World",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "movies/x-men-origins-wolverine/",
+      "title": "X-Men Origins: Wolverine",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "cross_universe"
+    },
+    {
+      "path": "shows/agatha-all-along/",
+      "title": "Agatha All Along",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/echo/",
+      "title": "Echo",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    },
+    {
+      "path": "shows/she-hulk-attorney-at-law/",
+      "title": "She-Hulk: Attorney at Law",
+      "priority": "normal",
+      "registered_dossier_count": 2,
+      "next_action": "Review released title or official synopsis, identify missing entities, confirm existing aliases and continuity; upcoming titles: verify announcements only.",
+      "stage": "pending",
+      "priority_lane": "remaining"
+    }
+  ],
+  "upgrades": [
+    {
+      "path": "movies/blade/",
+      "name": "Blade (1998)",
+      "continuity": "Blade trilogy",
+      "related_titles": [
+        "movies/blade-ii/",
+        "movies/blade-trinity/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "comparison_entities": [
+        "characters/blade/"
+      ],
+      "sources": [
+        "https://www.amctheatres.com/movies/blade-trilogy-collection-64865",
+        "https://en.wikipedia.org/wiki/Blade_%28franchise%29"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/blade-ii/",
+      "name": "Blade II (2002)",
+      "continuity": "Blade trilogy",
+      "related_titles": [
+        "movies/blade/",
+        "movies/blade-trinity/"
+      ],
+      "comparison_entities": [
+        "characters/blade/"
+      ],
+      "sources": [
+        "https://www.amctheatres.com/movies/blade-trilogy-collection-64865"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/blade-trinity/",
+      "name": "Blade: Trinity (2004)",
+      "continuity": "Blade trilogy",
+      "related_titles": [
+        "movies/blade/",
+        "movies/blade-ii/",
+        "movies/deadpool-and-wolverine/"
+      ],
+      "comparison_entities": [
+        "characters/blade/"
+      ],
+      "sources": [
+        "https://www.amctheatres.com/movies/blade-trilogy-collection-64865",
+        "https://www.rottentomatoes.com/m/blade_trinity"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/fantastic-four-2005/",
+      "name": "Fantastic Four (2005)",
+      "continuity": "Tim Story film continuity",
+      "related_titles": [
+        "movies/fantastic-four-rise-of-the-silver-surfer/",
+        "movies/fantastic-four-2015/",
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "comparison_entities": [
+        "characters/mister-fantastic/",
+        "characters/invisible-woman/",
+        "characters/human-torch/",
+        "characters/the-thing/",
+        "characters/doctor-doom/"
+      ],
+      "sources": [
+        "https://www.rottentomatoes.com/m/fantastic_four",
+        "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/fantastic-four-rise-of-the-silver-surfer/",
+      "name": "Fantastic Four: Rise of the Silver Surfer (2007)",
+      "continuity": "Tim Story film continuity",
+      "related_titles": [
+        "movies/fantastic-four-2005/",
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "comparison_entities": [
+        "encyclopedia/fantastic-four/",
+        "characters/mister-fantastic/",
+        "characters/silver-surfer/"
+      ],
+      "sources": [
+        "https://family.20thcenturystudios.com/movies/fantastic-four-rise-of-the-silver-surfer",
+        "https://www.rottentomatoes.com/m/fantastic_four_rise_of_the_silver_surfer"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/fantastic-four-2015/",
+      "name": "Fantastic Four (2015)",
+      "continuity": "Separate 2015 reboot",
+      "related_titles": [
+        "movies/fantastic-four-2005/",
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "comparison_entities": [
+        "encyclopedia/fantastic-four/",
+        "characters/mister-fantastic/",
+        "characters/doctor-doom/"
+      ],
+      "sources": [
+        "https://family.20thcenturystudios.com/movies/fantastic-four"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/spider-man/",
+      "name": "Spider-Man (2002)",
+      "continuity": "Raimi Spider-Man trilogy",
+      "related_titles": [
+        "movies/spider-man-2/",
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "comparison_entities": [
+        "characters/spider-man-tobey-maguire/",
+        "characters/green-goblin/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/spider-man-2/",
+      "name": "Spider-Man 2 (2004)",
+      "continuity": "Raimi Spider-Man trilogy",
+      "related_titles": [
+        "movies/spider-man/",
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "comparison_entities": [
+        "characters/spider-man-tobey-maguire/",
+        "characters/doctor-octopus/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman2",
+        "https://catalog.afi.com/Film/54372-SPIDER-MAN-2"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/spider-man-3/",
+      "name": "Spider-Man 3 (2007)",
+      "continuity": "Raimi Spider-Man trilogy",
+      "related_titles": [
+        "movies/spider-man-2/",
+        "movies/spider-man-no-way-home/",
+        "movies/venom/"
+      ],
+      "comparison_entities": [
+        "characters/spider-man-tobey-maguire/",
+        "characters/venom/",
+        "encyclopedia/symbiotes/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/spiderman3"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/the-amazing-spider-man/",
+      "name": "The Amazing Spider-Man (2012)",
+      "continuity": "Webb Spider-Man films",
+      "related_titles": [
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "comparison_entities": [
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/theamazingspiderman"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    },
+    {
+      "path": "movies/the-amazing-spider-man-2/",
+      "name": "The Amazing Spider-Man 2 (2014)",
+      "continuity": "Webb Spider-Man films",
+      "related_titles": [
+        "movies/the-amazing-spider-man/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "comparison_entities": [
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        "https://www.sonypictures.com/movies/theamazingspiderman2"
+      ],
+      "review": "Synopsis-level source review and original editorial context; no exhaustive appearance claims"
+    }
+  ]
+}

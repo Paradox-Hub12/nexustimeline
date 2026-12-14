@@ -33,3 +33,7 @@ M37+M38: dedicated side-by-side comparison of eight screen settings, six identit
 ## Batch I — 14 December 2026
 
 M39 intelligent search and technical QA: shared alias-aware ranking, bounded spelling fallback, facets, full search page, structural data checks, browser diagnostics and audit summary. Baseline G browser report: 586 desktop and mobile routes, no route issues, 11/13 interaction checks passed. Two failed tests still need rerun and root-cause verification. Future: factual/source audit and coverage expansion; performance and design refinements based on measurements.
+
+## Phase II / Batch J — 14 December 2026
+
+Quality gate, CSS-independent interaction assertions, and first content-depth pass on 11 existing legacy films. New Phase II queue and growth plan distinguish synopsis improvements from structural dossier coverage. Next: verify browser gate and deepen underrepresented title/entity coverage.

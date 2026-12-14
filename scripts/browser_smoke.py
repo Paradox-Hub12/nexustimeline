@@ -90,7 +90,7 @@ with sync_playwright() as pw:
         assert page.locator('#nx-back').is_enabled(), 'Back should be enabled after neighbor selection'
         page.locator('#nx-back').click()
         page.locator('#nx-focus[data-nx-selected="encyclopedia/cerebro/"]').wait_for(timeout=10000)
-        assert page.locator('#nx-focus h2').inner_text()=='Cerebro', 'Back should restore Cerebro'
+        assert page.locator('#nx-focus h2').text_content().strip()=='Cerebro', 'Back should restore Cerebro'
         page.locator('#nx-edge-kind').select_option('screen_context')
         assert page.locator('#nx-neighbors article').count()>0
         page.screenshot(path=str(OUT/'relationship-explorer-desktop.png'))
@@ -115,7 +115,8 @@ with sync_playwright() as pw:
         page.locator('#nj-search').fill('Spider-Man')
         page.locator('#nj-search').fill('Peter Parker')
         page.locator('#nj-primary').select_option('characters/spider-man/')
-        assert 'Tom Holland' in page.locator('.nj-panel h2').first.inner_text(), 'Search should select Tom Holland profile'
+        assert page.locator('.nj-panel[data-entry="characters/spider-man/"]').count()==1, 'Selected MCU Spider-Man dossier'
+        assert 'Tom Holland' in page.locator('.nj-panel h2').first.text_content(), 'Search should select Tom Holland profile'
         assert page.locator('#nj-watch article').count()>0
     test('M33/M34 comparison, tracks, selection and viewing links',nexus_journeys)
 
@@ -167,7 +168,7 @@ with sync_playwright() as pw:
         assert page.locator('.n39-page .search-results a').first.get_attribute('href').endswith('/characters/scarlet-witch/'), 'Wanda alias rank'
         page.locator('.n39-page input').fill('Cerebo')
         page.locator('.n39-page select').select_option('Encyclopedia')
-        assert 'approximate' in page.locator('.n39-page .search-status').inner_text(), 'Typo fallback label'
+        assert 'approximate' in page.locator('.n39-page .search-status').text_content().lower(), 'Typo fallback label'
         assert page.locator('.n39-page .search-results a').first.get_attribute('href').endswith('/encyclopedia/cerebro/'), 'Cerebro typo rank'
         page.locator('[data-search-open]').click()
         page.locator('.archive-search input').fill('tva')

@@ -98,6 +98,22 @@ jobs:
                   for x in failed: f.write('- FAILED: '+x['test']+'\n')
           PY
 
+      - name: Require passing browser quality report before deployment
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('audit-results/browser-smoke.json')
+          assert p.is_file(), 'Browser smoke report missing'
+          r=json.loads(p.read_text())
+          expected=len(list(Path('docs').rglob('*.html')))
+          assert r['desktop_routes']==expected and r['mobile_samples']==expected, 'Incomplete route coverage'
+          assert not r['issues'], r['issues'][:20]
+          failed=[x for x in r['interactions'] if not x['pass']]
+          assert r['interactions'] and not failed, failed
+          print('Browser release gate passed:', expected, 'routes,', len(r['interactions']), 'interaction checks')
+          PY
+
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
