@@ -1,0 +1,2588 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "scope": "Derived from existing Atlas, event and journey registers. Related settings and thematic chains do not assert that all events occurred at those places or every entity appeared. No future plot or exact fictional coordinates inferred.",
+  "events": [
+    {
+      "id": "encyclopedia/battle-of-new-york/",
+      "name": "Battle of New York",
+      "period": "2012",
+      "summary": "The first Avengers team unites against Loki and the Chitauri in Manhattan.",
+      "outcome": "The invasion is repelled and the Avengers emerge as a team; recovered alien technology becomes a later story thread.",
+      "era": "infinity",
+      "order": 0,
+      "screen": [
+        "movies/the-avengers/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/avengers/",
+        "encyclopedia/chitauri/",
+        "encyclopedia/tesseract/",
+        "encyclopedia/damage-control/",
+        "places/new-york-city/"
+      ],
+      "places": [
+        "places/new-york-city/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/",
+        "characters/loki/"
+      ],
+      "objects": [
+        "encyclopedia/tesseract/",
+        "encyclopedia/lokis-scepter/"
+      ],
+      "sources": [
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/fall-of-shield/",
+      "name": "Fall of S.H.I.E.L.D.",
+      "period": "2014",
+      "summary": "The exposure of HYDRA’s infiltration destroys the original agency’s public operating structure.",
+      "outcome": "The original agency's established structure collapses after HYDRA's infiltration is exposed.",
+      "era": "infinity",
+      "order": 1,
+      "screen": [
+        "movies/captain-america-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/shield/",
+        "encyclopedia/hydra/",
+        "encyclopedia/project-insight/",
+        "encyclopedia/triskelion/"
+      ],
+      "places": [
+        "encyclopedia/triskelion/"
+      ],
+      "people": [
+        "characters/captain-america-steve-rogers/",
+        "characters/winter-soldier/",
+        "characters/black-widow/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/",
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe"
+      ]
+    },
+    {
+      "id": "encyclopedia/battle-of-sokovia/",
+      "name": "Battle of Sokovia",
+      "period": "2015",
+      "summary": "The Avengers confront Ultron’s plan in the fictional nation of Sokovia.",
+      "outcome": "Ultron's defeat does not erase the destruction; public accountability becomes a central issue.",
+      "era": "infinity",
+      "order": 2,
+      "screen": [
+        "movies/avengers-age-of-ultron/",
+        "movies/captain-america-civil-war/"
+      ],
+      "related": [
+        "places/sokovia/",
+        "encyclopedia/avengers/",
+        "encyclopedia/sokovia-accords/"
+      ],
+      "places": [
+        "places/sokovia/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/scarlet-witch/",
+        "characters/vision/"
+      ],
+      "objects": [
+        "encyclopedia/mind-stone/"
+      ],
+      "sources": [
+        "https://www.disney.co.uk/movies/avengers-infinity-war/marvel-cinematic-universe",
+        "https://d23.com/a-to-z/captain-america-civil-war-film/"
+      ]
+    },
+    {
+      "id": "encyclopedia/sokovia-accords/",
+      "name": "Sokovia Accords",
+      "period": "2016",
+      "summary": "An international oversight framework proposed following superhero-related destruction.",
+      "outcome": "The oversight agreement divides the Avengers over the conditions under which they should act.",
+      "era": "infinity",
+      "order": 3,
+      "screen": [
+        "movies/captain-america-civil-war/",
+        "shows/she-hulk-attorney-at-law/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/avengers-civil-war/",
+        "encyclopedia/avengers/"
+      ],
+      "places": [
+        "places/sokovia/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/avengers-civil-war/",
+      "name": "Avengers Civil War",
+      "period": "2016",
+      "summary": "The fracture of the Avengers over oversight, loyalty and Bucky Barnes.",
+      "outcome": "The team fractures, and Steve and Tony's relationship remains damaged until later events.",
+      "era": "infinity",
+      "order": 4,
+      "screen": [
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers/",
+        "encyclopedia/battle-of-sokovia/"
+      ],
+      "places": [
+        "places/the-raft/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/",
+        "characters/winter-soldier/",
+        "characters/spider-man/"
+      ],
+      "objects": [
+        "encyclopedia/captain-america-shield/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/captain-america-civil-war-film/",
+        "https://movies.disney.com/avengers-infinity-war"
+      ]
+    },
+    {
+      "id": "encyclopedia/wakandan-succession-crisis/",
+      "name": "Wakandan succession crisis",
+      "period": "2016 · after Civil War",
+      "summary": "The struggle over Wakanda’s throne and its relationship with the outside world.",
+      "outcome": "T’Challa regains the throne and begins a shift toward engagement with the outside world.",
+      "era": "infinity",
+      "order": 5,
+      "screen": [
+        "movies/black-panther/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/jabari/",
+        "encyclopedia/dora-milaje/",
+        "encyclopedia/vibranium/"
+      ],
+      "places": [
+        "places/wakanda/"
+      ],
+      "people": [
+        "characters/black-panther-tchalla/",
+        "characters/shuri/"
+      ],
+      "objects": [
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/black-panther-suit/"
+      ],
+      "sources": [
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/ragnarok/",
+      "name": "Ragnarok and the fall of Asgard",
+      "period": "2017 · approximate",
+      "summary": "The destruction of Asgard as a physical homeland during Thor’s conflict with Hela.",
+      "outcome": "Asgard is destroyed as a physical homeland, but surviving Asgardians continue their community elsewhere.",
+      "era": "infinity",
+      "order": 6,
+      "screen": [
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "places/asgard/",
+        "places/new-asgard/",
+        "encyclopedia/asgardians/",
+        "encyclopedia/bifrost/"
+      ],
+      "places": [
+        "places/asgard/",
+        "places/new-asgard/"
+      ],
+      "people": [
+        "characters/thor/",
+        "characters/loki/"
+      ],
+      "objects": [
+        "encyclopedia/mjolnir/",
+        "encyclopedia/eternal-flame/"
+      ],
+      "sources": [
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/battle-of-wakanda/",
+      "name": "Battle of Wakanda",
+      "period": "2018",
+      "summary": "A major Infinity War confrontation over Vision and the Mind Stone.",
+      "outcome": "The defenders cannot prevent Thanos from completing the original Infinity Stone set.",
+      "era": "infinity",
+      "order": 7,
+      "screen": [
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/black-order/",
+        "encyclopedia/avengers/",
+        "encyclopedia/the-snap/"
+      ],
+      "places": [
+        "places/wakanda/"
+      ],
+      "people": [
+        "characters/vision/",
+        "characters/scarlet-witch/",
+        "characters/thor/",
+        "characters/shuri/"
+      ],
+      "objects": [
+        "encyclopedia/mind-stone/",
+        "encyclopedia/stormbreaker/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "sources": [
+        "https://movies.disney.com/avengers-infinity-war",
+        "https://time.com/6230772/black-panther-wakanda-forever-explained/"
+      ]
+    },
+    {
+      "id": "encyclopedia/the-snap/",
+      "name": "The Snap",
+      "period": "2018",
+      "summary": "Thanos uses the completed Infinity Gauntlet to erase half of life across the universe.",
+      "outcome": "The disappearance of half of life produces the five-year crisis explored in Endgame and later stories.",
+      "era": "infinity",
+      "order": 8,
+      "screen": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/blip/",
+        "encyclopedia/time-heist/"
+      ],
+      "places": [
+        "places/wakanda/"
+      ],
+      "people": [
+        "characters/thor/",
+        "characters/iron-man/",
+        "characters/scarlet-witch/"
+      ],
+      "objects": [
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "sources": [
+        "https://movies.disney.com/avengers-infinity-war",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/blip/",
+      "name": "The Blip and restoration",
+      "period": "2018–2023 · restoration in 2023",
+      "summary": "The disruption caused by the Snap and the later return of its victims.",
+      "outcome": "Restoration brings people back, but displacement and changed relationships remain.",
+      "era": "infinity",
+      "order": 9,
+      "screen": [
+        "movies/avengers-endgame/",
+        "movies/spider-man-far-from-home/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "related": [
+        "encyclopedia/the-snap/",
+        "encyclopedia/global-repatriation-council/",
+        "encyclopedia/flag-smashers/"
+      ],
+      "places": [],
+      "people": [
+        "characters/spider-man/",
+        "characters/captain-america-sam-wilson/",
+        "characters/black-widow/"
+      ],
+      "objects": [
+        "encyclopedia/nano-gauntlet/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/",
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/"
+      ]
+    },
+    {
+      "id": "encyclopedia/time-heist/",
+      "name": "Time Heist",
+      "period": "2023 · visits earlier years",
+      "summary": "The Avengers’ attempt to recover Infinity Stones from earlier points in history.",
+      "outcome": "The Avengers recover earlier versions of the stones; a Loki variant's escape connects to the TVA story.",
+      "era": "infinity",
+      "order": 10,
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/loki-season-1/"
+      ],
+      "related": [
+        "encyclopedia/quantum-technology/",
+        "encyclopedia/pym-particles/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/blip/",
+        "encyclopedia/time-variance-authority/"
+      ],
+      "places": [
+        "places/quantum-realm/",
+        "places/avengers-compound/",
+        "places/tva/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/",
+        "characters/loki/",
+        "characters/black-widow/"
+      ],
+      "objects": [
+        "encyclopedia/space-stone/",
+        "encyclopedia/time-stone/",
+        "encyclopedia/soul-stone/",
+        "encyclopedia/mjolnir/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/battle-of-earth/",
+      "name": "Battle of Earth",
+      "period": "2023",
+      "summary": "The final Endgame confrontation with an alternate Thanos and his forces.",
+      "outcome": "The alternate Thanos is defeated; Tony dies and the original Avengers era closes.",
+      "era": "infinity",
+      "order": 11,
+      "screen": [
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/time-heist/",
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/avengers/",
+        "places/avengers-compound/"
+      ],
+      "places": [
+        "places/avengers-compound/"
+      ],
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/",
+        "characters/thor/"
+      ],
+      "objects": [
+        "encyclopedia/nano-gauntlet/",
+        "encyclopedia/mjolnir/"
+      ],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.thewrap.com/marvel-movies-mcu-summary-timeline-recap/"
+      ]
+    },
+    {
+      "id": "encyclopedia/ronin-period/",
+      "name": "Clint Barton’s Ronin period",
+      "period": "2018–2023 · approximate",
+      "summary": "Clint Barton adopts the Ronin identity during the years after the Snap.",
+      "outcome": "Clint's actions during the five-year crisis have consequences explored in Hawkeye.",
+      "era": "infinity",
+      "order": 12,
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/hawkeye/"
+      ],
+      "related": [
+        "encyclopedia/blip/",
+        "encyclopedia/tracksuit-mafia/",
+        "encyclopedia/kingpin-network/"
+      ],
+      "places": [
+        "places/new-york-city/"
+      ],
+      "people": [
+        "characters/black-widow/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://www.gamesradar.com/hawkeye-ending-explained-episode-6-kingpin-dead/"
+      ]
+    },
+    {
+      "id": "encyclopedia/westview-hex/",
+      "name": "Westview Hex",
+      "period": "After Endgame",
+      "summary": "Wanda Maximoff creates a reality-altering enclosure around Westview.",
+      "outcome": "Wanda releases the town; the magical and personal consequences continue in later stories.",
+      "era": "postblip",
+      "order": 13,
+      "screen": [
+        "shows/wandavision/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "related": [
+        "places/westview/",
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/witchcraft-runes/",
+        "encyclopedia/darkhold/"
+      ],
+      "places": [
+        "places/westview/"
+      ],
+      "people": [
+        "characters/scarlet-witch/",
+        "characters/vision/"
+      ],
+      "objects": [
+        "encyclopedia/darkhold/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WandaVision"
+      ]
+    },
+    {
+      "id": "encyclopedia/sam-wilson-captain-america/",
+      "name": "Sam Wilson becomes Captain America",
+      "period": "Post-Blip era",
+      "summary": "The transfer of the Captain America mantle from Steve Rogers to Sam Wilson.",
+      "outcome": "Sam accepts the mantle and challenges the treatment of displaced people.",
+      "era": "postblip",
+      "order": 14,
+      "screen": [
+        "movies/avengers-endgame/",
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/captain-america-brave-new-world/"
+      ],
+      "related": [
+        "encyclopedia/captain-america-shield/",
+        "encyclopedia/global-repatriation-council/",
+        "encyclopedia/flag-smashers/",
+        "encyclopedia/avengers/"
+      ],
+      "places": [],
+      "people": [
+        "characters/captain-america-sam-wilson/",
+        "characters/winter-soldier/"
+      ],
+      "objects": [
+        "encyclopedia/captain-america-shield/"
+      ],
+      "sources": [
+        "https://www.tvline.com/news/falcon-and-winter-soldier-recap-episode-6-finale-captain-america-power-broker-1234664522/",
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ]
+    },
+    {
+      "id": "encyclopedia/wakanda-talokan-conflict/",
+      "name": "Wakanda–Talokan conflict",
+      "period": "Post-Blip era · exact date not specified here",
+      "summary": "The confrontation between Wakanda and the underwater nation of Talokan.",
+      "outcome": "The two nations reach an agreement after a crisis involving vibranium and sovereignty.",
+      "era": "postblip",
+      "order": 15,
+      "screen": [
+        "movies/black-panther-wakanda-forever/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "places/talokan/",
+        "encyclopedia/vibranium/",
+        "encyclopedia/jabari/"
+      ],
+      "places": [
+        "places/wakanda/",
+        "places/talokan/"
+      ],
+      "people": [
+        "characters/shuri/"
+      ],
+      "objects": [
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/black-panther-suit/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever"
+      ]
+    },
+    {
+      "id": "encyclopedia/new-avengers-formation/",
+      "name": "Formation of the New Avengers",
+      "period": "Thunderbolts* · after the Blip",
+      "summary": "A group of former operatives becomes a publicly recognized superhero team.",
+      "outcome": "Valentina publicly introduces the New Avengers; their relationship to other Avengers efforts remains a separate question.",
+      "era": "postblip",
+      "order": 16,
+      "screen": [
+        "movies/thunderbolts/"
+      ],
+      "related": [
+        "encyclopedia/new-avengers/",
+        "encyclopedia/oxe-group/",
+        "encyclopedia/sentry-project/",
+        "encyclopedia/avengers-tower/",
+        "encyclopedia/fantastic-four/"
+      ],
+      "places": [
+        "encyclopedia/avengers-tower/"
+      ],
+      "people": [],
+      "objects": [],
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+        "https://en.wikipedia.org/wiki/Thunderbolts%2A"
+      ]
+    },
+    {
+      "id": "encyclopedia/galactus-crisis-earth-828/",
+      "name": "Galactus crisis on Earth-828",
+      "period": "Earth-828 · First Steps",
+      "summary": "The Fantastic Four defend their world against the cosmic threat of Galactus.",
+      "outcome": "The family resolves the immediate threat to its world; subsequent crossover consequences are not assumed.",
+      "era": "earth828",
+      "order": 17,
+      "screen": [
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "related": [
+        "encyclopedia/fantastic-four/",
+        "encyclopedia/franklin-richards/",
+        "encyclopedia/future-foundation/",
+        "encyclopedia/world-ship/",
+        "encyclopedia/baxter-building/"
+      ],
+      "places": [
+        "encyclopedia/baxter-building/"
+      ],
+      "people": [
+        "characters/mister-fantastic/",
+        "characters/invisible-woman/"
+      ],
+      "objects": [],
+      "sources": [
+        "https://movies.disney.com/the-fantastic-four-first-steps",
+        "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "places/asgard/",
+      "name": "Asgard",
+      "category": "realms",
+      "type": "Realm · throne world",
+      "summary": "At the top of Yggdrasil, the World Tree. A floating continent connected to the other realms by the Bifrost.",
+      "scope": "mcu",
+      "inhabitants": "Asgardians",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/thor/",
+        "characters/loki/"
+      ],
+      "objects": [
+        "encyclopedia/mjolnir/",
+        "encyclopedia/gungnir/",
+        "encyclopedia/eternal-flame/"
+      ],
+      "events": [
+        "encyclopedia/ragnarok/"
+      ],
+      "related": [
+        "encyclopedia/eternal-flame/",
+        "encyclopedia/gungnir/",
+        "encyclopedia/ragnarok/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/valhalla/",
+      "name": "Valhalla",
+      "category": "beyond",
+      "type": "Afterlife",
+      "summary": "An Asgardian afterlife depicted in Thor: Love and Thunder; not presented here as one of the Nine Realms.",
+      "scope": "realm",
+      "inhabitants": "Fallen Asgardian warriors",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/divine-pantheons/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/vanaheim/",
+      "name": "Vanaheim",
+      "category": "realms",
+      "type": "Realm",
+      "summary": "One of the Nine Realms, reached by the Bifrost.",
+      "scope": "mcu",
+      "inhabitants": "Vanir, including Hogun of the Warriors Three",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/alfheim/",
+      "name": "Alfheim",
+      "category": "realms",
+      "type": "Realm · named only",
+      "summary": "One of the Nine Realms. Home of the Light Elves in Norse myth.",
+      "scope": "mcu",
+      "inhabitants": "Light Elves (never shown)",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/jotunheim/",
+      "name": "Jotunheim",
+      "category": "realms",
+      "type": "Realm",
+      "summary": "A frozen realm on Yggdrasil, reached by the Bifrost.",
+      "scope": "mcu",
+      "inhabitants": "Frost Giants (Jotuns), ruled by King Laufey",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/svartalfheim/",
+      "name": "Svartalfheim",
+      "category": "realms",
+      "type": "Realm",
+      "summary": "A barren realm on Yggdrasil, home of the Dark Elves.",
+      "scope": "mcu",
+      "inhabitants": "Dark Elves, led by Malekith",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/nidavellir/",
+      "name": "Nidavellir",
+      "category": "realms",
+      "type": "Realm · dwarf forge",
+      "summary": "A giant ring-shaped forge built around a neutron star.",
+      "scope": "mcu",
+      "inhabitants": "Dwarves, led by Eitri",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/muspelheim/",
+      "name": "Muspelheim",
+      "category": "realms",
+      "type": "Realm of fire",
+      "summary": "A fiery realm at the base of Yggdrasil.",
+      "scope": "mcu",
+      "inhabitants": "Fire demons, ruled by Surtur",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/niflheim/",
+      "name": "Niflheim",
+      "category": "realms",
+      "type": "Realm · named only",
+      "summary": "One of the Nine Realms. A realm of mist and ice in Norse myth.",
+      "scope": "mcu",
+      "inhabitants": "Unknown",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/xandar/",
+      "name": "Xandar",
+      "category": "cosmos",
+      "type": "Planet · Nova Empire capital",
+      "summary": "Capital world of the Nova Empire.",
+      "scope": "mcu",
+      "inhabitants": "Xandarians; protected by the Nova Corps",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [
+        "encyclopedia/power-stone/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/power-stone/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/the-kyln/",
+      "name": "The Kyln",
+      "category": "cosmos",
+      "type": "Prison",
+      "summary": "A high-security Nova Corps prison.",
+      "scope": "mcu",
+      "inhabitants": "Prisoners of every species",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/morag/",
+      "name": "Morag",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "An abandoned, flooded world.",
+      "scope": "mcu",
+      "inhabitants": "None (abandoned)",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [
+        "encyclopedia/power-stone/",
+        "encyclopedia/the-orb/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/power-stone/",
+        "encyclopedia/the-orb/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/knowhere/",
+      "name": "Knowhere",
+      "category": "cosmos",
+      "type": "Mining colony",
+      "summary": "Built inside the severed head of a long-dead Celestial, at the far edge of space.",
+      "scope": "mcu",
+      "inhabitants": "Miners and traders from across the galaxy",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [
+        "encyclopedia/reality-stone/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/reality-stone/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/titan/",
+      "name": "Titan",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "A ruined world. Its moon-sized debris still orbits it.",
+      "scope": "mcu",
+      "inhabitants": "Titans (only Thanos survives)",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/vormir/",
+      "name": "Vormir",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "A remote, dark world. Its location was a secret that Gamora held.",
+      "scope": "mcu",
+      "inhabitants": "None; Red Skull is its guide",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/black-widow/"
+      ],
+      "objects": [
+        "encyclopedia/soul-stone/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/soul-stone/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/zehoberei/",
+      "name": "Zehoberei",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "Gamora's homeworld.",
+      "scope": "mcu",
+      "inhabitants": "Zehoberei",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/sakaar/",
+      "name": "Sakaar",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "Surrounded by wormholes that dump the universe's junk, and people, onto it.",
+      "scope": "mcu",
+      "inhabitants": "Sakaarans and countless stranded beings",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/omnipotence-city/",
+      "name": "Omnipotence City",
+      "category": "cosmos",
+      "type": "City of the gods",
+      "summary": "A hidden city where the gods of many pantheons meet.",
+      "scope": "mcu",
+      "inhabitants": "Gods from across the cosmos, led by Zeus",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/divine-pantheons/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/hala/",
+      "name": "Hala",
+      "category": "cosmos",
+      "type": "Planet · Kree homeworld",
+      "summary": "Capital of the Kree Empire.",
+      "scope": "mcu",
+      "inhabitants": "Kree, once ruled by the Supreme Intelligence",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/torfa/",
+      "name": "Torfa",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "A remote planet at the edge of Kree space.",
+      "scope": "mcu",
+      "inhabitants": "Local villagers",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/aladna/",
+      "name": "Aladna",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "A world where people communicate by singing.",
+      "scope": "mcu",
+      "inhabitants": "Aladnans",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/ego-planet/",
+      "name": "Ego (the planet)",
+      "category": "cosmos",
+      "type": "Living planet",
+      "summary": "An unknown region of space. The planet is Ego's body.",
+      "scope": "mcu",
+      "inhabitants": "Only Ego and Mantis",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/berhert/",
+      "name": "Berhert",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "A forested world.",
+      "scope": "mcu",
+      "inhabitants": "None seen",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/contraxia/",
+      "name": "Contraxia",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "An icy world with a Ravager stopover.",
+      "scope": "mcu",
+      "inhabitants": "Locals and visiting Ravagers",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/sovereign/",
+      "name": "Sovereign",
+      "category": "cosmos",
+      "type": "Planet",
+      "summary": "Home world of a golden, genetically engineered people.",
+      "scope": "mcu",
+      "inhabitants": "The Sovereign, led by High Priestess Ayesha",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/counter-earth/",
+      "name": "Counter-Earth",
+      "category": "cosmos",
+      "type": "Artificial planet",
+      "summary": "An artificial copy of Earth built by the High Evolutionary.",
+      "scope": "mcu",
+      "inhabitants": "Humanimals, animals engineered to live like humans",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/lamentis-1/",
+      "name": "Lamentis-1",
+      "category": "cosmos",
+      "type": "Moon",
+      "summary": "A mining moon about to be hit by its planet, Lamentis, in 2077.",
+      "scope": "branch",
+      "inhabitants": "Miners and evacuees",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/new-york-city/",
+      "name": "New York City",
+      "category": "earth",
+      "type": "City",
+      "summary": "New York, USA. Includes Queens, Hell's Kitchen and the Sanctum Sanctorum at 177A Bleecker Street.",
+      "scope": "mcu",
+      "inhabitants": "New Yorkers",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/iron-man/",
+        "characters/spider-man/",
+        "characters/black-widow/"
+      ],
+      "objects": [
+        "encyclopedia/tesseract/",
+        "encyclopedia/lokis-scepter/"
+      ],
+      "events": [
+        "encyclopedia/battle-of-new-york/",
+        "encyclopedia/ronin-period/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-new-york/",
+        "encyclopedia/defenders/",
+        "encyclopedia/kingpin-network/",
+        "encyclopedia/midland-circle/",
+        "encyclopedia/tracksuit-mafia/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/avengers-compound/",
+      "name": "Avengers Compound",
+      "category": "earth",
+      "type": "Base",
+      "summary": "Upstate New York, USA.",
+      "scope": "mcu",
+      "inhabitants": "Avengers and staff",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/iron-man/",
+        "characters/captain-america-steve-rogers/"
+      ],
+      "objects": [
+        "encyclopedia/nano-gauntlet/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "events": [
+        "encyclopedia/time-heist/",
+        "encyclopedia/battle-of-earth/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-earth/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/westview/",
+      "name": "Westview",
+      "category": "earth",
+      "type": "Town",
+      "summary": "A small town in New Jersey, USA.",
+      "scope": "mcu",
+      "inhabitants": "Townspeople, controlled by Wanda inside the hex",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/scarlet-witch/",
+        "characters/vision/"
+      ],
+      "objects": [
+        "encyclopedia/darkhold/",
+        "encyclopedia/mind-stone/"
+      ],
+      "events": [
+        "encyclopedia/westview-hex/"
+      ],
+      "related": [
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/westview-hex/",
+        "encyclopedia/witchcraft-runes/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/wakanda/",
+      "name": "Wakanda",
+      "category": "earth",
+      "type": "Nation",
+      "summary": "A fictional nation in East Africa, hidden behind a holographic shield.",
+      "scope": "mcu",
+      "inhabitants": "Wakandans, including the Jabari tribe",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/black-panther-tchalla/",
+        "characters/shuri/"
+      ],
+      "objects": [
+        "encyclopedia/vibranium/",
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/black-panther-suit/",
+        "encyclopedia/kimoyo-beads/"
+      ],
+      "events": [
+        "encyclopedia/wakandan-succession-crisis/",
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/bucky-metal-arm/",
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/jabari/",
+        "encyclopedia/kimoyo-beads/",
+        "encyclopedia/wakanda-talokan-conflict/",
+        "encyclopedia/wakandan-succession-crisis/",
+        "encyclopedia/war-dogs/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/talokan/",
+      "name": "Talokan",
+      "category": "earth",
+      "type": "Underwater nation",
+      "summary": "Hidden beneath the ocean off Mexico's Yucatán Peninsula.",
+      "scope": "mcu",
+      "inhabitants": "Talokanil, descended from Maya people who fled Spanish colonisers",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/shuri/"
+      ],
+      "objects": [
+        "encyclopedia/vibranium/"
+      ],
+      "events": [
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "related": [
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/new-asgard/",
+      "name": "New Asgard",
+      "category": "earth",
+      "type": "Village",
+      "summary": "Tønsberg, Norway.",
+      "scope": "mcu",
+      "inhabitants": "Asgardian refugees",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/thor/"
+      ],
+      "objects": [
+        "encyclopedia/stormbreaker/"
+      ],
+      "events": [
+        "encyclopedia/ragnarok/"
+      ],
+      "related": [
+        "encyclopedia/ragnarok/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/sokovia/",
+      "name": "Sokovia",
+      "category": "earth",
+      "type": "Nation",
+      "summary": "A fictional country in Eastern Europe.",
+      "scope": "mcu",
+      "inhabitants": "Sokovians",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/sokovia-accords/"
+      ],
+      "related": [
+        "encyclopedia/battle-of-sokovia/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/kamar-taj/",
+      "name": "Kamar-Taj",
+      "category": "earth",
+      "type": "Monastery",
+      "summary": "Kathmandu, Nepal.",
+      "scope": "mcu",
+      "inhabitants": "The Masters of the Mystic Arts",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/doctor-strange/"
+      ],
+      "objects": [
+        "encyclopedia/eye-of-agamotto/",
+        "encyclopedia/time-stone/",
+        "encyclopedia/sling-rings/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/sorcerer-supreme/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/madripoor/",
+      "name": "Madripoor",
+      "category": "earth",
+      "type": "Island nation",
+      "summary": "A fictional island nation in Southeast Asia.",
+      "scope": "mcu",
+      "inhabitants": "Residents of Hightown and Lowtown; includes criminal networks",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/celestial-island/",
+      "name": "Celestial Island",
+      "category": "earth",
+      "type": "Island",
+      "summary": "The Indian Ocean.",
+      "scope": "mcu",
+      "inhabitants": "None",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/the-raft/",
+      "name": "The Raft",
+      "category": "earth",
+      "type": "Prison",
+      "summary": "A maximum-security prison hidden at sea. The exact location isn't revealed.",
+      "scope": "mcu",
+      "inhabitants": "Inmates",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [
+        "encyclopedia/avengers-civil-war/"
+      ],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/quantum-realm/",
+      "name": "The Quantum Realm",
+      "category": "beyond",
+      "type": "Subatomic dimension",
+      "summary": "Reached by shrinking smaller than an atom. Time and space work differently there.",
+      "scope": "realm",
+      "inhabitants": "Quantum peoples, including freedom fighters",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [
+        "encyclopedia/ant-man-suit/",
+        "encyclopedia/wasp-suit/",
+        "encyclopedia/pym-particles/"
+      ],
+      "events": [
+        "encyclopedia/time-heist/"
+      ],
+      "related": [
+        "encyclopedia/ant-man-suit/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/dark-dimension/",
+      "name": "The Dark Dimension",
+      "category": "beyond",
+      "type": "Mystic dimension",
+      "summary": "A realm outside time, entered through magic.",
+      "scope": "realm",
+      "inhabitants": "Dormammu and his followers",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/doctor-strange/"
+      ],
+      "objects": [
+        "encyclopedia/time-stone/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/dormammu/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/mirror-dimension/",
+      "name": "The Mirror Dimension",
+      "category": "beyond",
+      "type": "Mystic dimension",
+      "summary": "A reflection of the real world that sorcerers enter to fight without harming anything.",
+      "scope": "realm",
+      "inhabitants": "None",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/astral-projection/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/astral-dimension/",
+      "name": "The Astral Dimension",
+      "category": "beyond",
+      "type": "Mystic plane",
+      "summary": "Entered when the spirit leaves the body.",
+      "scope": "realm",
+      "inhabitants": "None",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/astral-projection/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/soul-world/",
+      "name": "The Soul World",
+      "category": "beyond",
+      "type": "Realm inside the Soul Stone",
+      "summary": "Inside the Soul Stone.",
+      "scope": "realm",
+      "inhabitants": "None",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/noor-dimension/",
+      "name": "The Noor Dimension",
+      "category": "beyond",
+      "type": "Dimension",
+      "summary": "A dimension separated from Earth by the Veil, reachable through Kamala's bangle.",
+      "scope": "realm",
+      "inhabitants": "Djinn, including the exiled Clandestines",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/the-duat/",
+      "name": "The Duat",
+      "category": "beyond",
+      "type": "Egyptian afterlife",
+      "summary": "The afterlife of the Egyptian gods, reached through death.",
+      "scope": "realm",
+      "inhabitants": "Taweret, the hippo goddess, and the souls of the dead",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/divine-pantheons/",
+        "encyclopedia/ennead/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/ta-lo/",
+      "name": "Ta Lo",
+      "category": "beyond",
+      "type": "Hidden village",
+      "summary": "A mystical village in its own dimension, reached through a moving bamboo forest in China.",
+      "scope": "realm",
+      "inhabitants": "The people of Ta Lo and mythical creatures, including the Great Protector dragon",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/dweller-in-darkness/",
+        "encyclopedia/great-protector/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/tva/",
+      "name": "The TVA",
+      "category": "beyond",
+      "type": "Bureaucracy outside time",
+      "summary": "Outside time, near the Citadel at the End of Time.",
+      "scope": "realm",
+      "inhabitants": "TVA agents, who are variants with their memories wiped",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/loki/"
+      ],
+      "objects": [
+        "encyclopedia/tempad/",
+        "encyclopedia/pruning-baton/"
+      ],
+      "events": [
+        "encyclopedia/time-heist/"
+      ],
+      "related": [],
+      "hasGraph": false
+    },
+    {
+      "id": "places/the-void/",
+      "name": "The Void",
+      "category": "beyond",
+      "type": "Dumping ground",
+      "summary": "At the end of time, where the TVA sends anything it prunes.",
+      "scope": "realm",
+      "inhabitants": "Pruned variants, the time-eating Alioth and forgotten heroes",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [
+        "characters/loki/"
+      ],
+      "objects": [
+        "encyclopedia/pruning-baton/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/pruning-baton/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "places/witches-road/",
+      "name": "The Witches' Road",
+      "category": "beyond",
+      "type": "Mystic path",
+      "summary": "Opened by singing its ballad. Each trial along it tests a different witch.",
+      "scope": "realm",
+      "inhabitants": "None",
+      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/witch-covens/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/baxter-building/",
+      "name": "Baxter Building",
+      "category": "headquarters",
+      "type": "Earth-828",
+      "summary": "Fantastic Four headquarters in First Steps; earlier adaptations have separate histories.",
+      "scope": "earth828",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [
+        "characters/mister-fantastic/",
+        "characters/invisible-woman/"
+      ],
+      "objects": [
+        "encyclopedia/herbie/",
+        "encyclopedia/fantasticar/"
+      ],
+      "events": [
+        "encyclopedia/galactus-crisis-earth-828/"
+      ],
+      "related": [
+        "movies/the-fantastic-four-first-steps/",
+        "encyclopedia/galactus-crisis-earth-828/",
+        "encyclopedia/herbie/",
+        "encyclopedia/yancy-street/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/avengers-tower/",
+      "name": "Avengers Tower / Watchtower",
+      "category": "headquarters",
+      "type": "Main MCU",
+      "summary": "A former Avengers headquarters with a later identity.",
+      "scope": "mcu",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [],
+      "objects": [],
+      "events": [
+        "encyclopedia/new-avengers-formation/"
+      ],
+      "related": [
+        "movies/avengers-age-of-ultron/",
+        "movies/spider-man-homecoming/",
+        "movies/the-avengers/",
+        "movies/thunderbolts/",
+        "encyclopedia/new-avengers-formation/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/sanctum-sanctorum/",
+      "name": "Sanctum Sanctorum",
+      "category": "headquarters",
+      "type": "Main MCU context",
+      "summary": "A location linked to the Masters of the Mystic Arts.",
+      "scope": "mcu",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [
+        "characters/doctor-strange/"
+      ],
+      "objects": [
+        "encyclopedia/cloak-of-levitation/",
+        "encyclopedia/eye-of-agamotto/"
+      ],
+      "events": [],
+      "related": [
+        "encyclopedia/cloak-of-levitation/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "movies/doctor-strange/",
+        "movies/spider-man-no-way-home/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/xaviers-school/",
+      "name": "Xavier’s School / X-Mansion",
+      "category": "headquarters",
+      "type": "Fox X-Men context",
+      "summary": "A school and headquarters associated with Xavier and the X-Men.",
+      "scope": "fox",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [
+        "characters/beast/",
+        "characters/professor-x/"
+      ],
+      "objects": [
+        "encyclopedia/cerebro/"
+      ],
+      "events": [],
+      "related": [
+        "characters/beast/",
+        "characters/colossus/",
+        "characters/cyclops/",
+        "characters/iceman/",
+        "characters/kitty-pryde/",
+        "characters/nightcrawler/",
+        "characters/rogue/",
+        "characters/storm/",
+        "encyclopedia/blackbird/",
+        "encyclopedia/cerebro/",
+        "movies/x-men-apocalypse/",
+        "movies/x-men-days-of-future-past/",
+        "movies/x-men-first-class/",
+        "movies/x-men/",
+        "movies/x2-x-men-united/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/triskelion/",
+      "name": "The Triskelion",
+      "category": "headquarters",
+      "type": "Main MCU",
+      "summary": "A S.H.I.E.L.D. headquarters associated with the agency's fall.",
+      "scope": "mcu",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [
+        "characters/captain-america-steve-rogers/",
+        "characters/black-widow/"
+      ],
+      "objects": [],
+      "events": [
+        "encyclopedia/fall-of-shield/"
+      ],
+      "related": [
+        "encyclopedia/fall-of-shield/",
+        "encyclopedia/helicarrier/",
+        "encyclopedia/project-insight/",
+        "movies/captain-america-the-winter-soldier/"
+      ],
+      "hasGraph": true
+    },
+    {
+      "id": "encyclopedia/castle-doom/",
+      "name": "Castle Doom / Doomstadt Tower",
+      "category": "headquarters",
+      "type": "Continuity not established here",
+      "summary": "A separate Doom-related building dossier; exact screen history and designation need individual review.",
+      "scope": "uncertain",
+      "inhabitants": "See dossier",
+      "evidence": "Existing encyclopedia dossier; no additional screen geography inferred.",
+      "people": [],
+      "objects": [],
+      "events": [],
+      "related": [
+        "movies/avengers-doomsday/",
+        "encyclopedia/latveria/",
+        "encyclopedia/latverian-witches/"
+      ],
+      "hasGraph": true
+    }
+  ],
+  "chains": [
+    {
+      "id": "accountability",
+      "name": "From Sokovia to Civil War",
+      "description": "Destruction prompts oversight; the debate fractures the team.",
+      "steps": [
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers-civil-war/"
+      ],
+      "kind": "Consequence chain"
+    },
+    {
+      "id": "infinity",
+      "name": "The Infinity Saga turning point",
+      "description": "A failed defense and the Snap lead to attempts at restoration and a final confrontation. The Blip spans years rather than one instant.",
+      "steps": [
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/blip/",
+        "encyclopedia/battle-of-earth/"
+      ],
+      "kind": "Selected story sequence"
+    },
+    {
+      "id": "wakanda",
+      "name": "Wakanda's changing role",
+      "description": "Three distinct crises show changes in the nation's leadership, alliances and relationship with the world.",
+      "steps": [
+        "encyclopedia/wakandan-succession-crisis/",
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "kind": "Thematic connection"
+    },
+    {
+      "id": "legacy",
+      "name": "The Captain America legacy",
+      "description": "The Avengers' split, Endgame and Sam's choice are linked story contexts, not an exhaustive biography.",
+      "steps": [
+        "encyclopedia/avengers-civil-war/",
+        "encyclopedia/battle-of-earth/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "kind": "Character and mantle journey"
+    },
+    {
+      "id": "aftermath",
+      "name": "Life after the Snap",
+      "description": "The disappearances and return shape different personal and political stories. The listed stories are related, not necessarily a strict chronology.",
+      "steps": [
+        "encyclopedia/the-snap/",
+        "encyclopedia/ronin-period/",
+        "encyclopedia/blip/",
+        "encyclopedia/westview-hex/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "kind": "Thematic connection"
+    }
+  ],
+  "names": {
+    "characters/abraham-erskine/": "Abraham Erskine",
+    "characters/agatha-harkness/": "Agatha Harkness",
+    "characters/america-chavez/": "America Chavez",
+    "characters/ant-man/": "Ant Man",
+    "characters/beast/": "Beast · Hank McCoy",
+    "characters/black-panther-tchalla/": "Black Panther Tchalla",
+    "characters/black-widow/": "Natasha Romanoff",
+    "characters/captain-america-sam-wilson/": "Sam Wilson · Captain America",
+    "characters/captain-america-steve-rogers/": "Steve Rogers · Captain America",
+    "characters/captain-marvel/": "Captain Marvel",
+    "characters/colossus/": "Colossus (Piotr Rasputin)",
+    "characters/cyclops/": "Cyclops (Scott Summers)",
+    "characters/deadpool/": "Deadpool",
+    "characters/doctor-strange/": "Stephen Strange",
+    "characters/gamora/": "Gamora",
+    "characters/hank-pym/": "Hank Pym",
+    "characters/hela/": "Hela",
+    "characters/ho-yinsen/": "Ho Yinsen",
+    "characters/howard-stark/": "Howard Stark",
+    "characters/hulk/": "Hulk",
+    "characters/human-torch/": "Human Torch",
+    "characters/iceman/": "Iceman (Bobby Drake)",
+    "characters/invisible-woman/": "Sue Storm",
+    "characters/iron-man/": "Tony Stark · Iron Man",
+    "characters/ironheart/": "Ironheart",
+    "characters/isaiah-bradley/": "Isaiah Bradley",
+    "characters/jane-foster/": "Jane Foster",
+    "characters/janet-van-dyne/": "Janet Van Dyne",
+    "characters/jean-grey-mcu/": "Jean Grey Mcu",
+    "characters/kitty-pryde/": "Kitty Pryde",
+    "characters/layla-el-faouly/": "Layla El-Faouly",
+    "characters/loki/": "Loki",
+    "characters/magneto/": "Magneto",
+    "characters/mister-fantastic/": "Reed Richards",
+    "characters/mobius-m-mobius/": "Mobius M Mobius",
+    "characters/monica-rambeau/": "Monica Rambeau",
+    "characters/moon-knight/": "Moon Knight",
+    "characters/ms-marvel/": "Ms Marvel",
+    "characters/mysterio/": "Mysterio",
+    "characters/mystique/": "Mystique (Raven Darkhölme)",
+    "characters/nightcrawler/": "Nightcrawler (Kurt Wagner)",
+    "characters/odin/": "Odin",
+    "characters/professor-x/": "Professor X",
+    "characters/red-hulk/": "Red Hulk",
+    "characters/red-skull/": "Red Skull",
+    "characters/rocket/": "Rocket",
+    "characters/rogue/": "Rogue (Marie)",
+    "characters/ronan-the-accuser/": "Ronan The Accuser",
+    "characters/scarlet-witch/": "Wanda Maximoff",
+    "characters/shang-chi/": "Shang Chi",
+    "characters/she-hulk/": "She Hulk",
+    "characters/shuri/": "Shuri",
+    "characters/spider-man-andrew-garfield/": "Peter Parker · Andrew Garfield",
+    "characters/spider-man-tobey-maguire/": "Peter Parker · Tobey Maguire",
+    "characters/spider-man/": "Peter Parker · Tom Holland",
+    "characters/star-lord/": "Star Lord",
+    "characters/storm/": "Storm (Ororo Munroe)",
+    "characters/sylvie/": "Sylvie",
+    "characters/the-ancient-one/": "The Ancient One",
+    "characters/the-thing/": "The Thing",
+    "characters/the-wasp/": "The Wasp",
+    "characters/thor/": "Thor",
+    "characters/ultron/": "Ultron",
+    "characters/venom/": "Venom",
+    "characters/vision/": "Vision",
+    "characters/war-machine/": "War Machine",
+    "characters/wiccan/": "Wiccan",
+    "characters/winter-soldier/": "Winter Soldier",
+    "characters/wolverine/": "Wolverine",
+    "characters/wong/": "Wong",
+    "characters/yelena-belova/": "Yelena Belova",
+    "characters/yondu-udonta/": "Yondu Udonta",
+    "encyclopedia/adamantium/": "Adamantium",
+    "encyclopedia/aim/": "A.I.M. (Advanced Idea Mechanics)",
+    "encyclopedia/ammit/": "Ammit",
+    "encyclopedia/anchor-beings/": "Anchor beings",
+    "encyclopedia/ant-man-suit/": "Ant-Man suit",
+    "encyclopedia/arc-reactor/": "Arc Reactor",
+    "encyclopedia/artificial-intelligence/": "Artificial intelligence in Marvel",
+    "encyclopedia/asgardians/": "Asgardians",
+    "encyclopedia/astral-projection/": "Astral projection",
+    "encyclopedia/avengers-civil-war/": "Avengers Civil War",
+    "encyclopedia/avengers-tower/": "Avengers Tower / Watchtower",
+    "encyclopedia/avengers/": "Avengers",
+    "encyclopedia/barf/": "B.A.R.F. holographic technology",
+    "encyclopedia/battle-of-earth/": "Battle of Earth",
+    "encyclopedia/battle-of-new-york/": "Battle of New York",
+    "encyclopedia/battle-of-sokovia/": "Battle of Sokovia",
+    "encyclopedia/battle-of-wakanda/": "Battle of Wakanda",
+    "encyclopedia/baxter-building/": "Baxter Building",
+    "encyclopedia/benatar/": "Benatar",
+    "encyclopedia/bifrost/": "Bifrost",
+    "encyclopedia/black-order/": "Black Order / Children of Thanos",
+    "encyclopedia/black-panther-suit/": "Black Panther suit",
+    "encyclopedia/blackbird/": "Blackbird / X-Jet",
+    "encyclopedia/blip/": "The Blip and restoration",
+    "encyclopedia/bloodstone/": "Bloodstone",
+    "encyclopedia/book-of-vishanti/": "Book of Vishanti",
+    "encyclopedia/bowie/": "Bowie",
+    "encyclopedia/brotherhood-of-mutants/": "Brotherhood of Mutants",
+    "encyclopedia/bucky-metal-arm/": "Bucky Barnes’s prosthetic arm",
+    "encyclopedia/canon-events/": "Canon events",
+    "encyclopedia/captain-america-shield/": "Captain America’s shield",
+    "encyclopedia/casket-of-ancient-winters/": "Casket of Ancient Winters",
+    "encyclopedia/castle-doom/": "Castle Doom / Doomstadt Tower",
+    "encyclopedia/celestials/": "Celestials",
+    "encyclopedia/cerebro/": "Cerebro",
+    "encyclopedia/chaos-magic/": "Chaos Magic",
+    "encyclopedia/chitauri/": "Chitauri",
+    "encyclopedia/cloak-of-levitation/": "Cloak of Levitation",
+    "encyclopedia/cosmic-ray-exposure/": "Fantastic Four cosmic-ray exposure",
+    "encyclopedia/cross-universe-portals/": "America Chavez’s cross-universe portals",
+    "encyclopedia/damage-control/": "Department of Damage Control (DODC)",
+    "encyclopedia/dark-elves/": "Dark Elves",
+    "encyclopedia/darkhold/": "Darkhold",
+    "encyclopedia/defenders/": "Defenders",
+    "encyclopedia/deviants/": "Deviants",
+    "encyclopedia/divine-avatars/": "Divine avatars",
+    "encyclopedia/divine-pantheons/": "Divine pantheons",
+    "encyclopedia/dora-milaje/": "Dora Milaje",
+    "encyclopedia/dormammu/": "Dormammu",
+    "encyclopedia/dreamwalking/": "Dreamwalking",
+    "encyclopedia/dweller-in-darkness/": "Dweller-in-Darkness",
+    "encyclopedia/ebony-blade/": "Ebony Blade",
+    "encyclopedia/edith/": "E.D.I.T.H.",
+    "encyclopedia/ennead/": "Ennead",
+    "encyclopedia/eternal-flame/": "Eternal Flame",
+    "encyclopedia/eternals/": "Eternals",
+    "encyclopedia/eternity/": "Eternity",
+    "encyclopedia/excelsior/": "Excelsior",
+    "encyclopedia/extremis/": "Extremis",
+    "encyclopedia/eye-of-agamotto/": "Eye of Agamotto",
+    "encyclopedia/fall-of-shield/": "Fall of S.H.I.E.L.D.",
+    "encyclopedia/fantastic-four/": "Fantastic Four",
+    "encyclopedia/fantasticar/": "Fantasticar",
+    "encyclopedia/flag-smashers/": "Flag Smashers",
+    "encyclopedia/franklin-richards/": "Franklin Richards",
+    "encyclopedia/friday-ai/": "F.R.I.D.A.Y.",
+    "encyclopedia/frost-giants/": "Frost Giants",
+    "encyclopedia/future-foundation/": "Future Foundation",
+    "encyclopedia/galactus-crisis-earth-828/": "Galactus crisis on Earth-828",
+    "encyclopedia/gamma-enhancement/": "Gamma-associated enhancement",
+    "encyclopedia/global-repatriation-council/": "Global Repatriation Council (GRC)",
+    "encyclopedia/great-protector/": "Great Protector",
+    "encyclopedia/guardians-of-the-galaxy/": "Guardians of the Galaxy",
+    "encyclopedia/gungnir/": "Gungnir",
+    "encyclopedia/hammer-industries/": "Hammer Industries",
+    "encyclopedia/heart-shaped-herb/": "Heart-shaped herb",
+    "encyclopedia/helicarrier/": "Helicarrier",
+    "encyclopedia/herbie/": "H.E.R.B.I.E.",
+    "encyclopedia/hydra/": "HYDRA",
+    "encyclopedia/illuminati/": "Illuminati",
+    "encyclopedia/incursions/": "Incursions",
+    "encyclopedia/infinity-gauntlet/": "Infinity Gauntlet",
+    "encyclopedia/invisibility-force-fields/": "Invisibility and force fields",
+    "encyclopedia/iron-man-armor/": "Iron Man armor",
+    "encyclopedia/jabari/": "Jabari tribe",
+    "encyclopedia/jarvis-ai/": "J.A.R.V.I.S. (AI)",
+    "encyclopedia/jump-points/": "Jump points",
+    "encyclopedia/khonshu/": "Khonshu",
+    "encyclopedia/kimoyo-beads/": "Kimoyo beads",
+    "encyclopedia/kingpin-network/": "Kingpin's criminal network",
+    "encyclopedia/knull/": "Knull",
+    "encyclopedia/kree/": "Kree",
+    "encyclopedia/latveria/": "Latveria",
+    "encyclopedia/latverian-witches/": "Latverian Witches",
+    "encyclopedia/light-power-entanglement/": "Light-power entanglement",
+    "encyclopedia/light-speed-engine/": "Mar-Vell’s light-speed engine",
+    "encyclopedia/lokis-scepter/": "Loki’s scepter",
+    "encyclopedia/masters-of-the-mystic-arts/": "Masters of the Mystic Arts",
+    "encyclopedia/midland-circle/": "Midland Circle",
+    "encyclopedia/milano/": "Milano",
+    "encyclopedia/mind-stone/": "Mind Stone",
+    "encyclopedia/mjolnir/": "Mjölnir",
+    "encyclopedia/mutant-cure/": "Mutant cure",
+    "encyclopedia/mutants/": "Mutants and the X-gene",
+    "encyclopedia/nano-gauntlet/": "Nano Gauntlet",
+    "encyclopedia/necrosword/": "Necrosword",
+    "encyclopedia/new-avengers-formation/": "Formation of the New Avengers",
+    "encyclopedia/new-avengers/": "New Avengers",
+    "encyclopedia/nexus-events/": "Nexus events",
+    "encyclopedia/nova-corps/": "Nova Corps",
+    "encyclopedia/oscorp/": "Oscorp",
+    "encyclopedia/oxe-group/": "O.X.E. Group",
+    "encyclopedia/phoenix-manifestations/": "Phoenix manifestations",
+    "encyclopedia/power-cosmic/": "Power Cosmic",
+    "encyclopedia/power-stone/": "Power Stone",
+    "encyclopedia/project-insight/": "Project Insight",
+    "encyclopedia/project-pegasus/": "Project P.E.G.A.S.U.S.",
+    "encyclopedia/pruning-baton/": "TVA pruning baton",
+    "encyclopedia/pym-particles/": "Pym Particles",
+    "encyclopedia/pym-technologies/": "Pym Technologies",
+    "encyclopedia/quantum-bands/": "Quantum Bands",
+    "encyclopedia/quantum-technology/": "Quantum technology",
+    "encyclopedia/quinjet/": "Quinjet",
+    "encyclopedia/ragnarok/": "Ragnarok and the fall of Asgard",
+    "encyclopedia/rand-enterprises/": "Rand Enterprises",
+    "encyclopedia/ravagers/": "Ravagers",
+    "encyclopedia/reality-stone/": "Reality Stone",
+    "encyclopedia/red-room/": "Red Room",
+    "encyclopedia/ronin-period/": "Clint Barton’s Ronin period",
+    "encyclopedia/roxxon/": "Roxxon Corporation",
+    "encyclopedia/saber/": "S.A.B.E.R.",
+    "encyclopedia/sam-wilson-captain-america/": "Sam Wilson becomes Captain America",
+    "encyclopedia/sanctuary-ii/": "Sanctuary II",
+    "encyclopedia/sanctum-sanctorum/": "Sanctum Sanctorum",
+    "encyclopedia/sentinels/": "Sentinels",
+    "encyclopedia/sentry-project/": "Sentry project",
+    "encyclopedia/shield/": "S.H.I.E.L.D.",
+    "encyclopedia/skrulls/": "Skrulls",
+    "encyclopedia/sling-rings/": "Sling Rings",
+    "encyclopedia/sokovia-accords/": "Sokovia Accords",
+    "encyclopedia/sorcerer-supreme/": "Sorcerer Supreme",
+    "encyclopedia/soul-stone/": "Soul Stone",
+    "encyclopedia/space-stone/": "Space Stone",
+    "encyclopedia/spider-society/": "Spider Society",
+    "encyclopedia/stark-industries/": "Stark Industries",
+    "encyclopedia/stark-nanotechnology/": "Stark nanotechnology",
+    "encyclopedia/stormbreaker/": "Stormbreaker",
+    "encyclopedia/super-soldier-serum/": "Super Soldier Serum",
+    "encyclopedia/sword/": "S.W.O.R.D.",
+    "encyclopedia/symbiote-codex/": "Symbiote Codex",
+    "encyclopedia/symbiotes/": "Symbiotes",
+    "encyclopedia/telekinesis/": "Telekinesis",
+    "encyclopedia/telepathy/": "Telepathy",
+    "encyclopedia/tempad/": "TemPad",
+    "encyclopedia/temporal-aura-extractor/": "Temporal Aura Extractor",
+    "encyclopedia/temporal-loom/": "Temporal Loom",
+    "encyclopedia/ten-rings-artifact/": "The Ten Rings",
+    "encyclopedia/ten-rings-organisation/": "Ten Rings organisation",
+    "encyclopedia/terrigenesis/": "Terrigenesis",
+    "encyclopedia/tesseract/": "Tesseract",
+    "encyclopedia/the-hand/": "The Hand",
+    "encyclopedia/the-orb/": "The Orb",
+    "encyclopedia/the-snap/": "The Snap",
+    "encyclopedia/time-heist/": "Time Heist",
+    "encyclopedia/time-ripper/": "Time Ripper",
+    "encyclopedia/time-slipping/": "Time-slipping",
+    "encyclopedia/time-stone/": "Time Stone",
+    "encyclopedia/time-variance-authority/": "Time Variance Authority (TVA)",
+    "encyclopedia/tracksuit-mafia/": "Tracksuit Mafia",
+    "encyclopedia/triskelion/": "The Triskelion",
+    "encyclopedia/universal-weapon/": "Kree Universal Weapon",
+    "encyclopedia/ushabti/": "Ushabti",
+    "encyclopedia/vibranium/": "Vibranium",
+    "encyclopedia/wakanda-talokan-conflict/": "Wakanda–Talokan conflict",
+    "encyclopedia/wakandan-succession-crisis/": "Wakandan succession crisis",
+    "encyclopedia/war-dogs/": "War Dogs (Hatut Zeraze)",
+    "encyclopedia/war-machine-armor/": "War Machine armor",
+    "encyclopedia/wasp-suit/": "Wasp suit",
+    "encyclopedia/watchers/": "Watchers",
+    "encyclopedia/weapon-x/": "Weapon X",
+    "encyclopedia/westview-hex/": "Westview Hex",
+    "encyclopedia/widows-bite/": "Widow’s Bite",
+    "encyclopedia/witch-covens/": "Witch covens",
+    "encyclopedia/witchcraft-runes/": "Witchcraft runes",
+    "encyclopedia/world-ship/": "Galactus’ World Ship",
+    "encyclopedia/x-men/": "X-Men",
+    "encyclopedia/xaviers-school/": "Xavier’s School / X-Mansion",
+    "encyclopedia/xenophages/": "Xenophages",
+    "encyclopedia/yaka-arrow/": "Yaka arrow",
+    "encyclopedia/yancy-street/": "Yancy Street",
+    "movies/ant-man-and-the-wasp-quantumania/": "Ant-Man and the Wasp: Quantumania",
+    "movies/ant-man-and-the-wasp/": "Ant-Man and the Wasp",
+    "movies/ant-man/": "Ant-Man",
+    "movies/avengers-age-of-ultron/": "Avengers: Age of Ultron",
+    "movies/avengers-doomsday/": "Avengers: Doomsday",
+    "movies/avengers-endgame/": "Avengers: Endgame",
+    "movies/avengers-infinity-war/": "Avengers: Infinity War",
+    "movies/black-panther-wakanda-forever/": "Black Panther: Wakanda Forever",
+    "movies/black-panther/": "Black Panther",
+    "movies/black-widow/": "Black Widow",
+    "movies/captain-america-brave-new-world/": "Captain America: Brave New World",
+    "movies/captain-america-civil-war/": "Captain America: Civil War",
+    "movies/captain-america-the-first-avenger/": "Captain America: The First Avenger",
+    "movies/captain-america-the-winter-soldier/": "Captain America: The Winter Soldier",
+    "movies/captain-marvel/": "Captain Marvel",
+    "movies/dark-phoenix/": "Dark Phoenix",
+    "movies/deadpool-2/": "Deadpool 2",
+    "movies/deadpool-and-wolverine/": "Deadpool & Wolverine",
+    "movies/deadpool/": "Deadpool",
+    "movies/doctor-strange-in-the-multiverse-of-madness/": "Doctor Strange in the Multiverse of Madness",
+    "movies/doctor-strange/": "Doctor Strange",
+    "movies/eternals/": "Eternals",
+    "movies/guardians-of-the-galaxy-vol-2/": "Guardians of the Galaxy Vol. 2",
+    "movies/guardians-of-the-galaxy-vol-3/": "Guardians of the Galaxy Vol. 3",
+    "movies/guardians-of-the-galaxy/": "Guardians of the Galaxy",
+    "movies/iron-man-2/": "Iron Man 2",
+    "movies/iron-man-3/": "Iron Man 3",
+    "movies/iron-man/": "Iron Man",
+    "movies/logan/": "Logan",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/": "Shang-Chi and the Legend of the Ten Rings",
+    "movies/spider-man-2/": "Spider-Man 2",
+    "movies/spider-man-3/": "Spider-Man 3",
+    "movies/spider-man-across-the-spider-verse/": "Spider-Man: Across the Spider-Verse",
+    "movies/spider-man-brand-new-day/": "Spider-Man: Brand New Day",
+    "movies/spider-man-far-from-home/": "Spider-Man: Far From Home",
+    "movies/spider-man-homecoming/": "Spider-Man: Homecoming",
+    "movies/spider-man-no-way-home/": "Spider-Man: No Way Home",
+    "movies/spider-man/": "Spider-Man",
+    "movies/the-amazing-spider-man-2/": "The Amazing Spider-Man 2",
+    "movies/the-amazing-spider-man/": "The Amazing Spider-Man",
+    "movies/the-avengers/": "The Avengers",
+    "movies/the-fantastic-four-first-steps/": "The Fantastic Four: First Steps",
+    "movies/the-incredible-hulk/": "The Incredible Hulk",
+    "movies/the-marvels/": "The Marvels",
+    "movies/thor-love-and-thunder/": "Thor: Love and Thunder",
+    "movies/thor-ragnarok/": "Thor: Ragnarok",
+    "movies/thor-the-dark-world/": "Thor: The Dark World",
+    "movies/thor/": "Thor",
+    "movies/thunderbolts/": "Thunderbolts*",
+    "movies/venom-let-there-be-carnage/": "Venom: Let There Be Carnage",
+    "movies/venom-the-last-dance/": "Venom: The Last Dance",
+    "movies/venom/": "Venom",
+    "movies/x-men-apocalypse/": "X-Men: Apocalypse",
+    "movies/x-men-days-of-future-past/": "X-Men: Days of Future Past",
+    "movies/x-men-first-class/": "X-Men: First Class",
+    "movies/x-men-origins-wolverine/": "X-Men Origins: Wolverine",
+    "movies/x-men-the-last-stand/": "X-Men: The Last Stand",
+    "movies/x-men/": "X-Men",
+    "movies/x2-x-men-united/": "X2: X-Men United",
+    "places/asgard/": "Asgard",
+    "places/astral-dimension/": "The Astral Dimension",
+    "places/avengers-compound/": "Avengers Compound",
+    "places/dark-dimension/": "The Dark Dimension",
+    "places/kamar-taj/": "Kamar-Taj",
+    "places/knowhere/": "Knowhere",
+    "places/mirror-dimension/": "The Mirror Dimension",
+    "places/morag/": "Morag",
+    "places/new-asgard/": "New Asgard",
+    "places/new-york-city/": "New York City",
+    "places/omnipotence-city/": "Omnipotence City",
+    "places/quantum-realm/": "The Quantum Realm",
+    "places/sokovia/": "Sokovia",
+    "places/ta-lo/": "Ta Lo",
+    "places/talokan/": "Talokan",
+    "places/the-duat/": "The Duat",
+    "places/the-void/": "The Void",
+    "places/valhalla/": "Valhalla",
+    "places/vormir/": "Vormir",
+    "places/wakanda/": "Wakanda",
+    "places/westview/": "Westview",
+    "places/witches-road/": "The Witches' Road",
+    "places/xandar/": "Xandar",
+    "shows/agatha-all-along/": "Agatha All Along",
+    "shows/agent-carter/": "Agent Carter",
+    "shows/agents-of-shield/": "Agents of S.H.I.E.L.D.",
+    "shows/cloak-and-dagger/": "Cloak & Dagger",
+    "shows/daredevil/": "Daredevil",
+    "shows/echo/": "Echo",
+    "shows/eyes-of-wakanda/": "Eyes of Wakanda",
+    "shows/hawkeye/": "Hawkeye",
+    "shows/iron-fist/": "Iron Fist",
+    "shows/loki-season-1/": "Loki (Season 1)",
+    "shows/loki-season-2/": "Loki (Season 2)",
+    "shows/moon-knight/": "Moon Knight",
+    "shows/ms-marvel/": "Ms. Marvel",
+    "shows/secret-invasion/": "Secret Invasion",
+    "shows/she-hulk-attorney-at-law/": "She-Hulk: Attorney at Law",
+    "shows/the-defenders/": "The Defenders",
+    "shows/the-falcon-and-the-winter-soldier/": "The Falcon and the Winter Soldier",
+    "shows/the-guardians-of-the-galaxy-holiday-special/": "The Guardians of the Galaxy Holiday Special",
+    "shows/visionquest/": "VisionQuest",
+    "shows/wandavision/": "WandaVision",
+    "shows/werewolf-by-night/": "Werewolf by Night",
+    "shows/x-men-97/": "X-Men '97",
+    "shows/what-if-season-1/": "What If...? (Season 1)",
+    "shows/i-am-groot-season-1/": "I Am Groot (Season 1)",
+    "shows/i-am-groot-season-2/": "I Am Groot (Season 2)",
+    "shows/what-if-season-2/": "What If...? (Season 2)",
+    "shows/what-if-season-3/": "What If...? (Season 3)",
+    "shows/your-friendly-neighborhood-spider-man/": "Your Friendly Neighborhood Spider-Man",
+    "shows/daredevil-born-again/": "Daredevil: Born Again",
+    "shows/ironheart/": "Ironheart",
+    "shows/marvel-zombies/": "Marvel Zombies",
+    "shows/wonder-man/": "Wonder Man",
+    "shows/daredevil-born-again-season-2/": "Daredevil: Born Again (Season 2)",
+    "shows/the-punisher-one-last-kill/": "The Punisher: One Last Kill",
+    "shows/x-men-97-season-2/": "X-Men '97 (Season 2)",
+    "shows/your-friendly-neighborhood-spider-man-season-2/": "Your Friendly Neighborhood Spider-Man (Season 2)",
+    "movies/avengers-secret-wars/": "Avengers: Secret Wars",
+    "movies/the-wolverine/": "The Wolverine",
+    "movies/the-new-mutants/": "The New Mutants",
+    "movies/the-fantastic-four/": "The Fantastic Four",
+    "movies/fantastic-four-2005/": "Fantastic Four",
+    "movies/fantastic-four-rise-of-the-silver-surfer/": "Fantastic Four: Rise of the Silver Surfer",
+    "movies/fantastic-four-2015/": "Fantastic Four",
+    "movies/morbius/": "Morbius",
+    "movies/madame-web/": "Madame Web",
+    "movies/kraven-the-hunter/": "Kraven the Hunter",
+    "movies/spider-man-into-the-spider-verse/": "Spider-Man: Into the Spider-Verse",
+    "movies/spider-man-beyond-the-spider-verse/": "Spider-Man: Beyond the Spider-Verse",
+    "movies/howard-the-duck/": "Howard the Duck",
+    "movies/the-punisher-1989/": "The Punisher",
+    "movies/captain-america/": "Captain America",
+    "movies/blade/": "Blade",
+    "movies/blade-ii/": "Blade II",
+    "movies/daredevil/": "Daredevil",
+    "movies/hulk/": "Hulk",
+    "movies/the-punisher-2004/": "The Punisher",
+    "movies/blade-trinity/": "Blade: Trinity",
+    "movies/elektra/": "Elektra",
+    "movies/man-thing/": "Man-Thing",
+    "movies/ghost-rider/": "Ghost Rider",
+    "movies/punisher-war-zone/": "Punisher: War Zone",
+    "movies/ghost-rider-spirit-of-vengeance/": "Ghost Rider: Spirit of Vengeance",
+    "shows/jessica-jones/": "Jessica Jones",
+    "shows/luke-cage/": "Luke Cage",
+    "shows/the-punisher/": "The Punisher",
+    "shows/inhumans/": "Inhumans",
+    "shows/legion/": "Legion",
+    "shows/the-gifted/": "The Gifted",
+    "shows/runaways/": "Runaways",
+    "shows/helstrom/": "Helstrom",
+    "shows/spider-man/": "Spider-Man",
+    "shows/x-men-the-animated-series/": "X-Men: The Animated Series",
+    "shows/spider-man-the-animated-series/": "Spider-Man: The Animated Series",
+    "places/vanaheim/": "Vanaheim",
+    "places/alfheim/": "Alfheim",
+    "places/jotunheim/": "Jotunheim",
+    "places/svartalfheim/": "Svartalfheim",
+    "places/nidavellir/": "Nidavellir",
+    "places/muspelheim/": "Muspelheim",
+    "places/niflheim/": "Niflheim",
+    "places/the-kyln/": "The Kyln",
+    "places/titan/": "Titan",
+    "places/zehoberei/": "Zehoberei",
+    "places/sakaar/": "Sakaar",
+    "places/hala/": "Hala",
+    "places/torfa/": "Torfa",
+    "places/aladna/": "Aladna",
+    "places/ego-planet/": "Ego (the planet)",
+    "places/berhert/": "Berhert",
+    "places/contraxia/": "Contraxia",
+    "places/sovereign/": "Sovereign",
+    "places/counter-earth/": "Counter-Earth",
+    "places/lamentis-1/": "Lamentis-1",
+    "places/madripoor/": "Madripoor",
+    "places/celestial-island/": "Celestial Island",
+    "places/the-raft/": "The Raft",
+    "places/soul-world/": "The Soul World",
+    "places/noor-dimension/": "The Noor Dimension",
+    "places/tva/": "The TVA"
+  },
+  "journeyArtifacts": [
+    "encyclopedia/space-stone/",
+    "encyclopedia/mind-stone/",
+    "encyclopedia/reality-stone/",
+    "encyclopedia/power-stone/",
+    "encyclopedia/time-stone/",
+    "encyclopedia/soul-stone/",
+    "encyclopedia/lokis-scepter/",
+    "encyclopedia/the-orb/",
+    "encyclopedia/nano-gauntlet/",
+    "encyclopedia/cloak-of-levitation/",
+    "encyclopedia/yaka-arrow/",
+    "encyclopedia/kimoyo-beads/",
+    "encyclopedia/heart-shaped-herb/",
+    "encyclopedia/black-panther-suit/",
+    "encyclopedia/iron-man-armor/",
+    "encyclopedia/war-machine-armor/",
+    "encyclopedia/widows-bite/",
+    "encyclopedia/bucky-metal-arm/",
+    "encyclopedia/ant-man-suit/",
+    "encyclopedia/wasp-suit/",
+    "encyclopedia/tempad/",
+    "encyclopedia/pruning-baton/",
+    "encyclopedia/gungnir/",
+    "encyclopedia/eternal-flame/",
+    "encyclopedia/mjolnir/",
+    "encyclopedia/stormbreaker/",
+    "encyclopedia/captain-america-shield/",
+    "encyclopedia/tesseract/",
+    "encyclopedia/infinity-gauntlet/",
+    "encyclopedia/eye-of-agamotto/"
+  ],
+  "journeyCharacters": [
+    "characters/iron-man/",
+    "characters/captain-america-steve-rogers/",
+    "characters/captain-america-sam-wilson/",
+    "characters/loki/",
+    "characters/scarlet-witch/",
+    "characters/vision/",
+    "characters/doctor-strange/",
+    "characters/thor/",
+    "characters/black-widow/",
+    "characters/shuri/",
+    "characters/spider-man/",
+    "characters/spider-man-tobey-maguire/",
+    "characters/spider-man-andrew-garfield/",
+    "characters/mister-fantastic/",
+    "characters/invisible-woman/",
+    "characters/beast/"
+  ],
+  "graphEntries": [
+    "characters/abraham-erskine/",
+    "characters/agatha-harkness/",
+    "characters/america-chavez/",
+    "characters/ant-man/",
+    "characters/beast/",
+    "characters/black-panther-tchalla/",
+    "characters/black-widow/",
+    "characters/captain-america-sam-wilson/",
+    "characters/captain-america-steve-rogers/",
+    "characters/captain-marvel/",
+    "characters/colossus/",
+    "characters/cyclops/",
+    "characters/deadpool/",
+    "characters/doctor-strange/",
+    "characters/gamora/",
+    "characters/hank-pym/",
+    "characters/hela/",
+    "characters/ho-yinsen/",
+    "characters/howard-stark/",
+    "characters/hulk/",
+    "characters/human-torch/",
+    "characters/iceman/",
+    "characters/invisible-woman/",
+    "characters/iron-man/",
+    "characters/ironheart/",
+    "characters/isaiah-bradley/",
+    "characters/jane-foster/",
+    "characters/janet-van-dyne/",
+    "characters/jean-grey-mcu/",
+    "characters/kitty-pryde/",
+    "characters/layla-el-faouly/",
+    "characters/loki/",
+    "characters/magneto/",
+    "characters/mister-fantastic/",
+    "characters/mobius-m-mobius/",
+    "characters/monica-rambeau/",
+    "characters/moon-knight/",
+    "characters/ms-marvel/",
+    "characters/mysterio/",
+    "characters/mystique/",
+    "characters/nightcrawler/",
+    "characters/odin/",
+    "characters/professor-x/",
+    "characters/red-hulk/",
+    "characters/red-skull/",
+    "characters/rocket/",
+    "characters/rogue/",
+    "characters/ronan-the-accuser/",
+    "characters/scarlet-witch/",
+    "characters/shang-chi/",
+    "characters/she-hulk/",
+    "characters/shuri/",
+    "characters/spider-man-andrew-garfield/",
+    "characters/spider-man-tobey-maguire/",
+    "characters/spider-man/",
+    "characters/star-lord/",
+    "characters/storm/",
+    "characters/sylvie/",
+    "characters/the-ancient-one/",
+    "characters/the-thing/",
+    "characters/the-wasp/",
+    "characters/thor/",
+    "characters/ultron/",
+    "characters/venom/",
+    "characters/vision/",
+    "characters/war-machine/",
+    "characters/wiccan/",
+    "characters/winter-soldier/",
+    "characters/wolverine/",
+    "characters/wong/",
+    "characters/yelena-belova/",
+    "characters/yondu-udonta/",
+    "encyclopedia/adamantium/",
+    "encyclopedia/aim/",
+    "encyclopedia/ammit/",
+    "encyclopedia/anchor-beings/",
+    "encyclopedia/ant-man-suit/",
+    "encyclopedia/arc-reactor/",
+    "encyclopedia/artificial-intelligence/",
+    "encyclopedia/asgardians/",
+    "encyclopedia/astral-projection/",
+    "encyclopedia/avengers-civil-war/",
+    "encyclopedia/avengers-tower/",
+    "encyclopedia/avengers/",
+    "encyclopedia/barf/",
+    "encyclopedia/battle-of-earth/",
+    "encyclopedia/battle-of-new-york/",
+    "encyclopedia/battle-of-sokovia/",
+    "encyclopedia/battle-of-wakanda/",
+    "encyclopedia/baxter-building/",
+    "encyclopedia/benatar/",
+    "encyclopedia/bifrost/",
+    "encyclopedia/black-order/",
+    "encyclopedia/black-panther-suit/",
+    "encyclopedia/blackbird/",
+    "encyclopedia/blip/",
+    "encyclopedia/bloodstone/",
+    "encyclopedia/book-of-vishanti/",
+    "encyclopedia/bowie/",
+    "encyclopedia/brotherhood-of-mutants/",
+    "encyclopedia/bucky-metal-arm/",
+    "encyclopedia/canon-events/",
+    "encyclopedia/captain-america-shield/",
+    "encyclopedia/casket-of-ancient-winters/",
+    "encyclopedia/castle-doom/",
+    "encyclopedia/celestials/",
+    "encyclopedia/cerebro/",
+    "encyclopedia/chaos-magic/",
+    "encyclopedia/chitauri/",
+    "encyclopedia/cloak-of-levitation/",
+    "encyclopedia/cosmic-ray-exposure/",
+    "encyclopedia/cross-universe-portals/",
+    "encyclopedia/damage-control/",
+    "encyclopedia/dark-elves/",
+    "encyclopedia/darkhold/",
+    "encyclopedia/defenders/",
+    "encyclopedia/deviants/",
+    "encyclopedia/divine-avatars/",
+    "encyclopedia/divine-pantheons/",
+    "encyclopedia/dora-milaje/",
+    "encyclopedia/dormammu/",
+    "encyclopedia/dreamwalking/",
+    "encyclopedia/dweller-in-darkness/",
+    "encyclopedia/ebony-blade/",
+    "encyclopedia/edith/",
+    "encyclopedia/ennead/",
+    "encyclopedia/eternal-flame/",
+    "encyclopedia/eternals/",
+    "encyclopedia/eternity/",
+    "encyclopedia/excelsior/",
+    "encyclopedia/extremis/",
+    "encyclopedia/eye-of-agamotto/",
+    "encyclopedia/fall-of-shield/",
+    "encyclopedia/fantastic-four/",
+    "encyclopedia/fantasticar/",
+    "encyclopedia/flag-smashers/",
+    "encyclopedia/franklin-richards/",
+    "encyclopedia/friday-ai/",
+    "encyclopedia/frost-giants/",
+    "encyclopedia/future-foundation/",
+    "encyclopedia/galactus-crisis-earth-828/",
+    "encyclopedia/gamma-enhancement/",
+    "encyclopedia/global-repatriation-council/",
+    "encyclopedia/great-protector/",
+    "encyclopedia/guardians-of-the-galaxy/",
+    "encyclopedia/gungnir/",
+    "encyclopedia/hammer-industries/",
+    "encyclopedia/heart-shaped-herb/",
+    "encyclopedia/helicarrier/",
+    "encyclopedia/herbie/",
+    "encyclopedia/hydra/",
+    "encyclopedia/illuminati/",
+    "encyclopedia/incursions/",
+    "encyclopedia/infinity-gauntlet/",
+    "encyclopedia/invisibility-force-fields/",
+    "encyclopedia/iron-man-armor/",
+    "encyclopedia/jabari/",
+    "encyclopedia/jarvis-ai/",
+    "encyclopedia/jump-points/",
+    "encyclopedia/khonshu/",
+    "encyclopedia/kimoyo-beads/",
+    "encyclopedia/kingpin-network/",
+    "encyclopedia/knull/",
+    "encyclopedia/kree/",
+    "encyclopedia/latveria/",
+    "encyclopedia/latverian-witches/",
+    "encyclopedia/light-power-entanglement/",
+    "encyclopedia/light-speed-engine/",
+    "encyclopedia/lokis-scepter/",
+    "encyclopedia/masters-of-the-mystic-arts/",
+    "encyclopedia/midland-circle/",
+    "encyclopedia/milano/",
+    "encyclopedia/mind-stone/",
+    "encyclopedia/mjolnir/",
+    "encyclopedia/mutant-cure/",
+    "encyclopedia/mutants/",
+    "encyclopedia/nano-gauntlet/",
+    "encyclopedia/necrosword/",
+    "encyclopedia/new-avengers-formation/",
+    "encyclopedia/new-avengers/",
+    "encyclopedia/nexus-events/",
+    "encyclopedia/nova-corps/",
+    "encyclopedia/oscorp/",
+    "encyclopedia/oxe-group/",
+    "encyclopedia/phoenix-manifestations/",
+    "encyclopedia/power-cosmic/",
+    "encyclopedia/power-stone/",
+    "encyclopedia/project-insight/",
+    "encyclopedia/project-pegasus/",
+    "encyclopedia/pruning-baton/",
+    "encyclopedia/pym-particles/",
+    "encyclopedia/pym-technologies/",
+    "encyclopedia/quantum-bands/",
+    "encyclopedia/quantum-technology/",
+    "encyclopedia/quinjet/",
+    "encyclopedia/ragnarok/",
+    "encyclopedia/rand-enterprises/",
+    "encyclopedia/ravagers/",
+    "encyclopedia/reality-stone/",
+    "encyclopedia/red-room/",
+    "encyclopedia/ronin-period/",
+    "encyclopedia/roxxon/",
+    "encyclopedia/saber/",
+    "encyclopedia/sam-wilson-captain-america/",
+    "encyclopedia/sanctuary-ii/",
+    "encyclopedia/sanctum-sanctorum/",
+    "encyclopedia/sentinels/",
+    "encyclopedia/sentry-project/",
+    "encyclopedia/shield/",
+    "encyclopedia/skrulls/",
+    "encyclopedia/sling-rings/",
+    "encyclopedia/sokovia-accords/",
+    "encyclopedia/sorcerer-supreme/",
+    "encyclopedia/soul-stone/",
+    "encyclopedia/space-stone/",
+    "encyclopedia/spider-society/",
+    "encyclopedia/stark-industries/",
+    "encyclopedia/stark-nanotechnology/",
+    "encyclopedia/stormbreaker/",
+    "encyclopedia/super-soldier-serum/",
+    "encyclopedia/sword/",
+    "encyclopedia/symbiote-codex/",
+    "encyclopedia/symbiotes/",
+    "encyclopedia/telekinesis/",
+    "encyclopedia/telepathy/",
+    "encyclopedia/tempad/",
+    "encyclopedia/temporal-aura-extractor/",
+    "encyclopedia/temporal-loom/",
+    "encyclopedia/ten-rings-artifact/",
+    "encyclopedia/ten-rings-organisation/",
+    "encyclopedia/terrigenesis/",
+    "encyclopedia/tesseract/",
+    "encyclopedia/the-hand/",
+    "encyclopedia/the-orb/",
+    "encyclopedia/the-snap/",
+    "encyclopedia/time-heist/",
+    "encyclopedia/time-ripper/",
+    "encyclopedia/time-slipping/",
+    "encyclopedia/time-stone/",
+    "encyclopedia/time-variance-authority/",
+    "encyclopedia/tracksuit-mafia/",
+    "encyclopedia/triskelion/",
+    "encyclopedia/universal-weapon/",
+    "encyclopedia/ushabti/",
+    "encyclopedia/vibranium/",
+    "encyclopedia/wakanda-talokan-conflict/",
+    "encyclopedia/wakandan-succession-crisis/",
+    "encyclopedia/war-dogs/",
+    "encyclopedia/war-machine-armor/",
+    "encyclopedia/wasp-suit/",
+    "encyclopedia/watchers/",
+    "encyclopedia/weapon-x/",
+    "encyclopedia/westview-hex/",
+    "encyclopedia/widows-bite/",
+    "encyclopedia/witch-covens/",
+    "encyclopedia/witchcraft-runes/",
+    "encyclopedia/world-ship/",
+    "encyclopedia/x-men/",
+    "encyclopedia/xaviers-school/",
+    "encyclopedia/xenophages/",
+    "encyclopedia/yaka-arrow/",
+    "encyclopedia/yancy-street/",
+    "movies/ant-man-and-the-wasp-quantumania/",
+    "movies/ant-man-and-the-wasp/",
+    "movies/ant-man/",
+    "movies/avengers-age-of-ultron/",
+    "movies/avengers-doomsday/",
+    "movies/avengers-endgame/",
+    "movies/avengers-infinity-war/",
+    "movies/black-panther-wakanda-forever/",
+    "movies/black-panther/",
+    "movies/black-widow/",
+    "movies/captain-america-brave-new-world/",
+    "movies/captain-america-civil-war/",
+    "movies/captain-america-the-first-avenger/",
+    "movies/captain-america-the-winter-soldier/",
+    "movies/captain-marvel/",
+    "movies/dark-phoenix/",
+    "movies/deadpool-2/",
+    "movies/deadpool-and-wolverine/",
+    "movies/deadpool/",
+    "movies/doctor-strange-in-the-multiverse-of-madness/",
+    "movies/doctor-strange/",
+    "movies/eternals/",
+    "movies/guardians-of-the-galaxy-vol-2/",
+    "movies/guardians-of-the-galaxy-vol-3/",
+    "movies/guardians-of-the-galaxy/",
+    "movies/iron-man-2/",
+    "movies/iron-man-3/",
+    "movies/iron-man/",
+    "movies/logan/",
+    "movies/shang-chi-and-the-legend-of-the-ten-rings/",
+    "movies/spider-man-2/",
+    "movies/spider-man-3/",
+    "movies/spider-man-across-the-spider-verse/",
+    "movies/spider-man-brand-new-day/",
+    "movies/spider-man-far-from-home/",
+    "movies/spider-man-homecoming/",
+    "movies/spider-man-no-way-home/",
+    "movies/spider-man/",
+    "movies/the-amazing-spider-man-2/",
+    "movies/the-amazing-spider-man/",
+    "movies/the-avengers/",
+    "movies/the-fantastic-four-first-steps/",
+    "movies/the-incredible-hulk/",
+    "movies/the-marvels/",
+    "movies/thor-love-and-thunder/",
+    "movies/thor-ragnarok/",
+    "movies/thor-the-dark-world/",
+    "movies/thor/",
+    "movies/thunderbolts/",
+    "movies/venom-let-there-be-carnage/",
+    "movies/venom-the-last-dance/",
+    "movies/venom/",
+    "movies/x-men-apocalypse/",
+    "movies/x-men-days-of-future-past/",
+    "movies/x-men-first-class/",
+    "movies/x-men-origins-wolverine/",
+    "movies/x-men-the-last-stand/",
+    "movies/x-men/",
+    "movies/x2-x-men-united/",
+    "places/asgard/",
+    "places/astral-dimension/",
+    "places/avengers-compound/",
+    "places/dark-dimension/",
+    "places/kamar-taj/",
+    "places/knowhere/",
+    "places/mirror-dimension/",
+    "places/morag/",
+    "places/new-asgard/",
+    "places/new-york-city/",
+    "places/omnipotence-city/",
+    "places/quantum-realm/",
+    "places/sokovia/",
+    "places/ta-lo/",
+    "places/talokan/",
+    "places/the-duat/",
+    "places/the-void/",
+    "places/valhalla/",
+    "places/vormir/",
+    "places/wakanda/",
+    "places/westview/",
+    "places/witches-road/",
+    "places/xandar/",
+    "shows/agatha-all-along/",
+    "shows/agent-carter/",
+    "shows/agents-of-shield/",
+    "shows/cloak-and-dagger/",
+    "shows/daredevil/",
+    "shows/echo/",
+    "shows/eyes-of-wakanda/",
+    "shows/hawkeye/",
+    "shows/iron-fist/",
+    "shows/loki-season-1/",
+    "shows/loki-season-2/",
+    "shows/moon-knight/",
+    "shows/ms-marvel/",
+    "shows/secret-invasion/",
+    "shows/she-hulk-attorney-at-law/",
+    "shows/the-defenders/",
+    "shows/the-falcon-and-the-winter-soldier/",
+    "shows/the-guardians-of-the-galaxy-holiday-special/",
+    "shows/visionquest/",
+    "shows/wandavision/",
+    "shows/werewolf-by-night/",
+    "shows/x-men-97/"
+  ]
+}

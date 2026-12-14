@@ -117,6 +117,29 @@ with sync_playwright() as pw:
         assert 'Tom Holland' in page.locator('.nj-panel h2').first.inner_text()
         assert page.locator('#nj-watch article').count()>0
     test('M33/M34 comparison, tracks, selection and viewing links',nexus_journeys)
+
+    def nexus_events_atlas():
+        go('/marvel-events/?entry=encyclopedia/the-snap/')
+        page.locator('#ne-panel[data-ne-selected="encyclopedia/the-snap/"]').wait_for(timeout=10000)
+        assert page.locator('#ne-chains article').count()==5
+        page.locator('#ne-category').select_option('earth828')
+        assert page.locator('#ne-list button').count()==1
+        assert 'Galactus' in page.locator('#ne-panel h3').inner_text()
+        page.locator('#ne-reset').click()
+        assert page.locator('#ne-list button').count()==18
+        go('/places/?entry=places/wakanda/')
+        page.locator('#ne-panel[data-ne-selected="places/wakanda/"]').wait_for(timeout=10000)
+        assert page.locator('#ne-panel a').filter(has_text='Wakanda').count()>0
+        page.locator('#ne-category').select_option('headquarters')
+        assert page.locator('#ne-list button').count()==6
+        page.locator('#ne-scope').select_option('earth828')
+        assert page.locator('#ne-list button').count()==1
+        assert 'Baxter' in page.locator('#ne-panel h3').inner_text()
+        page.locator('#ne-reset').click()
+        assert page.locator('#ne-list button').count()==55
+        page.locator('#ne-q').fill('Wakanda')
+        assert page.locator('#ne-list button').count()>0
+    test('M35/M36 event and location filters, chains and deep links',nexus_events_atlas)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -174,6 +197,24 @@ with sync_playwright() as pw:
         checks.append({'test':'M33/M34 mobile comparison and overflow','pass':True})
     except Exception as e:
         checks.append({'test':'M33/M34 mobile comparison and overflow','pass':False,'detail':str(e)[:500]})
+    try:
+        mobile_current[0]='/places/'
+        m.goto(base+'/places/?entry=places/wakanda/',wait_until='load')
+        m.locator('#ne-panel[data-ne-selected="places/wakanda/"]').wait_for(timeout=10000)
+        m.locator('#ne-category').select_option('headquarters')
+        assert m.locator('#ne-list button').count()==6
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.locator('#advanced-atlas').screenshot(path=str(OUT/'advanced-atlas-mobile.png'))
+        mobile_current[0]='/marvel-events/'
+        m.goto(base+'/marvel-events/',wait_until='load')
+        m.locator('#ne-chains article').first.wait_for(timeout=10000)
+        m.locator('#ne-chains button').first.tap()
+        assert m.locator('#ne-panel[data-ne-selected="encyclopedia/battle-of-sokovia/"]').count()==1
+        assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+        m.locator('#advanced-events').screenshot(path=str(OUT/'event-explorer-mobile.png'))
+        checks.append({'test':'M35/M36 mobile filters and overflow','pass':True})
+    except Exception as e:
+        checks.append({'test':'M35/M36 mobile filters and overflow','pass':False,'detail':str(e)[:500]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))

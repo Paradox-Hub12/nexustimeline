@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "1ac883872f6722fef329e215d4a5f580f3d71ec3",
+  "events": 18,
+  "locations": 55,
+  "location_dossiers": 49,
+  "headquarters": 6,
+  "chains": [
+    {
+      "id": "accountability",
+      "name": "From Sokovia to Civil War",
+      "description": "Destruction prompts oversight; the debate fractures the team.",
+      "steps": [
+        "encyclopedia/battle-of-sokovia/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers-civil-war/"
+      ],
+      "kind": "Consequence chain"
+    },
+    {
+      "id": "infinity",
+      "name": "The Infinity Saga turning point",
+      "description": "A failed defense and the Snap lead to attempts at restoration and a final confrontation. The Blip spans years rather than one instant.",
+      "steps": [
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/blip/",
+        "encyclopedia/battle-of-earth/"
+      ],
+      "kind": "Selected story sequence"
+    },
+    {
+      "id": "wakanda",
+      "name": "Wakanda's changing role",
+      "description": "Three distinct crises show changes in the nation's leadership, alliances and relationship with the world.",
+      "steps": [
+        "encyclopedia/wakandan-succession-crisis/",
+        "encyclopedia/battle-of-wakanda/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "kind": "Thematic connection"
+    },
+    {
+      "id": "legacy",
+      "name": "The Captain America legacy",
+      "description": "The Avengers' split, Endgame and Sam's choice are linked story contexts, not an exhaustive biography.",
+      "steps": [
+        "encyclopedia/avengers-civil-war/",
+        "encyclopedia/battle-of-earth/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "kind": "Character and mantle journey"
+    },
+    {
+      "id": "aftermath",
+      "name": "Life after the Snap",
+      "description": "The disappearances and return shape different personal and political stories. The listed stories are related, not necessarily a strict chronology.",
+      "steps": [
+        "encyclopedia/the-snap/",
+        "encyclopedia/ronin-period/",
+        "encyclopedia/blip/",
+        "encyclopedia/westview-hex/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "kind": "Thematic connection"
+    }
+  ],
+  "location_event_links": 20,
+  "scope": "Derived from existing Atlas, event and journey registers. Related settings and thematic chains do not assert that all events occurred at those places or every entity appeared. No future plot or exact fictional coordinates inferred.",
+  "source_registers": [
+    "audit/encyclopedia-batches-12-13.json",
+    "docs/places/index.html",
+    "docs/assets/nexus-journeys.json",
+    "docs/assets/relationship-seed.json"
+  ],
+  "qa": "All generated data routes checked; browser tests added; full factual and browser verification pending."
+}

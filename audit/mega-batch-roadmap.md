@@ -21,3 +21,7 @@ M31 and M32: dedicated multiverse map and relationship explorer, source-labelled
 ## Batch F — 14 December 2026
 
 M33+M34: interactive artifact histories and character journeys, selected track comparisons, version boundaries, connected viewing routes, archive/navigation integrations and browser tests. 30 artifacts and 16 character profiles. Next: M35+M36 event explorer and advanced Atlas.
+
+## Batch G — 14 December 2026
+
+M35+M36: advanced interactive event and Atlas filters in existing routes, 18 event summaries, five editorial chains, 49 locations and six headquarters in one directory, deep links and journey integration. Preserves original directory and diagrams. Next: M37+M38 universe comparisons and personalized watch planner.
