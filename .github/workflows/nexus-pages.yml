@@ -8,7 +8,7 @@ on:
     paths:
       - 'docs/**'
       - '.github/workflows/nexus-pages.yml'
-      - 'Nexus-Timeline-Comic-Pop-GitHub-Pages.zip'
+      - 'scripts/**'
 
 concurrency:
   group: nexus-pages
@@ -30,84 +30,6 @@ jobs:
         with:
           ref: main
 
-      - name: Extract Milestone 22 website
-        shell: bash
-        run: |
-          set -euo pipefail
-
-          if [ ! -f docs/index.html ]; then
-
-            if [ -e docs ]; then
-              echo "Existing docs folder is incomplete."
-              exit 1
-            fi
-
-            python3 - <<'PY'
-          from pathlib import Path, PurePosixPath
-          import shutil
-          import stat
-          import zipfile
-
-          archive = "Nexus-Timeline-Comic-Pop-GitHub-Pages.zip"
-
-          with zipfile.ZipFile(archive) as z:
-              entries = z.infolist()
-
-              roots = {
-                  PurePosixPath(i.filename).parent
-                  for i in entries
-                  if PurePosixPath(i.filename).name == "index.html"
-                  and PurePosixPath(i.filename).parent.name == "docs"
-              }
-
-              if len(roots) != 1:
-                  raise ValueError("Expected one docs/index.html")
-
-              root = roots.pop()
-
-              for i in entries:
-                  p = PurePosixPath(i.filename)
-
-                  if p.is_absolute() or ".." in p.parts or "\\" in i.filename:
-                      raise ValueError("Unsafe archive path")
-
-                  if not p.is_relative_to(root):
-                      continue
-
-                  if stat.S_ISLNK(i.external_attr >> 16):
-                      raise ValueError("Symlink not permitted")
-
-                  rel = p.relative_to(root)
-
-                  if not rel.parts:
-                      continue
-
-                  dest = Path("docs").joinpath(*rel.parts)
-
-                  if i.is_dir():
-                      dest.mkdir(parents=True, exist_ok=True)
-                  else:
-                      dest.parent.mkdir(parents=True, exist_ok=True)
-                      with z.open(i) as src, dest.open("wb") as dst:
-                          shutil.copyfileobj(src, dst)
-
-          print("Website extracted successfully")
-          PY
-
-            test -s docs/index.html
-            touch docs/.nojekyll
-
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-            git add -f docs
-            git commit -m "Import Nexus Timeline Milestone 22"
-            git push origin HEAD:main
-
-          else
-            echo "Website already extracted."
-          fi
-
       - name: Verify website files
         run: |
           test -s docs/index.html
@@ -116,6 +38,23 @@ jobs:
           echo "Total website files:"
           find docs -type f | wc -l
 
+      - name: Normalize legacy source markup
+        run: |
+          python3 scripts/clean_site.py
+          python3 scripts/audit_site.py
+          python3 -c "import json; s=json.load(open('audit-results/summary.json')); assert not s['issues_by_severity'].get('error',0), s; assert not s['issues_by_type'].get('legacy_spoiler_markup',0), s"
+
+      - name: Save normalized source to main
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- docs)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs
+            git commit -m "Normalize legacy archive markup and navigation"
+            git push origin HEAD:main
+          fi
+
       - name: Generate Comic Pop sharing previews
         run: |
           python3 -m pip install --disable-pip-version-check Pillow==11.3.0
@@ -123,6 +62,13 @@ jobs:
 
       - name: Milestone 29 site-wide content and technical audit
         run: python3 scripts/audit_site.py
+
+      - name: Local Chromium browser smoke audit
+        continue-on-error: true
+        run: |
+          python3 -m pip install --disable-pip-version-check playwright==1.56.0
+          python3 -m playwright install chromium
+          python3 scripts/browser_smoke.py
 
       - name: Save audit reports
         uses: actions/upload-artifact@v4

@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Browser smoke coverage of every HTML route, plus representative interactions."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from functools import partial
+from threading import Thread
+import json,os,traceback
+ROOT=Path('docs').resolve()
+OUT=Path('audit-results'); OUT.mkdir(exist_ok=True)
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self,*a):pass
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT)))
+Thread(target=server.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{server.server_port}'
+routes=['/'+(p.relative_to(ROOT).as_posix()[:-10] if p.name=='index.html' else p.relative_to(ROOT).as_posix()) for p in sorted(ROOT.rglob('*.html'))]
+issues=[]; checks=[]
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(headless=True,args=['--no-sandbox'])
+    ctx=browser.new_context(viewport={'width':1440,'height':900},service_workers='block')
+    # External fonts/media aren't necessary for local runtime verification.
+    ctx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
+    page=ctx.new_page(); current=['']
+    page.on('pageerror',lambda e:issues.append({'page':current[0],'type':'javascript_runtime','detail':str(e)[:500]}))
+    page.on('response',lambda r:issues.append({'page':current[0],'type':'local_http_error','detail':str(r.status)+' '+r.url}) if r.url.startswith(base) and r.status>=400 and not r.url.endswith('/favicon.ico') else None)
+    for route in routes:
+        current[0]=route
+        try:
+            page.goto(base+route,wait_until='load',timeout=15000)
+            if page.locator('main').count()!=1:issues.append({'page':route,'type':'main_count','detail':str(page.locator('main').count())})
+            if page.locator('details.n11-spoiler,details.n3-spoiler').count():issues.append({'page':route,'type':'old_spoiler','detail':'Legacy markup visible'})
+            if page.locator('#main-tabs').count() and not page.locator('#main-tabs a[href="/fan-theories/"]').count():issues.append({'page':route,'type':'missing_navigation','detail':'Fan theories tab absent'})
+            if page.evaluate('document.documentElement.scrollWidth > innerWidth+4'):issues.append({'page':route,'type':'desktop_overflow','detail':'Horizontal overflow'})
+        except Exception as e:issues.append({'page':route,'type':'navigation_error','detail':str(e)[:500]})
+    def test(name,fn):
+        try:fn();checks.append({'test':name,'pass':True})
+        except Exception as e:checks.append({'test':name,'pass':False,'detail':str(e)[:500]})
+    def go(route):
+        current[0]=route;page.goto(base+route,wait_until='load')
+    def watch():
+        go('/my-nexus/movies/')
+        card=page.locator('[data-mn-title="movies/iron-man/"]')
+        card.locator('[data-set="watched"]').click()
+        assert card.get_attribute('data-mn-state')=='watched'
+        go('/my-nexus/watched/')
+        assert page.locator('[data-mn-title="movies/iron-man/"]').is_visible()
+    def planner():
+        go('/watch-planner/')
+        assert page.locator('#n3-plan-list article').count()>0
+        assert page.locator('#n5-plan-status').inner_text().strip()
+    def theory():
+        go('/fan-theories/')
+        card=page.locator('.ft-card').first
+        card.locator('[data-ft-pick="yes"]').click()
+        page.reload(wait_until='load')
+        assert page.locator('.ft-card').first.locator('[data-ft-pick="yes"]').get_attribute('aria-pressed')=='true'
+    def explained():
+        go('/explained/')
+        assert page.locator('#main-tabs a[href="/explained/"]').get_attribute('aria-current')=='page'
+    for name,fn in [('watch history across collections',watch),('planner populates',planner),('theory prediction persistence',theory),('explained navigation',explained)]:test(name,fn)
+    mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
+    mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
+    m=mobile.new_page()
+    for route in ['/','/my-nexus/','/my-nexus/movies/','/watch-planner/','/fan-theories/','/doomsday-character-guide/','/characters/iron-man/','/movies/avengers-endgame/','/explained/','/release-calendar/']:
+        try:
+            m.goto(base+route,wait_until='load')
+            if m.evaluate('document.documentElement.scrollWidth > innerWidth+4'):issues.append({'page':route,'type':'mobile_overflow','detail':'Horizontal overflow at 390px'})
+        except Exception as e:issues.append({'page':route,'type':'mobile_navigation_error','detail':str(e)[:500]})
+    browser.close()
+report={'desktop_routes':len(routes),'mobile_samples':10,'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
+(OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
+print('M29 BROWSER SMOKE',json.dumps({'desktop_routes':len(routes),'mobile_samples':10,'issue_count':len(issues),'issues_sample':issues[:20],'interactions':checks}))
