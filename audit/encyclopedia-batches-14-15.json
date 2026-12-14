@@ -1,0 +1,897 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "d9de7f332de022c499b334cbd11798bbe41fc236",
+  "scope": "Supporting characters, artifact dossiers and dedicated artifact archive",
+  "artifacts": [
+    {
+      "id": "space-stone",
+      "name": "Space Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/captain-america-the-first-avenger/",
+        "movies/the-avengers/",
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/tesseract/",
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/time-heist/",
+        "characters/loki/"
+      ],
+      "journey": [
+        "Asgardian custody and concealment on Earth",
+        "HYDRA → Howard Stark and S.H.I.E.L.D.",
+        "Loki uses the Tesseract; it returns to Asgard",
+        "Thanos extracts the stone; main stone later reduced to atoms"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "mind-stone",
+      "name": "Mind Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/lokis-scepter/",
+        "characters/vision/",
+        "characters/ultron/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "journey": [
+        "Thanos → Loki’s scepter",
+        "Scepter recovered; HYDRA experimentation",
+        "Stone placed in Vision",
+        "Thanos takes the stone; later reduced to atoms"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "reality-stone",
+      "name": "Reality Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/thor-the-dark-world/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "characters/jane-foster/",
+        "encyclopedia/dark-elves/",
+        "places/knowhere/",
+        "encyclopedia/infinity-gauntlet/"
+      ],
+      "journey": [
+        "Dark Elves and the ancient conflict",
+        "Jane Foster encounters the Aether",
+        "Asgardians entrust it to the Collector",
+        "Thanos acquires it; main stone later reduced to atoms"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "power-stone",
+      "name": "Power Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/the-orb/",
+        "encyclopedia/nova-corps/",
+        "places/morag/",
+        "places/xandar/",
+        "characters/ronan-the-accuser/"
+      ],
+      "journey": [
+        "Orb on Morag",
+        "Guardians and Ronan contest custody",
+        "Nova Corps safeguards it on Xandar",
+        "Thanos acquires it; later reduced to atoms"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "time-stone",
+      "name": "Time Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/eye-of-agamotto/",
+        "encyclopedia/dormammu/",
+        "characters/doctor-strange/",
+        "encyclopedia/time-heist/"
+      ],
+      "journey": [
+        "Masters of the Mystic Arts safeguard it",
+        "Strange uses it against Dormammu",
+        "Strange hands it to Thanos",
+        "Main stone reduced to atoms; alternate version returned"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "soul-stone",
+      "name": "Soul Stone",
+      "type": "Infinity Stone",
+      "appearances": [
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "places/vormir/",
+        "characters/red-skull/",
+        "characters/gamora/",
+        "characters/black-widow/",
+        "encyclopedia/time-heist/"
+      ],
+      "journey": [
+        "Guarded on Vormir",
+        "Thanos acquires it following Gamora’s death",
+        "Main stone reduced to atoms",
+        "Earlier stone acquired through Natasha’s sacrifice and returned"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "lokis-scepter",
+      "name": "Loki’s scepter",
+      "type": "Cosmic artifact",
+      "appearances": [
+        "movies/the-avengers/",
+        "movies/avengers-age-of-ultron/"
+      ],
+      "related": [
+        "encyclopedia/mind-stone/",
+        "characters/loki/",
+        "encyclopedia/hydra/",
+        "characters/vision/"
+      ],
+      "journey": [
+        "Thanos supplies it to Loki",
+        "Avengers recover it",
+        "HYDRA studies it",
+        "Stone extracted for Vision"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "the-orb",
+      "name": "The Orb",
+      "type": "Cosmic artifact",
+      "appearances": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/power-stone/",
+        "places/morag/",
+        "characters/star-lord/",
+        "encyclopedia/nova-corps/"
+      ],
+      "journey": [
+        "Found on Morag",
+        "Quill and the Guardians",
+        "Ronan extracts the Power Stone",
+        "Later custody of empty container uncertain"
+      ],
+      "sources": [
+        "https://www.gamesradar.com/infinity-stones-how-many-are-there/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "nano-gauntlet",
+      "name": "Nano Gauntlet",
+      "type": "Technology",
+      "appearances": [
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "encyclopedia/infinity-gauntlet/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/battle-of-earth/",
+        "characters/iron-man/",
+        "characters/hulk/"
+      ],
+      "journey": [
+        "Built by the Avengers",
+        "Banner performs restoration",
+        "Contested in the final battle",
+        "Stones transferred to Tony’s armor"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Infinity_Stones",
+        "https://d23.com/a-to-z/avengers-endgame-film/",
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "cloak-of-levitation",
+      "name": "Cloak of Levitation",
+      "type": "Mystic relic",
+      "appearances": [
+        "movies/doctor-strange/",
+        "movies/avengers-infinity-war/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/"
+      ],
+      "related": [
+        "characters/doctor-strange/",
+        "encyclopedia/sanctum-sanctorum/",
+        "encyclopedia/masters-of-the-mystic-arts/"
+      ],
+      "journey": [
+        "Stored at the New York Sanctum",
+        "Chooses Strange",
+        "Assists in subsequent encounters"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "yaka-arrow",
+      "name": "Yaka arrow",
+      "type": "Technology",
+      "appearances": [
+        "movies/guardians-of-the-galaxy/",
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/guardians-of-the-galaxy-vol-3/"
+      ],
+      "related": [
+        "characters/yondu-udonta/",
+        "characters/rocket/",
+        "encyclopedia/ravagers/"
+      ],
+      "journey": [
+        "Yondu’s weapon",
+        "Kraglin receives the fin after Yondu’s death",
+        "Kraglin develops control"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "kimoyo-beads",
+      "name": "Kimoyo beads",
+      "type": "Technology",
+      "appearances": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/",
+        "movies/avengers-infinity-war/"
+      ],
+      "related": [
+        "places/wakanda/",
+        "encyclopedia/vibranium/",
+        "characters/shuri/"
+      ],
+      "journey": [
+        "Wakandan technological network",
+        "Used during the succession crisis",
+        "Used in later Wakandan stories"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "heart-shaped-herb",
+      "name": "Heart-shaped herb",
+      "type": "Biological artifact",
+      "appearances": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/"
+      ],
+      "related": [
+        "characters/black-panther-tchalla/",
+        "characters/shuri/",
+        "encyclopedia/vibranium/",
+        "places/wakanda/"
+      ],
+      "journey": [
+        "Traditional Wakandan cultivation",
+        "Used in succession rituals",
+        "Stock destroyed under Killmonger",
+        "Synthetic version created by Shuri"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "black-panther-suit",
+      "name": "Black Panther suit",
+      "type": "Technology",
+      "appearances": [
+        "movies/black-panther/",
+        "movies/black-panther-wakanda-forever/",
+        "movies/captain-america-civil-war/"
+      ],
+      "related": [
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/vibranium/",
+        "characters/shuri/",
+        "characters/black-panther-tchalla/"
+      ],
+      "journey": [
+        "Earlier suit used by T’Challa",
+        "Shuri develops updated suit",
+        "Shuri uses a later version"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "iron-man-armor",
+      "name": "Iron Man armor",
+      "type": "Technology",
+      "appearances": [
+        "movies/iron-man/",
+        "movies/iron-man-3/",
+        "movies/avengers-infinity-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "characters/iron-man/",
+        "encyclopedia/arc-reactor/",
+        "encyclopedia/stark-industries/",
+        "encyclopedia/nano-gauntlet/",
+        "characters/ironheart/"
+      ],
+      "journey": [
+        "Mark I escape suit",
+        "Successive Stark designs",
+        "Nanotechnology armor",
+        "Endgame armor and Tony’s final act"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "war-machine-armor",
+      "name": "War Machine armor",
+      "type": "Technology",
+      "appearances": [
+        "movies/iron-man-2/",
+        "movies/iron-man-3/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "characters/war-machine/",
+        "encyclopedia/iron-man-armor/",
+        "encyclopedia/hammer-industries/"
+      ],
+      "journey": [
+        "Rhodes takes earlier suit",
+        "Military modification",
+        "Later War Machine designs"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "widows-bite",
+      "name": "Widow’s Bite",
+      "type": "Technology",
+      "appearances": [
+        "movies/iron-man-2/",
+        "movies/avengers-age-of-ultron/",
+        "movies/black-widow/"
+      ],
+      "related": [
+        "characters/black-widow/",
+        "characters/yelena-belova/",
+        "encyclopedia/red-room/"
+      ],
+      "journey": [
+        "Used by Natasha",
+        "Developed across later missions",
+        "Different Widow operatives have related equipment"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "bucky-metal-arm",
+      "name": "Bucky Barnes’s prosthetic arm",
+      "type": "Technology",
+      "appearances": [
+        "movies/captain-america-the-winter-soldier/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-infinity-war/",
+        "shows/the-falcon-and-the-winter-soldier/"
+      ],
+      "related": [
+        "characters/winter-soldier/",
+        "encyclopedia/hydra/",
+        "encyclopedia/vibranium/",
+        "places/wakanda/"
+      ],
+      "journey": [
+        "HYDRA prosthetic",
+        "Earlier arm destroyed",
+        "Wakandan vibranium replacement"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "ant-man-suit",
+      "name": "Ant-Man suit",
+      "type": "Technology",
+      "appearances": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "characters/ant-man/",
+        "characters/hank-pym/",
+        "encyclopedia/pym-particles/",
+        "places/quantum-realm/"
+      ],
+      "journey": [
+        "Hank Pym’s development",
+        "Scott Lang becomes Ant-Man",
+        "Later size-changing suits",
+        "Quantum Realm missions"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "wasp-suit",
+      "name": "Wasp suit",
+      "type": "Technology",
+      "appearances": [
+        "movies/ant-man/",
+        "movies/ant-man-and-the-wasp/",
+        "movies/ant-man-and-the-wasp-quantumania/"
+      ],
+      "related": [
+        "characters/the-wasp/",
+        "characters/janet-van-dyne/",
+        "encyclopedia/ant-man-suit/",
+        "encyclopedia/pym-particles/"
+      ],
+      "journey": [
+        "Janet’s earlier suit",
+        "Hope receives updated technology",
+        "Later Quantum Realm missions"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "tempad",
+      "name": "TemPad",
+      "type": "TVA technology",
+      "appearances": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ],
+      "related": [
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/temporal-loom/",
+        "characters/mobius-m-mobius/",
+        "characters/sylvie/"
+      ],
+      "journey": [
+        "TVA standard equipment",
+        "Used during Loki and Sylvie’s journeys",
+        "Continues in TVA operations"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "pruning-baton",
+      "name": "TVA pruning baton",
+      "type": "TVA technology",
+      "appearances": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/"
+      ],
+      "related": [
+        "encyclopedia/time-variance-authority/",
+        "places/the-void/",
+        "encyclopedia/tempad/"
+      ],
+      "journey": [
+        "Used by TVA field agents",
+        "Loki is pruned and reaches the Void",
+        "TVA’s mission changes"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "gungnir",
+      "name": "Gungnir",
+      "type": "Asgardian relic",
+      "appearances": [
+        "movies/thor/",
+        "movies/thor-ragnarok/"
+      ],
+      "related": [
+        "characters/odin/",
+        "characters/loki/",
+        "places/asgard/",
+        "encyclopedia/mjolnir/"
+      ],
+      "journey": [
+        "Odin’s royal weapon",
+        "Used in Asgardian succession conflict",
+        "Later fate not established"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    },
+    {
+      "id": "eternal-flame",
+      "name": "Eternal Flame",
+      "type": "Asgardian relic",
+      "appearances": [
+        "movies/thor-ragnarok/"
+      ],
+      "related": [
+        "encyclopedia/ragnarok/",
+        "places/asgard/",
+        "characters/hela/",
+        "characters/loki/"
+      ],
+      "journey": [
+        "Kept in Odin’s vault",
+        "Used by Hela in her return to power",
+        "Crown reunited with flame; Ragnarok follows"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "beast",
+      "name": "Beast (Hank McCoy)",
+      "actors": "Kelsey Grammer / Nicholas Hoult",
+      "continuity": "Fox X-Men films; The Marvels alternate reality",
+      "appearances": [
+        "movies/x-men-first-class/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "movies/the-marvels/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/professor-x/",
+        "characters/monica-rambeau/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters",
+        "https://ew.com/movies/marvels-ending-post-credits-scene-explained/"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops (Scott Summers)",
+      "actors": "James Marsden / Tye Sheridan",
+      "continuity": "Fox X-Men film continuities",
+      "appearances": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-apocalypse/",
+        "movies/dark-phoenix/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/professor-x/",
+        "characters/wolverine/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm (Ororo Munroe)",
+      "actors": "Halle Berry / Alexandra Shipp",
+      "continuity": "Fox X-Men film continuities",
+      "appearances": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "movies/x-men-apocalypse/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/professor-x/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "nightcrawler",
+      "name": "Nightcrawler (Kurt Wagner)",
+      "actors": "Alan Cumming / Kodi Smit-McPhee",
+      "continuity": "Fox X-Men film continuities",
+      "appearances": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-apocalypse/",
+        "movies/dark-phoenix/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/professor-x/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "mystique",
+      "name": "Mystique (Raven Darkhölme)",
+      "actors": "Rebecca Romijn / Jennifer Lawrence",
+      "continuity": "Fox X-Men film continuities",
+      "appearances": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "movies/x-men-apocalypse/",
+        "movies/dark-phoenix/"
+      ],
+      "related": [
+        "encyclopedia/brotherhood-of-mutants/",
+        "characters/magneto/",
+        "characters/professor-x/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue (Marie)",
+      "actors": "Anna Paquin",
+      "continuity": "Fox X-Men original continuity and revised timeline",
+      "appearances": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/wolverine/",
+        "characters/iceman/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "iceman",
+      "name": "Iceman (Bobby Drake)",
+      "actors": "Shawn Ashmore",
+      "continuity": "Fox X-Men film continuities",
+      "appearances": [
+        "movies/x-men/",
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/rogue/",
+        "encyclopedia/xaviers-school/",
+        "encyclopedia/sentinels/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "kitty-pryde",
+      "name": "Kitty Pryde",
+      "actors": "Elliot Page (The Last Stand and Days of Future Past)",
+      "continuity": "Fox X-Men films",
+      "appearances": [
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/wolverine/",
+        "encyclopedia/sentinels/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "colossus",
+      "name": "Colossus (Piotr Rasputin)",
+      "actors": "Daniel Cudmore / Stefan Kapičić (voice in Deadpool films)",
+      "continuity": "Fox X-Men and Deadpool film portrayals",
+      "appearances": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "movies/deadpool/",
+        "movies/deadpool-2/"
+      ],
+      "related": [
+        "encyclopedia/x-men/",
+        "characters/deadpool/",
+        "encyclopedia/xaviers-school/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_X-Men_film_series_characters"
+      ]
+    },
+    {
+      "id": "howard-stark",
+      "name": "Howard Stark",
+      "actors": "Dominic Cooper / John Slattery",
+      "continuity": "MCU · main continuity",
+      "appearances": [
+        "movies/captain-america-the-first-avenger/",
+        "shows/agent-carter/",
+        "movies/iron-man-2/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/"
+      ],
+      "related": [
+        "characters/iron-man/",
+        "encyclopedia/stark-industries/",
+        "encyclopedia/tesseract/",
+        "encyclopedia/time-heist/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Features_of_the_Marvel_Cinematic_Universe",
+        "https://d23.com/a-to-z/avengers-endgame-film/"
+      ]
+    },
+    {
+      "id": "ho-yinsen",
+      "name": "Ho Yinsen",
+      "actors": "Shaun Toub",
+      "continuity": "MCU · main continuity",
+      "appearances": [
+        "movies/iron-man/"
+      ],
+      "related": [
+        "characters/iron-man/",
+        "encyclopedia/arc-reactor/",
+        "encyclopedia/iron-man-armor/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29"
+      ]
+    },
+    {
+      "id": "abraham-erskine",
+      "name": "Abraham Erskine",
+      "actors": "Stanley Tucci",
+      "continuity": "MCU · main continuity",
+      "appearances": [
+        "movies/captain-america-the-first-avenger/"
+      ],
+      "related": [
+        "characters/captain-america-steve-rogers/",
+        "encyclopedia/super-soldier-serum/",
+        "encyclopedia/hydra/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger"
+      ]
+    },
+    {
+      "id": "isaiah-bradley",
+      "name": "Isaiah Bradley",
+      "actors": "Carl Lumbly",
+      "continuity": "MCU · main continuity",
+      "appearances": [
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/captain-america-brave-new-world/"
+      ],
+      "related": [
+        "characters/captain-america-sam-wilson/",
+        "encyclopedia/super-soldier-serum/",
+        "encyclopedia/sam-wilson-captain-america/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier"
+      ]
+    },
+    {
+      "id": "layla-el-faouly",
+      "name": "Layla El-Faouly",
+      "actors": "May Calamawy",
+      "continuity": "MCU · main continuity",
+      "appearances": [
+        "shows/moon-knight/"
+      ],
+      "related": [
+        "characters/moon-knight/",
+        "encyclopedia/divine-avatars/",
+        "encyclopedia/ennead/",
+        "encyclopedia/ammit/"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29"
+      ]
+    }
+  ],
+  "updatedArtifacts": [
+    "infinity-gauntlet",
+    "tesseract",
+    "eye-of-agamotto",
+    "mjolnir",
+    "stormbreaker"
+  ],
+  "verification": "Selected screen references; full claim-level audit and external link checks pending.",
+  "qa": "Generation path, metadata, search and index uniqueness checks; deployment pending."
+}

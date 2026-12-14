@@ -5,3 +5,7 @@ Updated 14 December 2026. Preserve existing pages and canonical routes. Batch A 
 ## Batch B — 14 December 2026
 
 Incremental 12+13 release: 14 organization/institution dossiers, 18 event dossiers, 10 Atlas updates, and expanded event explorer. Full claim-level verification remains pending. Next: 14+15 supporting characters and artifacts, including missing canonical objects and owner/appearance history.
+
+## Batch C — 14 December 2026
+
+24 new artifact dossiers, 14 new canonical character profiles, 5 upgraded artifact entries, dedicated artifact archive, individual stone links, source and search registration. Starter histories, not a complete appearance audit. Next: 16+17 technology and catalog coverage.
