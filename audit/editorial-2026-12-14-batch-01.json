@@ -1,0 +1,292 @@
+{
+  "scope": "Selected character claims; not full factual certification.",
+  "source_commit": "9e5d8d72f4e1bd5b05943efd904939642af38539",
+  "reviewed_profiles": 10,
+  "records": [
+    {
+      "path": "docs/characters/iron-man/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Fury recruits him for the Avengers Initiative.",
+          "revised": "Fury offers him a consultant role with the Avengers Initiative rather than full membership."
+        }
+      ],
+      "timeline_addition": null,
+      "sources": [
+        {
+          "label": "Den of Geek · Iron Man 2 recap",
+          "url": "https://www.denofgeek.com/comics/iron-man-2-recap-legacy-mcu-connections/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Disney · Downey returns as Doom",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/captain-america-steve-rogers/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Retired — lived out his life in the past",
+          "revised": "After retiring with Peggy, Steve is visited by Loki in the released Endgame: Encore setup; his exact present circumstances remain unknown."
+        },
+        {
+          "previous": "Life timeline · 9 moments",
+          "revised": "Life timeline · 10 moments"
+        }
+      ],
+      "timeline_addition": "encore-steve",
+      "sources": [
+        {
+          "label": "Disney · Endgame: Encore",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/thor/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "As a child, sees Asgard&#x27;s war against the Frost Giants.",
+          "revised": "Odin fights the Frost Giants on Earth; the opening establishes Asgard’s history, not Thor’s exact age or presence at the battle."
+        },
+        {
+          "previous": "Active — travelling with his daughter Love",
+          "revised": "Last established travelling with Love, his adopted daughter; the exact pre-Doomsday location is unknown."
+        }
+      ],
+      "timeline_addition": null,
+      "sources": [
+        {
+          "label": "Thor (2011) · plot reference",
+          "url": "https://en.wikipedia.org/wiki/Thor_(film)",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Disney · announced cast",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/loki/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Variant holds the multiverse together",
+          "revised": "Original Loki died in Infinity War. The TVA variant sustains branching timelines at the end of season 2; Encore also shows Loki visiting Steve and Peggy."
+        },
+        {
+          "previous": "Life timeline · 8 moments",
+          "revised": "Life timeline · 9 moments"
+        },
+        {
+          "previous": "Becomes the God of Stories, holding every timeline together as Yggdrasil.",
+          "revised": "Destroys the Temporal Loom and sustains branching timelines in a world-tree-like formation."
+        }
+      ],
+      "timeline_addition": "encore-loki",
+      "sources": [
+        {
+          "label": "TV Insider · season 2 finale discussion",
+          "url": "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Disney · Endgame: Encore",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/hulk/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Active — &#x27;Smart Hulk&#x27;, injured arm",
+          "revised": "Bruce’s whereabouts are unresolved after the released Endgame: Encore encounter with Doom; the older injured-arm description is not a current status."
+        },
+        {
+          "previous": "Life timeline · 8 moments",
+          "revised": "Life timeline · 9 moments"
+        }
+      ],
+      "timeline_addition": "encore-hulk",
+      "sources": [
+        {
+          "label": "Disney · Endgame: Encore",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/doctor-doom/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Life timeline · 1 moments",
+          "revised": "Life timeline · 3 moments"
+        },
+        {
+          "previous": "Sorcery and science",
+          "revised": "Science and sorcery (comics abilities; screen limits not yet established)"
+        }
+      ],
+      "timeline_addition": "doom-scenes",
+      "sources": [
+        {
+          "label": "Disney · original cast announcement",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Disney · Endgame: Encore",
+          "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Digital Spy · First Steps credits",
+          "url": "https://www.digitalspy.com/movies/a65485297/fantastic-four-first-steps-post-credits-scenes/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/captain-america-sam-wilson/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Assembles a new team of Avengers.",
+          "revised": "Confirmed to return as Captain America; the crossover team’s actions are not yet established."
+        },
+        {
+          "previous": "Active — Captain America",
+          "revised": "Active as Captain America; seeks to rebuild the Avengers after Brave New World."
+        }
+      ],
+      "timeline_addition": null,
+      "sources": [
+        {
+          "label": "D23 · Brave New World interview",
+          "url": "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "EW · pre-release character refresher",
+          "url": "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/winter-soldier/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "Active — leads the New Avengers",
+          "revised": "Member of the New Avengers; his specific leadership responsibilities are not established."
+        },
+        {
+          "previous": "Leads the Thunderbolts, who become the New Avengers.",
+          "revised": "Joins the Thunderbolts and helps confront the Void. The group is publicly introduced as the New Avengers."
+        }
+      ],
+      "timeline_addition": null,
+      "sources": [
+        {
+          "label": "EW · pre-release character refresher",
+          "url": "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "D23 · Thunderbolts interview",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/sentry/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "<div class=\"archive-story-content\">Active</div>",
+          "revised": "<div class=\"archive-story-content\">Living among the New Avengers; the risk posed by the Void remains unresolved.</div>"
+        },
+        {
+          "previous": "Life timeline · 1 moments",
+          "revised": "Life timeline · 2 moments"
+        }
+      ],
+      "timeline_addition": "sentry-ending",
+      "sources": [
+        {
+          "label": "D23 · Bob and the New Avengers",
+          "url": "https://d23.com/who-is-bob-lewis-pullman-on-his-complex-character-in-marvel-studios-thunderbolts-and-the-new-avengers-twist/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "EW · pre-release character refresher",
+          "url": "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    },
+    {
+      "path": "docs/characters/mister-fantastic/index.html",
+      "review_date": "2026-12-14",
+      "scope": "selected claims only",
+      "corrections": [
+        {
+          "previous": "The Four cross into the main MCU.",
+          "revised": "Confirmed to return. A Fantastic Four-marked spacecraft approaches the MCU in the Thunderbolts* credits; its passengers and exact travel sequence are not established by that scene alone."
+        },
+        {
+          "previous": "Active — heading for Avengers: Doomsday",
+          "revised": "Active with the Fantastic Four after First Steps; his next journey is unresolved."
+        }
+      ],
+      "timeline_addition": null,
+      "sources": [
+        {
+          "label": "Digital Spy · First Steps credits",
+          "url": "https://www.digitalspy.com/movies/a65485297/fantastic-four-first-steps-post-credits-scenes/",
+          "access": "search extract reviewed"
+        },
+        {
+          "label": "Disney · announced cast",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "access": "search extract reviewed"
+        }
+      ],
+      "remaining": "Full chronology, powers and appearance completeness"
+    }
+  ]
+}

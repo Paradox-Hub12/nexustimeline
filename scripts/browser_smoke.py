@@ -60,13 +60,15 @@ with sync_playwright() as pw:
     for name,fn in [('watch history across collections',watch),('planner populates',planner),('theory prediction persistence',theory),('explained navigation',explained)]:test(name,fn)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
-    m=mobile.new_page()
-    for route in ['/','/my-nexus/','/my-nexus/movies/','/watch-planner/','/fan-theories/','/doomsday-character-guide/','/characters/iron-man/','/movies/avengers-endgame/','/explained/','/release-calendar/']:
+    m=mobile.new_page(); mobile_current=['']
+    m.on('pageerror',lambda e:issues.append({'page':mobile_current[0],'type':'mobile_javascript_runtime','detail':str(e)[:500]}))
+    for route in routes:
         try:
-            m.goto(base+route,wait_until='load')
+            mobile_current[0]=route
+            m.goto(base+route,wait_until='load',timeout=15000)
             if m.evaluate('document.documentElement.scrollWidth > innerWidth+4'):issues.append({'page':route,'type':'mobile_overflow','detail':'Horizontal overflow at 390px'})
         except Exception as e:issues.append({'page':route,'type':'mobile_navigation_error','detail':str(e)[:500]})
     browser.close()
-report={'desktop_routes':len(routes),'mobile_samples':10,'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
+report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
-print('M29 BROWSER SMOKE',json.dumps({'desktop_routes':len(routes),'mobile_samples':10,'issue_count':len(issues),'issues_sample':issues[:20],'interactions':checks}))
+print('M29 BROWSER SMOKE',json.dumps({'desktop_routes':len(routes),'mobile_samples':len(routes),'issue_count':len(issues),'issues_sample':issues[:20],'interactions':checks}))
