@@ -43,7 +43,7 @@
   }
   function unlockBackground() { for (const el of inerted.splice(0)) el.inert = false; }
   function modalFocusables() {
-    return $('a[href],button,input,select,textarea,summary,[tabindex],[contenteditable="true"]',mBox).filter(el => !el.matches(':disabled') && el.tabIndex >= 0 && !el.closest('[hidden],[inert],[aria-hidden="true"]') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+    return $$('a[href],button,input,select,textarea,summary,[tabindex],[contenteditable="true"]',mBox).filter(el => !el.matches(':disabled') && el.tabIndex >= 0 && !el.closest('[hidden],[inert],[aria-hidden="true"]') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
   }
   function openModal(node, url) {
     if (modal.hidden) lastFocus = document.activeElement;
