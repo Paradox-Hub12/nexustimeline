@@ -282,3 +282,6 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 .nux-profile-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;background:#fffdf4;color:#171721;border:2px solid #171721;font-weight:750;text-decoration:none;line-height:1.35;overflow-wrap:anywhere;max-width:100%}
 .nux-profile-nav a:first-child{background:#ffcf36}.nux-profile-nav a:hover{text-decoration:underline}
 @media(max-width:600px){.nux-map-flow{flex-direction:column;gap:22px}.nux-map-flow li+li:before{content:"↓";top:-21px;left:50%;transform:translateX(-50%)}.nux-map-flow a{min-height:52px}.nux-map-row{padding:10px}.nux-profile-nav a{flex:1 1 100%}}
+
+/* O4: informative image figures and editorial credit. */
+.nux-guide-illustration{margin:20px 0 26px;min-width:0}.nux-guide-illustration img{display:block;width:100%;height:auto;border:2px solid #171721}.nux-guide-illustration figcaption,.nux-editorial-credit{font-size:14px;line-height:1.5;color:#49434a}.nux-guide-illustration figcaption{margin-top:8px}.nux-editorial-credit a{color:#8f2525;text-decoration:underline;text-underline-offset:3px}

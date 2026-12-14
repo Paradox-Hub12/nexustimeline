@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "bd3652967a68cd089f81f8d0c3c9b31f3073ce1c",
+  "prior_release": {
+    "run": 49359103950,
+    "public_reachable": 624,
+    "weak_inbound": 0,
+    "interactions": 21,
+    "route_issues": 0
+  },
+  "scope": "Four original topic diagrams, four Article guides and one editorial digest with visible organization attribution, homepage organization metadata, curated image sitemap, large image preview permission, content-versioned social sharing previews, count corrections and manual dry-run IndexNow preparation.",
+  "image_entries": [
+    {
+      "url": "https://nexustimeline.com/road-to-doomsday/",
+      "src": "https://nexustimeline.com/assets/art/guides/three-marvel-story-histories.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/x-men-timeline/",
+      "src": "https://nexustimeline.com/assets/art/guides/x-men-original-revised-history.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/infinity-stones/",
+      "src": "https://nexustimeline.com/assets/art/guides/infinity-stones-original-borrowed-sets.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/sacred-timeline-explained/",
+      "src": "https://nexustimeline.com/assets/art/guides/loki-tva-timeline-branches.svg"
+    }
+  ],
+  "articles": [
+    "https://nexustimeline.com/road-to-doomsday/",
+    "https://nexustimeline.com/x-men-timeline/",
+    "https://nexustimeline.com/infinity-stones/",
+    "https://nexustimeline.com/sacred-timeline-explained/",
+    "https://nexustimeline.com/weekly-nexus/2026-12-12/"
+  ],
+  "indexnow": {
+    "mode": "dry-run by default",
+    "key_published": "pending deployment",
+    "submitted": false,
+    "manifest": "audit/indexnow-o4-manifest.json",
+    "command": "python3 scripts/submit_indexnow.py",
+    "submission_command": "python3 scripts/submit_indexnow.py --submit (only after successful production deployment; verifies live key, sitemap and content markers)"
+  },
+  "sources": [
+    "https://developers.google.com/search/docs/appearance/google-discover",
+    "https://developers.google.com/search/docs/appearance/google-images",
+    "https://developers.google.com/search/docs/appearance/structured-data/article",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps",
+    "https://www.indexnow.org/en_gb/documentation"
+  ],
+  "limits": "No claims of Discover placement, actual image indexing, rich results or IndexNow submission. No invented author person or publication dates."
+}

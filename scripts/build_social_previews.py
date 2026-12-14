@@ -8,7 +8,7 @@ import re, json
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT=Path('docs')
-VERSION='comic-pop-v29'
+VERSION='comic-pop-v30'
 OUT=ROOT/'assets/social'/VERSION
 OUT.mkdir(parents=True,exist_ok=True)
 ORIGIN='https://nexustimeline.com'
@@ -144,7 +144,7 @@ for path in sorted(ROOT.rglob('*.html')):
     rel=path.relative_to(ROOT).as_posix()
     m=Meta();m.feed(raw)
     title,sub,category,accent=page_info(rel,m)
-    name=sha256(rel.encode()).hexdigest()[:16]+'.jpg'
+    name=sha256(json.dumps([rel,VERSION,title,sub,category,accent],ensure_ascii=False).encode()).hexdigest()[:24]+'.jpg'
     dest=OUT/name
     render(title,sub,category,accent,dest)
     url=f'{ORIGIN}/assets/social/{VERSION}/{name}'

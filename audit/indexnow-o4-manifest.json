@@ -1,0 +1,35 @@
+{
+  "host": "nexustimeline.com",
+  "keyLocation": "https://nexustimeline.com/15aafe5ae24ab438d0556cba361e2bb4.txt",
+  "urls": [
+    {
+      "url": "https://nexustimeline.com/road-to-doomsday/",
+      "marker": "/assets/art/guides/three-marvel-story-histories.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/x-men-timeline/",
+      "marker": "/assets/art/guides/x-men-original-revised-history.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/infinity-stones/",
+      "marker": "/assets/art/guides/infinity-stones-original-borrowed-sets.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/sacred-timeline-explained/",
+      "marker": "/assets/art/guides/loki-tva-timeline-branches.svg"
+    },
+    {
+      "url": "https://nexustimeline.com/weekly-nexus/2026-12-12/",
+      "marker": "nux-editorial-credit"
+    },
+    {
+      "url": "https://nexustimeline.com/about/",
+      "marker": "organizational author"
+    },
+    {
+      "url": "https://nexustimeline.com/marvel-events/",
+      "marker": "22 historical turning points"
+    }
+  ],
+  "scope": "Changed public routes only. Do not submit until successful production deployment; dry run by default."
+}

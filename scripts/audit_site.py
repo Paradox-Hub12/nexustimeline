@@ -245,6 +245,36 @@ resource_report={'scope':'Source-level public-page asset inventory; excludes dyn
 (OUT/'seo-resource-budget.json').write_text(json.dumps(resource_report,indent=2),encoding='utf-8')
 print('O3 RESOURCE BUDGET',json.dumps({k:v for k,v in resource_report.items() if k not in ('pages','largest_css_js_pages')}))
 print('O3 LOW INBOUND PAGES',json.dumps(crawl_report['few_inbound_links']))
+# O4: validate curated image sitemap and on-page editorial article metadata.
+image_issues=[]
+image_entries=0
+try:
+    ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','i':'http://www.google.com/schemas/sitemap-image/1.1'}
+    root=ET.parse(ROOT/'image-sitemap.xml').getroot()
+    for entry in root.findall('s:url',ns):
+        url=entry.findtext('s:loc',namespaces=ns)
+        result=resolve(ROOT/'index.html',url)
+        if url not in expected_urls or not result or result[0] not in public:
+            raise ValueError('Non-public image landing page: '+str(url))
+        p=result[0];raw=p.read_text(encoding='utf-8')
+        for image in entry.findall('i:image/i:loc',ns):
+            image_entries+=1
+            src=image.text
+            target=resolve(p,src)
+            if not target or not target[0].is_file():raise ValueError('Missing image: '+str(src))
+            path=urlsplit(src).path
+            if not any(tag=='img' and k=='src' and u==path for tag,k,u,_ in pages[p].refs):raise ValueError('Image not in page: '+path)
+            tags=re.findall(r'<img\\b[^>]*>',raw,re.I)
+            tag=next((t for t in tags if 'src="'+path+'"' in t),'')
+            if not re.search(r'alt="[^"]+"',tag) or 'width="1280"' not in tag or 'height="720"' not in tag:raise ValueError('Missing dimensions or meaningful alt: '+path)
+            if 'max-image-preview:large' not in pages[p].meta.get('robots',''):raise ValueError('Large preview not enabled: '+url)
+            schemas=[json.loads(b) for b in re.findall(r'<script[^>]*type="application/ld\\+json"[^>]*>([\\s\\S]*?)</script>',raw)]
+            if not any(s.get('@type')=='Article' and s.get('image')==src and s.get('author',{}).get('name')=='Nexus Timeline' for s in schemas):raise ValueError('Missing article image/author: '+url)
+            if 'nux-editorial-credit' not in raw:raise ValueError('No visible editorial credit: '+url)
+except Exception as e:
+    image_issues.append(str(e));flag(ROOT/'image-sitemap.xml','image_seo_integrity',str(e),'error')
+(OUT/'seo-image-audit.json').write_text(json.dumps({'image_entries':image_entries,'issues':image_issues,'scope':'Static curated image and editorial metadata checks; not Google indexing or rich-result eligibility.'},indent=2),encoding='utf-8')
+print('O4 IMAGE SEO AUDIT',json.dumps({'image_entries':image_entries,'issues':image_issues}))
 def writecsv(name,rows,fields):
     with (OUT/name).open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
