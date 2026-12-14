@@ -411,6 +411,39 @@ with sync_playwright() as pw:
         go('/watch-planner/')
         assert page.locator('#n3-plan-list article').count()>0
     test('P5 ordered production CSS bundles and representative rendering',p5_css_bundle_rendering)
+    def p5b_keyboard_navigation():
+        go('/characters/')
+        a=page.locator('main a[data-quick]').first
+        a.focus()
+        a.press('Enter')
+        modal=page.locator('#modal')
+        modal.wait_for(state='visible',timeout=10000)
+        assert page.locator('main').evaluate('e=>e.inert')
+        assert page.locator('.mclose').evaluate('e=>e===document.activeElement')
+        page.keyboard.press('Shift+Tab')
+        assert modal.evaluate('e=>e.contains(document.activeElement)')
+        page.keyboard.press('Tab')
+        assert page.locator('.mclose').evaluate('e=>e===document.activeElement')
+        page.keyboard.press('Escape')
+        assert modal.is_hidden()
+        assert not page.locator('main').evaluate('e=>e.inert')
+        assert a.evaluate('e=>e===document.activeElement')
+        go('/')
+        if (OUT/'accessibility-source.json').is_file():
+            assert page.locator('main').get_attribute('tabindex')=='-1'
+            assert page.locator('script[src="/assets/nexus-v5.js"]').count()==0
+        page.locator('[data-search-open]').click()
+        search=page.locator('.archive-search')
+        search.locator('input').fill('wanda')
+        search.locator('a.search-result').first.wait_for()
+        search.locator('input').press('ArrowDown')
+        assert search.locator('a.search-result').first.evaluate('e=>e===document.activeElement')
+        page.keyboard.press('ArrowUp')
+        assert search.locator('input').evaluate('e=>e===document.activeElement')
+        page.keyboard.press('Escape')
+        assert search.is_hidden()
+        assert page.locator('[data-search-open]').evaluate('e=>e===document.activeElement')
+    test('P5B keyboard modal, focus return and search navigation',p5b_keyboard_navigation)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

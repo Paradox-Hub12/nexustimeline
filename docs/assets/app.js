@@ -33,36 +33,64 @@
 
   /* ---------- quick-view pop-ups (links still work as normal pages) ---------- */
   const modal = $("#modal"), mBody = $("#mBody"), mBox = modal && $(".modal-box", modal);
-  let lastFocus = null;
+  let lastFocus = null, quickRequest = 0;
+  const inerted = [];
+  function lockBackground() {
+    for (const el of document.body.children) {
+      if (el === modal || el.contains(modal) || el.inert || /^(SCRIPT|STYLE|LINK)$/.test(el.tagName)) continue;
+      el.inert = true; inerted.push(el);
+    }
+  }
+  function unlockBackground() { for (const el of inerted.splice(0)) el.inert = false; }
+  function modalFocusables() {
+    return $('a[href],button,input,select,textarea,summary,[tabindex],[contenteditable="true"]',mBox).filter(el => !el.matches(':disabled') && el.tabIndex >= 0 && !el.closest('[hidden],[inert],[aria-hidden="true"]') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+  }
   function openModal(node, url) {
     if (modal.hidden) lastFocus = document.activeElement;
     mBody.replaceChildren(node);
     const full = document.createElement("div"); full.className = "mfull";
-    full.innerHTML = `<a class="btn" href="${url}">Open full page →</a>`;
+    const fullLink = document.createElement("a"); fullLink.className = "btn"; fullLink.href = url; fullLink.textContent = "Open full page →"; full.append(fullLink);
     mBody.appendChild(full);
-    modal.hidden = false; document.body.classList.add("locked"); mBox.scrollTop = 0; $(".mclose", modal).focus();
+    modal.hidden = false; lockBackground(); document.body.classList.add("locked"); mBox.scrollTop = 0; $(".mclose", modal).focus();
   }
   function closeModal() {
+    ++quickRequest;
     if (!modal || modal.hidden) return;
-    modal.hidden = true; document.body.classList.remove("locked");
-    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    modal.hidden = true; unlockBackground(); document.body.classList.remove("locked");
+    mBody.replaceChildren();
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus({preventScroll:true});
+    lastFocus = null;
   }
   const cache = new Map();
   async function quick(a) {
-    const url = a.href;
+    const url = a.href, request = ++quickRequest;
     try {
       let doc = cache.get(url);
       if (!doc) {
         const res = await fetch(url); if (!res.ok) throw new Error(res.status);
-        doc = new DOMParser().parseFromString(await res.text(), "text/html"); cache.set(url, doc);
+        doc = new DOMParser().parseFromString(await res.text(), "text/html");
+        if (cache.size >= 12) cache.delete(cache.keys().next().value);
+        cache.set(url, doc);
       }
+      if (request !== quickRequest) return;
       const art = doc.querySelector("[data-detail]"); if (!art) throw new Error("no detail");
       const node = art.cloneNode(true);
       node.querySelectorAll("[href]").forEach(x => x.setAttribute("href", new URL(x.getAttribute("href"), url).href));
       node.querySelectorAll("h1.dtitle").forEach(h => { const h2 = document.createElement("h2"); h2.className = h.className; h2.innerHTML = h.innerHTML; h.replaceWith(h2); });
       node.querySelectorAll("[data-rel]").forEach(el => { if (dateOf(el.dataset.rel) <= new Date()) el.textContent = "Released"; });
+      // Prefix IDs only when they collide with the underlying document; keep local label and fragment references aligned.
+      const idMap = new Map();
+      for (const el of [node,...node.querySelectorAll("[id]")]) {
+        if (!el.id || !document.getElementById(el.id) || mBody.contains(document.getElementById(el.id))) continue;
+        const old = el.id; let next = "quick-" + old; while(document.getElementById(next)||node.querySelector("[id='"+CSS.escape(next)+"']")) next = "quick-" + next;
+        idMap.set(old,next); el.id = next;
+      }
+      for (const el of [node,...node.querySelectorAll("[for],[aria-labelledby],[aria-describedby],[aria-controls],[href]")]) {
+        for (const key of ["for","aria-labelledby","aria-describedby","aria-controls"]) if(el.hasAttribute(key)) el.setAttribute(key,el.getAttribute(key).split(/\s+/).map(id=>idMap.get(id)||id).join(" "));
+        if(el.hasAttribute("href")){const u=new URL(el.getAttribute("href"),url),original=new URL(url);const id=u.hash.slice(1);if(u.origin===original.origin&&u.pathname===original.pathname&&idMap.has(id))el.setAttribute("href","#"+idMap.get(id));}
+      }
       openModal(node, url);
-    } catch (err) { location.href = url; }
+    } catch (err) { if(request === quickRequest) location.href = url; }
   }
   document.addEventListener("click", ev => {
     const close = ev.target.closest("[data-close]");
@@ -76,18 +104,18 @@
       return;
     }
     const a = ev.target.closest("a[data-quick]");
-    if (!a || !modal || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    if (!a || !modal || a.origin !== location.origin || (a.target && a.target !== "_self") || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
     ev.preventDefault(); quick(a);
   });
   function selectMail() { const m = $("#mail"); if (!m) return; const r = document.createRange(); r.selectNodeContents(m); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
   document.addEventListener("keydown", ev => {
-    if (!modal || modal.hidden) return;
-    if (ev.key === "Escape") { closeModal(); return; }
+    if (!modal || modal.hidden) { if(ev.key === "Escape") ++quickRequest; return; }
+    if (ev.key === "Escape") { ev.preventDefault(); closeModal(); return; }
     if (ev.key === "Tab") {
-      const f = $$("button,a[href]", mBox); if (!f.length) return;
-      const a = f[0], z = f[f.length - 1];
-      if (ev.shiftKey && document.activeElement === a) { ev.preventDefault(); z.focus(); }
-      else if (!ev.shiftKey && document.activeElement === z) { ev.preventDefault(); a.focus(); }
+      const f = modalFocusables(); if (!f.length) { ev.preventDefault(); $(".mclose", modal).focus(); return; }
+      const a = f[0], z = f[f.length - 1], active = document.activeElement;
+      if (ev.shiftKey && (active === a || !f.includes(active))) { ev.preventDefault(); z.focus(); }
+      else if (!ev.shiftKey && (active === z || !f.includes(active))) { ev.preventDefault(); a.focus(); }
     }
   });
 
@@ -190,7 +218,7 @@
 (function(){
   'use strict';
   const nav=document.querySelector('.nav'), toggle=document.querySelector('.nav-toggle');
-  if(nav&&toggle){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});}
+  if(nav&&toggle){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){const focused=nav.contains(document.activeElement);nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');if(focused&&!document.querySelector('dialog[open],#modal:not([hidden])'))toggle.focus({preventScroll:true});}});document.addEventListener('click',e=>{if(!nav.contains(e.target)){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});}
   const index=window.NEXUS_SEARCH||[], trigger=document.querySelector('[data-search-open]');
   /* NEXUS_SEARCH_ENGINE_BEGIN */
 function createNexusSearch(index,aliases){
@@ -218,10 +246,10 @@ function createNexusSearch(index,aliases){
     document.body.append(dialog);const input=dialog.querySelector('input'),results=dialog.querySelector('.search-results'),status=dialog.querySelector('.search-status'),facet=makeFacets(),more=dialog.querySelector('.n39-more a');dialog.querySelector('.n39-facet').append(facet);
     function render(){renderSearch(input,facet,results,status,30,more);}
     function open(){if(dialog.open)return;dialog.showModal();input.value='';facet.value='All';render();input.focus();}
-    trigger.addEventListener('click',open);dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>trigger.focus());input.addEventListener('input',render);facet.addEventListener('change',render);dialog.addEventListener('keydown',e=>{const active=document.activeElement;if(e.key==='Escape'&&active?.tagName!=='SELECT'){e.preventDefault();e.stopPropagation();dialog.close();return;}if(e.key==='Enter'&&active===input&&input.value.trim()){const first=results.querySelector('a');if(first){e.preventDefault();first.click();}}if(e.key==='ArrowDown'&&active===input){const a=results.querySelector('a');if(a){e.preventDefault();a.focus();}}else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&active.classList.contains('search-result')){e.preventDefault();(e.key==='ArrowDown'?active.nextElementSibling:active.previousElementSibling||input)?.focus();}});
-    document.addEventListener('keydown',e=>{const a=document.activeElement;if((e.key==='/'&&!e.ctrlKey&&!e.metaKey&&a&&!['INPUT','TEXTAREA','SELECT'].includes(a.tagName)&&!a.isContentEditable)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){if(document.querySelector('#modal:not([hidden])'))return;e.preventDefault();open();}});
+    trigger.addEventListener('click',open);dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>trigger.focus());input.addEventListener('input',render);facet.addEventListener('change',render);dialog.addEventListener('keydown',e=>{const active=document.activeElement;if(e.key==='Escape'&&active?.tagName!=='SELECT'){e.preventDefault();e.stopPropagation();dialog.close();return;}if(e.key==='Enter'&&active===input&&input.value.trim()){const first=results.querySelector('a');if(first){e.preventDefault();first.click();}}if(e.key==='ArrowDown'&&active===input){const a=results.querySelector('a');if(a){e.preventDefault();a.focus();}}else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&active.classList.contains('search-result')){e.preventDefault();const links=[...results.querySelectorAll('a.search-result')],i=links.indexOf(active);if(e.key==='ArrowDown')links[Math.min(i+1,links.length-1)]?.focus();else (links[i-1]||input).focus();}});
+    document.addEventListener('keydown',e=>{const a=document.activeElement;if((e.key==='/'&&!e.ctrlKey&&!e.metaKey&&a&&!['INPUT','TEXTAREA','SELECT'].includes(a.tagName)&&!a.isContentEditable)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){if(document.querySelector('#modal:not([hidden]),dialog[open]'))return;e.preventDefault();open();}});
   }
-  const full=document.querySelector('[data-n39-search]');if(full&&index.length){const input=full.querySelector('input'),facet=makeFacets(),results=full.querySelector('.search-results'),status=full.querySelector('.search-status'),more=full.querySelector('[data-n39-more]');full.querySelector('.n39-facet').append(facet);const u=new URL(location.href);input.value=u.searchParams.get('q')||'';const f=u.searchParams.get('type');if(facets.includes(f))facet.value=f;let limit=60;function render(){const n=renderSearch(input,facet,results,status,limit);more.hidden=n<=limit;const next=new URL(location.href);if(input.value.trim())next.searchParams.set('q',input.value.trim());else next.searchParams.delete('q');if(facet.value!=='All')next.searchParams.set('type',facet.value);else next.searchParams.delete('type');history.replaceState(null,'',next.pathname+next.search+next.hash);}input.addEventListener('input',()=>{limit=60;render();});facet.addEventListener('change',()=>{limit=60;render();});more.addEventListener('click',()=>{limit+=60;render();});render();}
+  const full=document.querySelector('[data-n39-search]');if(full&&index.length){const input=full.querySelector('input'),facet=makeFacets(),results=full.querySelector('.search-results'),status=full.querySelector('.search-status'),more=full.querySelector('[data-n39-more]');full.querySelector('.n39-facet').append(facet);const u=new URL(location.href);input.value=u.searchParams.get('q')||'';const f=u.searchParams.get('type');if(facets.includes(f))facet.value=f;let limit=60;function render(){const n=renderSearch(input,facet,results,status,limit);more.hidden=n<=limit;const next=new URL(location.href);if(input.value.trim())next.searchParams.set('q',input.value.trim());else next.searchParams.delete('q');if(facet.value!=='All')next.searchParams.set('type',facet.value);else next.searchParams.delete('type');history.replaceState(null,'',next.pathname+next.search+next.hash);}input.addEventListener('input',()=>{limit=60;render();});facet.addEventListener('change',()=>{limit=60;render();});more.addEventListener('click',()=>{const previous=limit;limit+=60;render();results.querySelectorAll('a.search-result')[previous]?.focus();});render();}
   if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.xcard').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',`${e.clientX-r.left}px`);c.style.setProperty('--my',`${e.clientY-r.top}px`);}));}
   const progress=document.createElement('div');progress.className='reading-progress';progress.setAttribute('aria-hidden','true');document.body.append(progress);let scheduled=false;function update(){const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%';scheduled=false;}addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update);}},{passive:true});addEventListener('resize',update);update();
 })();

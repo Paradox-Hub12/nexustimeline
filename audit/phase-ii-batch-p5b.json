@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "0ce9e4b02bbcdf5a298d84125d8b391bede40dc3",
+  "scope": "P5B: shared quick-view keyboard focus, inert background, bounded fetch cache and stale request cancellation, safe DOM link creation, collision-aware IDs, mobile escape focus, search load-more focus and reduced-motion navigation; production-only removal of inactive v5 script and skip-target enhancement; static form-label/landmark inventory and tests.",
+  "source_limits": "No comprehensive accessibility certification. Static label checks identify review candidates; dynamic controls, actual assistive technologies, contrast and visual layout require additional testing. No broad dead-CSS or JS deletion.",
+  "prior_p5a": "Release pending at development start; combined workflow must pass."
+}

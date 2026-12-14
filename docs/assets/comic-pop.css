@@ -364,3 +364,8 @@ body .n4-editorial[id^="phase-ii"] .enc-links a{max-width:100%;overflow-wrap:any
 .nux-badge-share textarea{margin:12px 0;resize:vertical}
 .nux-badge-share .btn{min-height:44px}
 @media(max-width:600px){.nux-badge-grid{grid-template-columns:1fr}.nux-badge-share .btn{flex:1 1 auto}}
+
+/* P5B: keyboard focus and reduced motion safeguards. */
+main[tabindex="-1"]:focus{outline:2px solid #1454bd;outline-offset:-2px}
+:where(textarea,[tabindex="0"]):focus-visible{outline:3px solid #1454bd!important;outline-offset:3px!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{scroll-behavior:auto!important}}
