@@ -208,3 +208,53 @@ body .n3-progress{background:#fff7df!important}body .n3-progress i{background:#1
 
 /* Encyclopedia: shared Comic Pop entry system. */
 .enc-page{padding-bottom:32px}.enc-hero,.enc-promo{padding:clamp(18px,4vw,34px);background:var(--enc-color,#ffedb0);border:3px solid #171721;box-shadow:4px 4px #171721;margin:18px 0 24px;color:#171721}.enc-hero h1{font-size:clamp(34px,6vw,64px);margin:9px 0;line-height:1.08}.enc-hero p,.enc-promo p{max-width:74ch;font-size:17px;line-height:1.6;color:#171721!important}.enc-promo h2{font-size:clamp(22px,4vw,32px);margin:7px 0}.enc-group{margin:28px 0;scroll-margin-top:100px}.enc-group>h2{font-size:clamp(24px,4vw,34px)}.enc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:12px 0}.enc-card{display:flex;flex-direction:column;gap:9px;min-width:0;background:var(--enc-color);border:2px solid #171721;box-shadow:3px 3px #171721;padding:18px;color:#171721!important;text-decoration:none}.enc-card h3{font-size:25px;margin:0}.enc-card p{font-size:15px;line-height:1.55;color:#171721!important;margin:0}.enc-card strong{margin-top:auto;text-decoration:underline}.enc-reading{max-width:900px;background:#fffdf4;border:2px solid #171721;box-shadow:3px 3px #171721;padding:clamp(16px,4vw,30px);margin:22px 0}.enc-reading h2{font-size:clamp(21px,3vw,27px);margin:22px 0 8px}.enc-reading p,.enc-reading li{font-size:16px;line-height:1.7;color:#171721}.enc-now{background:#ffedb0;border-left:4px solid #171721;padding:12px 16px;margin:20px 0}.enc-now h2{margin-top:0}.enc-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.enc-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:2px solid #171721;background:#fff7df;color:#171721!important;font-weight:750;text-decoration:none}.enc-links a:hover{background:#ffcf36}.enc-sources{border-top:2px solid #171721;margin-top:25px;padding-top:10px}.enc-sources a{color:#8f2525!important;text-decoration:underline;overflow-wrap:anywhere}.enc-sources ul{padding-left:20px}.enc-reading .enc-sources p,.enc-sources li{font-size:14px}@media(max-width:550px){.enc-hero,.enc-reading{padding:16px}.enc-card{padding:14px}}
+
+/* Phase II N1 — reading, discovery and small-screen navigation. Keep the Comic Pop identity. */
+:root{--nux-paper:#fffdf4;--nux-ink:#171721;--nux-soft-line:#d8cbb3;--nux-measure:72ch}
+html{scroll-padding-top:100px}
+.nux-discovery{margin:clamp(24px,5vw,56px) 0;padding:clamp(16px,3vw,32px);background:var(--nux-paper);border:2px solid var(--nux-ink);box-shadow:4px 4px 0 var(--nux-ink);min-width:0}
+.nux-discovery header{margin-bottom:18px}
+.nux-discovery h2{font-size:clamp(28px,4.5vw,48px);line-height:1.08;margin:6px 0 8px;letter-spacing:-.045em}
+.nux-discovery header p,.nux-group-heading p{margin:0;max-width:var(--nux-measure);line-height:1.55;color:#49434a}
+.nux-path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.nux-path{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:13px;min-width:0;padding:16px;border:2px solid var(--nux-ink);background:#fff7df;color:var(--nux-ink);text-decoration:none;box-shadow:2px 2px 0 var(--nux-ink)}
+.nux-path-number{display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--nux-ink);background:#ffcf36;font:800 15px/1 var(--f-mono)}
+.nux-path[data-nux-kind="character"] .nux-path-number{background:#31dcac}
+.nux-path[data-nux-kind="artifact"] .nux-path-number{background:#ff82bd}
+.nux-path[data-nux-kind="network"] .nux-path-number{background:#b5a2ff}
+.nux-path h3{margin:0 0 5px;font-size:clamp(19px,2.4vw,25px);line-height:1.15}
+.nux-path p{margin:0 0 10px;line-height:1.5;font-size:15px;color:#49434a}
+.nux-path-action{font-size:14px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover){.nux-path:hover{background:#ffedb0}.nux-explore-nav a:hover{background:#ffcf36}}
+.nux-explore-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px}
+.nux-explore-nav a{display:inline-flex;min-height:44px;align-items:center;padding:7px 13px;border:2px solid var(--nux-ink);background:var(--nux-paper);font-weight:750;text-decoration:none}
+.nux-explore-group{margin:28px 0 42px;min-width:0;scroll-margin-top:12px}
+.nux-group-heading{display:flex;gap:13px;align-items:flex-start;margin:0 0 15px}
+.nux-group-heading>span{flex:none;display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--nux-ink);background:#ffcf36;font:800 15px/1 var(--f-mono)}
+.nux-group-heading h2{font-size:clamp(25px,4vw,38px);line-height:1.1;margin:0 0 5px}
+.nux-explore-group .comic-panel-grid .n3-feature{min-height:155px}
+.comic-edition .enc-reading,.comic-edition .n4-editorial{min-width:0}
+.comic-edition .enc-reading :is(p,li),.comic-edition .n4-editorial>p,.comic-edition .n4-editorial .open-archive-section>p{max-width:var(--nux-measure);font-size:clamp(16px,1.25vw,18px);line-height:1.75}
+.comic-edition .n4-editorial[id^="phase-ii"]{background:var(--nux-paper);border:2px solid var(--nux-ink);padding:clamp(16px,3.5vw,32px);box-shadow:3px 3px 0 var(--nux-ink);margin-block:28px 36px}
+.comic-edition .n4-editorial[id^="phase-ii"]>.open-archive-section+.open-archive-section{border-top:1px solid var(--nux-soft-line);padding-top:18px;margin-top:22px}
+.comic-edition .n4-editorial[id^="phase-ii"] h3.open-archive-heading{font-size:clamp(20px,2.5vw,26px);line-height:1.25;margin-bottom:8px}
+.comic-edition .n4-editorial[id^="phase-ii"] .n6-sources{margin-top:24px;padding:16px}
+.comic-edition .enc-reading .enc-links a,.comic-edition .n4-editorial .enc-links a{max-width:100%;overflow-wrap:anywhere;line-height:1.35}
+.comic-edition .enc-reading .facts-grid dt{font-size:11px;line-height:1.4}
+.comic-edition .enc-reading .facts-grid dd{font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.nj-page .nj-panel,.ne-shell .ne-panel{border-radius:5px;box-shadow:3px 3px 0 var(--nux-ink)}
+.nj-page .nj-track,.ne-shell .ne-chain{border-radius:5px}
+.nj-page .nj-milestone,.ne-shell .ne-choice,.ne-shell .ne-chain-steps button{border-radius:5px}
+.nj-page .nj-step-detail p,.ne-shell .ne-panel>p{font-size:16px;line-height:1.65;max-width:var(--nux-measure)}
+.nj-page .nj-milestone[aria-expanded=true],.ne-shell .ne-choice[aria-current=true]{border-color:var(--nux-ink);background:#ffedb0}
+@media(max-width:850px){
+  body .nav.open .tabs{max-height:calc(100vh - 136px);max-height:calc(100dvh - 136px - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;padding:12px 16px 16px;border-bottom:3px solid var(--nux-ink)}
+  body .nav .tabs a{white-space:normal;min-height:44px;display:flex;align-items:center;line-height:1.25}
+  body .mobile-dock:has(a[href="/explained/"]){grid-template-columns:repeat(6,minmax(0,1fr))}
+  body .mobile-dock a{min-height:50px}
+  body .mobile-dock a span{white-space:nowrap}
+  html{scroll-padding-bottom:85px}
+}
+@media(max-width:600px){.nux-path-grid{grid-template-columns:minmax(0,1fr)}.nux-path{padding:13px;gap:10px}.nux-discovery{margin-inline:0}.nux-explore-group .comic-panel-grid .n3-feature{min-height:140px}.comic-edition .n4-editorial[id^="phase-ii"]{padding:16px}.comic-edition .n4-editorial[id^="phase-ii"] .enc-links{gap:6px}}
+@media(max-width:360px){.nux-explore-group .comic-panel-grid{grid-template-columns:minmax(0,1fr)}.nux-path{grid-template-columns:36px minmax(0,1fr)}.nux-path-number{width:36px;height:36px}.nux-explore-nav a{font-size:13px;padding-inline:9px}}
+@media(prefers-reduced-motion:reduce){.nux-path,.nux-explore-nav a{transition:none;animation:none}}

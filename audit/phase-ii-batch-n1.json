@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "40d6cdb2d5c9636c44954c54fce67d9d00bbaa81",
+  "scope": "N1: shared reading surfaces, mobile menu and dock, grouped discovery, home and Explained access to explorers; preserve all URLs and approved comic visual language.",
+  "m3_release_blocker": {
+    "run": "49349246606",
+    "desktop_routes": 650,
+    "mobile_routes": 650,
+    "route_issues": 0,
+    "interactions_passed": 15,
+    "interactions_total": 16,
+    "cause": "Fixed five-chain browser assertion after registry expanded to eight; reset count likewise updated to registry size, add explicit Fox checks."
+  },
+  "precommit": {
+    "discovery_routes": [
+      "/marvel-events/",
+      "/character-journeys/",
+      "/artifact-histories/",
+      "/relationship-explorer/"
+    ],
+    "original_explore_destinations": 19,
+    "preserved_explore_destinations": 19,
+    "event_count": 22,
+    "chain_count": 8,
+    "css_new_rules": 5370,
+    "visual_review": "pending browser screenshots and manual comparison",
+    "full_release_gate": "pending"
+  }
+}

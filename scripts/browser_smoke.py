@@ -123,12 +123,21 @@ with sync_playwright() as pw:
     def nexus_events_atlas():
         go('/marvel-events/?entry=encyclopedia/the-snap/')
         page.locator('#ne-panel[data-ne-selected="encyclopedia/the-snap/"]').wait_for(timeout=10000)
-        assert page.locator('#ne-chains article').count()==5
+        event_register=json.loads((ROOT/'assets/nexus-events-atlas.json').read_text())
+        assert page.locator('#ne-chains article').count()==len(event_register['chains'])
         page.locator('#ne-category').select_option('earth828')
         assert page.locator('#ne-list button').count()==1
         assert 'Galactus' in page.locator('#ne-panel h3').inner_text()
         page.locator('#ne-reset').click()
-        assert page.locator('#ne-list button').count()==18
+        assert page.locator('#ne-list button').count()==len(event_register['events'])
+        page.locator('#ne-category').select_option('fox')
+        assert page.locator('#ne-list button').count()==4
+        page.locator('#ne-list button[data-ne-entry="encyclopedia/sentinel-dystopia/"]').click()
+        assert page.locator('#ne-panel[data-ne-selected="encyclopedia/sentinel-dystopia/"]').count()==1
+        page.locator('#ne-reset').click()
+        page.locator('#ne-scope').select_option('fox')
+        assert page.locator('#ne-list button').count()==4
+        page.locator('#ne-reset').click()
         go('/places/?entry=places/wakanda/')
         page.locator('#ne-panel[data-ne-selected="places/wakanda/"]').wait_for(timeout=10000)
         assert page.locator('#ne-panel a').filter(has_text='Wakanda').count()>0
@@ -179,6 +188,20 @@ with sync_playwright() as pw:
         page.locator('.archive-search').wait_for(state='hidden',timeout=5000)
         assert not page.locator('.archive-search').evaluate('(d) => d.open'), 'Search dialog closes'
     test('M39 alias, typo tolerance, filters and keyboard dismissal',nexus_search)
+    def nux_discovery():
+        go('/')
+        assert page.locator('.nux-path-grid a').count()==4
+        assert page.locator('.nux-path[href="/character-journeys/"]').is_visible()
+        go('/explore/')
+        assert page.locator('.nux-explore-group').count()>=3
+        assert page.locator('.nux-explore-group a.n3-feature[href="/relationship-explorer/"]').count()==1
+        go('/explained/')
+        assert page.locator('.nux-path-grid a').count()==4
+        go('/encyclopedia/darkhold/')
+        article=page.locator('#phase-ii-story-depth')
+        assert article.is_visible()
+        assert float(article.locator('.open-archive-section p').first.evaluate("n=>parseFloat(getComputedStyle(n).lineHeight)"))>=27
+    test('N1 discovery and editorial readability',nux_discovery)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -271,6 +294,24 @@ with sync_playwright() as pw:
         checks.append({'test':'M37/M38 mobile comparison and planner','pass':True})
     except Exception as e:
         checks.append({'test':'M37/M38 mobile comparison and planner','pass':False,'detail':str(e)[:500]})
+    try:
+        for width in (320, 768):
+            m.set_viewport_size({'width':width,'height':844})
+            mobile_current[0]='/'
+            m.goto(base+'/',wait_until='load')
+            assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+            m.locator('.nav-toggle').tap()
+            assert m.locator('.nav-toggle').get_attribute('aria-expanded')=='true'
+            assert m.locator('#main-tabs a[href="/explore/"]').is_visible()
+            m.locator('#main-tabs a[href="/explore/"]').tap()
+            assert m.locator('.nux-explore-group').count()>=3
+            assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4')
+            assert m.locator('.mobile-dock a').count()==6
+            m.screenshot(path=str(OUT/f'n1-explore-{width}px.png'))
+        checks.append({'test':'N1 mobile navigation and compact discovery','pass':True})
+    except Exception as e:
+        checks.append({'test':'N1 mobile navigation and compact discovery','pass':False,'detail':str(e)[:500] or traceback.format_exc()[-900:]})
+    m.set_viewport_size({'width':390,'height':844})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
