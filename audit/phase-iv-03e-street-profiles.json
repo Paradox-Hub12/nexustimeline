@@ -1,0 +1,344 @@
+{
+  "batch": "IV-03E",
+  "date": "2026-12-15",
+  "base_commit": "680cf88d427e95dfd462875b4ac39e0e68a74ba9",
+  "previous_validation": {
+    "run": 49519472823,
+    "result": "in_progress when checked"
+  },
+  "profiles": [
+    {
+      "id": "daredevil",
+      "title": "The lawyer and the vigilante",
+      "links": [
+        "shows/daredevil/",
+        "shows/the-defenders/",
+        "shows/daredevil-born-again/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/kingpin/",
+        "characters/karen-page/"
+      ],
+      "sources": [
+        2,
+        1,
+        0,
+        9
+      ]
+    },
+    {
+      "id": "kingpin",
+      "title": "Power, the mayoralty and its collapse",
+      "links": [
+        "shows/daredevil/",
+        "shows/echo/",
+        "shows/daredevil-born-again/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/daredevil/",
+        "characters/maya-lopez/"
+      ],
+      "sources": [
+        0,
+        2,
+        12
+      ]
+    },
+    {
+      "id": "punisher",
+      "title": "An ally with a different idea of justice",
+      "links": [
+        "shows/daredevil/",
+        "shows/the-punisher/",
+        "shows/daredevil-born-again/",
+        "shows/the-punisher-one-last-kill/",
+        "movies/the-punisher-2004/"
+      ],
+      "sources": [
+        4,
+        3,
+        9
+      ]
+    },
+    {
+      "id": "jessica-jones",
+      "title": "Autonomy, investigation and family",
+      "links": [
+        "shows/jessica-jones/",
+        "shows/the-defenders/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/luke-cage/",
+        "characters/kilgrave/"
+      ],
+      "sources": [
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "id": "luke-cage",
+      "title": "From Harlem to his later family life",
+      "links": [
+        "shows/luke-cage/",
+        "shows/jessica-jones/",
+        "shows/the-defenders/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/jessica-jones/"
+      ],
+      "sources": [
+        8,
+        0
+      ]
+    },
+    {
+      "id": "iron-fist-danny-rand",
+      "title": "The Iron Fist and the Hand",
+      "links": [
+        "shows/iron-fist/",
+        "shows/the-defenders/",
+        "encyclopedia/the-hand/",
+        "encyclopedia/defenders/",
+        "characters/luke-cage/"
+      ],
+      "sources": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "moon-knight",
+      "title": "The unresolved agreement with Khonshu",
+      "links": [
+        "shows/moon-knight/",
+        "characters/layla-el-faouly/"
+      ],
+      "sources": [
+        10
+      ]
+    },
+    {
+      "id": "maya-lopez",
+      "title": "Ancestral connections and a choice beyond revenge",
+      "links": [
+        "shows/echo/",
+        "shows/hawkeye/",
+        "characters/kingpin/",
+        "shows/daredevil-born-again/"
+      ],
+      "sources": [
+        11,
+        12,
+        1
+      ]
+    },
+    {
+      "id": "bullseye-dex",
+      "title": "A changed alliance, not absolution",
+      "links": [
+        "shows/daredevil/",
+        "shows/daredevil-born-again/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/foggy-nelson/",
+        "characters/kingpin/"
+      ],
+      "sources": [
+        13,
+        0
+      ]
+    },
+    {
+      "id": "foggy-nelson",
+      "title": "A lasting role in Matt's story",
+      "links": [
+        "shows/daredevil/",
+        "shows/daredevil-born-again/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/daredevil/",
+        "characters/bullseye-dex/"
+      ],
+      "sources": [
+        3,
+        13,
+        2
+      ]
+    },
+    {
+      "id": "karen-page",
+      "title": "Investigation and the limits of the justice system",
+      "links": [
+        "shows/daredevil/",
+        "shows/the-punisher/",
+        "shows/daredevil-born-again/",
+        "shows/daredevil-born-again-season-2/",
+        "characters/daredevil/"
+      ],
+      "sources": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "kilgrave",
+      "title": "Coercion rather than physical strength",
+      "links": [
+        "shows/jessica-jones/",
+        "characters/jessica-jones/",
+        "characters/luke-cage/",
+        "shows/the-defenders/"
+      ],
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 0,
+      "url": "https://nerdist.com/article/daredevil-born-again-season-2-character-fates-ending/",
+      "title": "Nerdist: Born Again season two character outcomes",
+      "access": "article text"
+    },
+    {
+      "id": 1,
+      "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/daredevil-born-again-season-2-ending-explained-who-dies/",
+      "title": "GamesRadar+: Born Again season two finale",
+      "access": "indexed extract"
+    },
+    {
+      "id": 2,
+      "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-05-06/daredevil-born-again-season-2-finale-matt-murdock-explained",
+      "title": "Los Angeles Times: season two finale interview",
+      "access": "indexed extract"
+    },
+    {
+      "id": 3,
+      "url": "https://www.theringer.com/2026/03/23/marvel/what-you-need-to-know-before-watching-daredevil-born-again-season-2",
+      "title": "The Ringer: season one recap",
+      "access": "indexed extract"
+    },
+    {
+      "id": 4,
+      "url": "https://ew.com/daredevil-born-again-cast-and-character-guide-11690538",
+      "title": "Entertainment Weekly: cast and earlier appearances",
+      "access": "indexed extract"
+    },
+    {
+      "id": 5,
+      "url": "https://www.tvline.com/recaps/marvels-defenders-recap-season-1-all-episodes-858610/",
+      "title": "TVLine: The Defenders recap",
+      "access": "indexed extract"
+    },
+    {
+      "id": 6,
+      "url": "https://www.denofgeek.com/tv/jessica-jones-season-1-recap/",
+      "title": "Den of Geek: Jessica Jones and Defenders history",
+      "access": "indexed extract"
+    },
+    {
+      "id": 7,
+      "url": "https://www.thewrap.com/everything-remember-jessica-jones-season-2/",
+      "title": "TheWrap: Jessica Jones season one recap",
+      "access": "indexed extract"
+    },
+    {
+      "id": 8,
+      "url": "https://www.thewrap.com/luke-cage-season-2-heres-everything-need-remember-jessica-jones-defenders/",
+      "title": "TheWrap: Luke Cage context",
+      "access": "indexed extract"
+    },
+    {
+      "id": 9,
+      "url": "https://www.thewrap.com/heres-what-you-need-to-know-before-watching-the-defenders/",
+      "title": "TheWrap: Defenders origins",
+      "access": "indexed extract"
+    },
+    {
+      "id": 10,
+      "url": "https://www.gamesradar.com/moon-knight-ending-explained-marvel/",
+      "title": "GamesRadar+: Moon Knight finale",
+      "access": "indexed extract"
+    },
+    {
+      "id": 11,
+      "url": "https://comicbook.com/tv-shows/news/marvel-echo-post-credit-scene-kingpin-daredevil-born-again-mayor-fisk/",
+      "title": "ComicBook: Echo finale",
+      "access": "indexed extract"
+    },
+    {
+      "id": 12,
+      "url": "https://www.theringer.com/2024/01/11/marvel/echo-takeaways-maya-lopez-daredevil-kingpin-mcu-marvel-spotlight",
+      "title": "The Ringer: Echo and Fisk",
+      "access": "indexed extract"
+    },
+    {
+      "id": 13,
+      "url": "https://people.com/daredevil-born-again-season-2-premiere-ending-explained-11933953",
+      "title": "People: Born Again season two premiere",
+      "access": "indexed extract"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "daredevil",
+      "from": "<dt>First appearance</dt><dd>Spider-Man: No Way Home (2021)</dd>",
+      "to": "<dt>First appearance</dt><dd>Daredevil (2015)</dd>",
+      "count": 1
+    },
+    {
+      "id": "daredevil",
+      "from": "<div class=\"archive-story-content\">Active</div>",
+      "to": "<div class=\"archive-story-content\">Arrested at the Born Again season-two finale; subsequent status outside this review.</div>",
+      "count": 1
+    },
+    {
+      "id": "kingpin",
+      "from": "Mayor of New York at the opening of Born Again Season 2 (later status not reviewed)",
+      "to": "Relinquishes the mayoralty and leaves New York at the Born Again season-two ending; later plans unresolved.",
+      "count": 1
+    },
+    {
+      "id": "punisher",
+      "from": "<dt>First appearance</dt><dd>Daredevil: Born Again (2025)</dd>",
+      "to": "<dt>First appearance</dt><dd>Daredevil (2016, season 2)</dd>",
+      "count": 1
+    },
+    {
+      "id": "jessica-jones",
+      "from": "Selected Defenders-era television context only; no cross-version identity or future plot inferred. Complete scene and appearance review pending.",
+      "to": "Selected Defenders-era and Born Again television context; no cross-version identity or future plot inferred. Complete appearance review pending.",
+      "count": 1
+    },
+    {
+      "id": "luke-cage",
+      "from": "Selected Defenders-era television context only; no cross-version identity or future plot inferred. Complete scene and appearance review pending.",
+      "to": "Selected Defenders-era and Born Again television context; no cross-version identity or future plot inferred. Complete appearance review pending.",
+      "count": 1
+    },
+    {
+      "id": "maya-lopez",
+      "from": "Copies any fighting style",
+      "to": "Trained fighter",
+      "count": 1
+    },
+    {
+      "id": "foggy-nelson",
+      "from": "Selected Defenders-era television context only; no cross-version identity or future plot inferred. Complete scene and appearance review pending.",
+      "to": "Selected Defenders-era and Born Again television context; no cross-version identity or future plot inferred. Complete appearance review pending.",
+      "count": 1
+    },
+    {
+      "id": "karen-page",
+      "from": "Selected Defenders-era television context only; no cross-version identity or future plot inferred. Complete scene and appearance review pending.",
+      "to": "Selected Defenders-era and Born Again television context; no cross-version identity or future plot inferred. Complete appearance review pending.",
+      "count": 1
+    },
+    {
+      "id": "bullseye-dex",
+      "from": "Selected Defenders-era television context only; no cross-version identity or future plot inferred. Complete scene and appearance review pending.",
+      "to": "Selected Defenders-era and Born Again television context; no cross-version identity or future plot inferred. Complete appearance review pending.",
+      "count": 1
+    }
+  ],
+  "limits": "One full article and selected indexed extracts inspected; no direct viewing or full canon audit. Born Again status explicitly scoped to its season-two finale; subsequent screen events not fully audited. No new Doomsday plot claims or deployment."
+}

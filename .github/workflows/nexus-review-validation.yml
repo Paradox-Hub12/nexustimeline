@@ -23,6 +23,7 @@ on:
       - 'review/phase-iv-03b-avengers-profiles'
       - 'review/phase-iv-03c-cosmic-profiles'
       - 'review/phase-iv-03d-mystic-profiles'
+      - 'review/phase-iv-03e-street-profiles'
 
 permissions:
   contents: read

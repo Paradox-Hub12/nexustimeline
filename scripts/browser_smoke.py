@@ -635,6 +635,18 @@ with sync_playwright() as pw:
             go(route)
             assert expected in page.locator('dl.facts').text_content(),route
     test('Phase IV-03D mystic and multiverse character boundaries',phase_iv_03d_mystic_profiles)
+    def phase_iv_03e_street_profiles():
+        for route,links,sources in [["/characters/daredevil/",6,4],["/characters/kingpin/",6,3],["/characters/punisher/",5,3],["/characters/jessica-jones/",5,3],["/characters/luke-cage/",5,2],["/characters/iron-fist-danny-rand/",5,2],["/characters/moon-knight/",2,1],["/characters/maya-lopez/",4,3],["/characters/bullseye-dex/",5,2],["/characters/foggy-nelson/",5,3],["/characters/karen-page/",5,2],["/characters/kilgrave/",4,3]]:
+            go(route)
+            section=page.locator('#screen-history-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        for route,expected in [['/characters/daredevil/','Daredevil (2015)'],['/characters/punisher/','Daredevil (2016, season 2)'],['/characters/kingpin/','Relinquishes the mayoralty']]:
+            go(route)
+            assert expected in page.locator('dl.facts').text_content(),route
+    test('Phase IV-03E street-level histories and first appearances',phase_iv_03e_street_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
