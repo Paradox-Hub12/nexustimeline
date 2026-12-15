@@ -669,6 +669,13 @@ with sync_playwright() as pw:
         go('/characters/hela/')
         assert 'Presumed dead after Ragnarok' in page.locator('dl.facts').text_content()
     test('Phase IV-03G secondary character histories and status',phase_iv_03g_secondary_profiles)
+    def phase_iv_03h_character_directory():
+        go('/characters/')
+        assert page.locator('#character-review-scope').is_visible()
+        assert page.locator('a.who').count()==179
+        assert 'Coverage varies by character' in page.locator('main').text_content()
+        assert page.locator('#character-review-scope a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
+    test('Phase IV-03H character directory coverage and review scope',phase_iv_03h_character_directory)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

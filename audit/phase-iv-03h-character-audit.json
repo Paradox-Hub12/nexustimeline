@@ -1,0 +1,33 @@
+{
+  "batch": "IV-03H",
+  "date": "2026-12-15",
+  "base_commit": "313e3736049cc5e67f65818c97af7a5d8f76e4f3",
+  "baseline": {
+    "character_directory_routes": 179,
+    "planned_enriched_character_profiles": 81,
+    "related_dossiers": 1,
+    "remaining_outside_enrichment": 98,
+    "street_validation": {
+      "run": 49519941833,
+      "result": "success"
+    },
+    "legacy_validation": {
+      "run": 49520161614,
+      "result": "success"
+    }
+  },
+  "implementation": [
+    "Correct directory claims to reflect selected rather than exhaustive story milestones",
+    "Permanent structural archive audit across all character profiles, search, directory and sitemap",
+    "Compare each enriched section against all seven IV-03 source registers",
+    "Produce editorial triage, duplicate metadata, legacy link and external source review queues",
+    "Include audit in review and deployment workflows",
+    "Add browser regression for character directory"
+  ],
+  "limits": [
+    "The complete archive has not been manually fact-checked.",
+    "Prior batch references are inventoried, not treated as independently verified by this audit.",
+    "Actual audit counts and browser results depend on the new CI run.",
+    "No production change."
+  ]
+}

@@ -26,6 +26,7 @@ on:
       - 'review/phase-iv-03e-street-profiles'
       - 'review/phase-iv-03f-legacy-profiles'
       - 'review/phase-iv-03g-secondary-profiles'
+      - 'review/phase-iv-03h-character-audit'
 
 permissions:
   contents: read
@@ -85,6 +86,7 @@ jobs:
           python3 scripts/audit_interactive_data.py
           python3 scripts/audit_phase_iii_release.py
           python3 scripts/audit_doomsday_evidence.py
+          python3 scripts/audit_character_archive.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
