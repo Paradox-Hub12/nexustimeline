@@ -1,0 +1,55 @@
+{
+  "batch": "P5C-04",
+  "date": "2026-12-15",
+  "base_commit": "509a41a4d39430a9d5f3cc0f205a354c5092eab7",
+  "prior_validation_run": 49450677287,
+  "updated_routes": [
+    "/x-men-timeline/",
+    "/multiverse-earth-numbers/",
+    "/mcu-timeline/",
+    "/movies/x-men/",
+    "/movies/x2-x-men-united/",
+    "/movies/x-men-the-last-stand/",
+    "/movies/x-men-origins-wolverine/",
+    "/movies/x-men-first-class/",
+    "/movies/the-wolverine/",
+    "/movies/x-men-days-of-future-past/",
+    "/movies/deadpool/",
+    "/movies/x-men-apocalypse/",
+    "/movies/logan/",
+    "/movies/deadpool-2/",
+    "/movies/dark-phoenix/",
+    "/movies/the-new-mutants/",
+    "/movies/the-fantastic-four-first-steps/",
+    "/movies/deadpool-and-wolverine/"
+  ],
+  "findings": [
+    "Earth-828 identified on screen and confirmed by D23; changed archive designation to screen designation in directory and table.",
+    "Added missing New Mutants story card without inventing an exact date.",
+    "Distinguished rogue TVA agent Paradox from agency policy; Logan’s anchor-being status is a later revelation.",
+    "Removed repeated Logan ending assertion from 13 Fox film profiles including metadata.",
+    "Distinguished cross-universe viewing sequence from single-world chronology; preserved existing links and catalog IDs.",
+    "Avoided absolute first-mutant claim about Kamala; source confirms mutation."
+  ],
+  "sources": [
+    "https://d23.com/the-fantastic-four-first-steps-cast-talks-putting-their-whole-hearts-into-marvel-studios-cosmic-action-adventure/",
+    "https://www.rogerebert.com/reviews/the-fantastic-four-first-steps-movie-review",
+    "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+    "https://www.20thcenturystudios.com/movies/the-new-mutants",
+    "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+    "https://www.20thcenturystudios.com/movies/logan",
+    "https://www.thewrap.com/x-men-movies-in-chronological-order-how-to-watch/",
+    "https://ew.com/movies/2019/06/06/x-men-timeline-explained/",
+    "https://www.gamesradar.com/entertainment/superhero-movies/deadpool-and-wolverine-loki-canon-sacred-timeline-explained/",
+    "https://d23.com/quiz-prove-youre-the-ultimate-ms-marvel-fan/",
+    "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  ],
+  "targeted_checks": 111,
+  "limitations": [
+    "No comprehensive scene-level or all-title chronology audit.",
+    "No master catalog ordering changes; cross-universe links retained as viewing guidance.",
+    "Potential duplicate generic descriptions in other non-MCU franchises and search-index assets need P5C-05 audit.",
+    "No unreleased Doomsday plot content added.",
+    "Fresh full-site regression pending."
+  ]
+}
