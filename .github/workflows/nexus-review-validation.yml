@@ -5,6 +5,7 @@ on:
     branches:
       - 'review/2026-12-15-doomsday-editorial'
       - 'review/p5c-doomsday-readiness'
+      - 'review/p5c-02-character-evidence'
 
 permissions:
   contents: read
