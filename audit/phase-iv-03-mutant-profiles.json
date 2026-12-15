@@ -1,0 +1,253 @@
+{
+  "batch": "IV-03A",
+  "date": "2026-12-15",
+  "base_commit": "5b3231b47cb87da4275355345227e6f19c8f2b7e",
+  "previous_validation": 49500482673,
+  "scope": "12 existing mutant character profiles; screen history and continuity boundaries",
+  "profiles": [
+    {
+      "id": "beast",
+      "title": "Science, identity and mutant diplomacy",
+      "links": [
+        "movies/x-men-first-class/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "movies/the-marvels/"
+      ],
+      "sources": [
+        "first",
+        "last",
+        "days"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "title": "Leadership across two histories",
+      "links": [
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "characters/professor-x/"
+      ],
+      "sources": [
+        "last",
+        "days",
+        "days2"
+      ]
+    },
+    {
+      "id": "storm",
+      "title": "From team protector to the Sentinel resistance",
+      "links": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-days-of-future-past/",
+        "encyclopedia/sentinel-dystopia/"
+      ],
+      "sources": [
+        "x2",
+        "days"
+      ]
+    },
+    {
+      "id": "nightcrawler",
+      "title": "A victim of manipulation who becomes an ally",
+      "links": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-apocalypse/",
+        "characters/storm/"
+      ],
+      "sources": [
+        "x2b",
+        "x2"
+      ]
+    },
+    {
+      "id": "mystique",
+      "title": "The decision that changes the future",
+      "links": [
+        "movies/x-men-first-class/",
+        "movies/x-men-days-of-future-past/",
+        "characters/magneto/",
+        "encyclopedia/sentinel-dystopia/"
+      ],
+      "sources": [
+        "first",
+        "days"
+      ]
+    },
+    {
+      "id": "rogue",
+      "title": "Power, intimacy and the mutant cure",
+      "links": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "characters/iceman/",
+        "encyclopedia/mutant-cure/"
+      ],
+      "sources": [
+        "x2",
+        "last",
+        "days"
+      ]
+    },
+    {
+      "id": "iceman",
+      "title": "From student to resistance fighter",
+      "links": [
+        "movies/x2-x-men-united/",
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "characters/rogue/"
+      ],
+      "sources": [
+        "x2",
+        "last",
+        "days"
+      ]
+    },
+    {
+      "id": "kitty-pryde",
+      "title": "Phasing and a different kind of time travel",
+      "links": [
+        "movies/x-men-the-last-stand/",
+        "movies/x-men-days-of-future-past/",
+        "encyclopedia/time-heist/"
+      ],
+      "sources": [
+        "last",
+        "days"
+      ]
+    },
+    {
+      "id": "colossus",
+      "title": "Metal form and two screen roles",
+      "links": [
+        "movies/x-men-days-of-future-past/",
+        "movies/deadpool/",
+        "movies/deadpool-2/",
+        "characters/deadpool/"
+      ],
+      "sources": [
+        "days",
+        "col",
+        "col2"
+      ]
+    },
+    {
+      "id": "gambit",
+      "title": "The Void resistance and an unresolved exit",
+      "links": [
+        "movies/deadpool-and-wolverine/",
+        "places/the-void/",
+        "characters/cassandra-nova/"
+      ],
+      "sources": [
+        "dp",
+        "gambit"
+      ]
+    },
+    {
+      "id": "x-23",
+      "title": "Laura’s survival and separate screen contexts",
+      "links": [
+        "movies/logan/",
+        "movies/deadpool-and-wolverine/",
+        "characters/wolverine/",
+        "places/the-void/"
+      ],
+      "sources": [
+        "logan",
+        "dp"
+      ]
+    },
+    {
+      "id": "cassandra-nova",
+      "title": "A ruler of the Void and the Time Ripper",
+      "links": [
+        "movies/deadpool-and-wolverine/",
+        "characters/professor-x/",
+        "places/the-void/",
+        "encyclopedia/time-variance-authority/"
+      ],
+      "sources": [
+        "dp",
+        "dp2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "days",
+      "url": "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+      "title": "Days of Future Past plot register",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "days2",
+      "url": "https://www.imdb.com/title/tt1877832/plotsummary/",
+      "title": "Days of Future Past selected plot summaries",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "last",
+      "url": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+      "title": "The Last Stand plot register",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "x2",
+      "url": "https://www.avclub.com/x2-2003-1798260430",
+      "title": "A.V. Club: X2 retrospective",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "x2b",
+      "url": "https://www.imdb.com/title/tt0290334/plotsummary/",
+      "title": "X2 selected plot summaries",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "first",
+      "url": "https://www.avclub.com/x-men-first-class-2011-1798260188",
+      "title": "A.V. Club: First Class retrospective",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "dp",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/deadpool-and-wolverine-ending-explained/",
+      "title": "GamesRadar+: Deadpool & Wolverine ending",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "dp2",
+      "url": "https://www.gamespot.com/articles/deadpool-and-wolverine-ending-explained-what-it-means-for-the-mcus-x-men/1100-6525300/",
+      "title": "GameSpot: Deadpool & Wolverine recap",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "col",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
+      "title": "Deadpool plot register",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "col2",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_2",
+      "title": "Deadpool 2 plot register",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "logan",
+      "url": "https://en.wikipedia.org/wiki/Logan_%28film%29",
+      "title": "Logan plot register",
+      "access": "indexed source extract reviewed"
+    },
+    {
+      "id": "gambit",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/deadpool-and-wolverine-gambit-post-credits-deleted-scene-marvel-sparkle-circles/",
+      "title": "GamesRadar+: separately released Gambit footage",
+      "access": "indexed source extract reviewed"
+    }
+  ],
+  "limits": "Selected source extracts; not a complete scene or casting audit. No new Doomsday plot claims. No new pages. Production unchanged."
+}

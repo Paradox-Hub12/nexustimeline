@@ -19,6 +19,7 @@ on:
       - 'review/phase-iii-07-visual-storytelling'
       - 'review/phase-iii-08-release-quality'
       - 'review/phase-iv-02-doomsday-evidence'
+      - 'review/phase-iv-03-mutant-profiles'
 
 permissions:
   contents: read
