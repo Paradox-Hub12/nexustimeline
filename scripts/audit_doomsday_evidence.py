@@ -3,11 +3,18 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import json
+from screen_evidence import validate_claim
 root=Path("docs")
 data=json.loads(Path("audit/phase-iv-02-doomsday-evidence.json").read_text(encoding="utf-8"))
 assert len({r["id"] for r in data["targets"]})==len(data["targets"])==9
 for row in data["targets"]:
-    assert row["status"]=="pending_screen_verification" and not row["claims"], row
+    assert row["status"] in ("pending_screen_verification", "reported_screen_detail", "verified_screen_event"), row
+    if row["status"] == "pending_screen_verification":
+        assert not row["claims"], row
+    else:
+        assert row["claims"], row
+        for claim in row["claims"]: validate_claim(claim, root)
+        assert any(c["verification_status"] == row["status"] for c in row["claims"]), row
     for route in row["routes"]:
         assert route.startswith("/") and ".." not in route.split("/")
         assert (root/route.strip("/")/"index.html").is_file(),route
@@ -29,4 +36,4 @@ for href in ("#facts","#central","#after-viewing"):
 assert "/editorial-standards/#screen-evidence-policy" in guide.links
 for p in ("movies/avengers-doomsday","doctor-doom-explained"):
     assert "/avengers-doomsday-guide/#doomsday-evidence-status" in Page(root/p/"index.html").links
-print("DOOMSDAY EVIDENCE READINESS",json.dumps({"pending_topics":len(data["targets"]),"approved_new_plot_claims":0,"scope":"Pre-release integration scaffold only"}))
+print("DOOMSDAY EVIDENCE READINESS",json.dumps({"pending_topics":sum(r["status"]=="pending_screen_verification" for r in data["targets"]),"recorded_screen_claims":sum(len(r["claims"]) for r in data["targets"]),"scope":"Structural evidence gate; not factual certification"}))
