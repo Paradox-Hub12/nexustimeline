@@ -606,10 +606,23 @@ with sync_playwright() as pw:
             assert section.locator('a[target="_blank"]').count()==sources,route
             assert 'No new Doomsday plot claims' in section.text_content(),route
         go('/characters/war-machine/')
-        assert 'precise substitution date' in page.locator('.facts-grid').text_content()
+        assert 'precise substitution date' in page.locator('dl.facts').text_content()
         go('/characters/hawkeye/')
-        assert 'permanent retirement is not established' in page.locator('.facts-grid').text_content()
+        assert 'permanent retirement is not established' in page.locator('dl.facts').text_content()
     test('Phase IV-03B Avengers screen histories and identity boundaries',phase_iv_03b_avengers_profiles)
+    def phase_iv_03c_cosmic_profiles():
+        for route,links,sources in [["/characters/mister-fantastic/",5,3],["/characters/invisible-woman/",5,3],["/characters/human-torch/",4,3],["/characters/the-thing/",5,3],["/characters/silver-surfer/",6,3],["/characters/galactus/",6,3],["/characters/doctor-doom/",5,3],["/encyclopedia/franklin-richards/",6,2],["/characters/adam-warlock/",5,3],["/characters/the-high-evolutionary/",5,3]]:
+            go(route)
+            section=page.locator('#screen-history-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        go('/characters/silver-surfer/')
+        assert 'subsequent fate unknown' in page.locator('dl.facts').text_content()
+        go('/characters/galactus/')
+        assert 'death and exact destination not established' in page.locator('dl.facts').text_content()
+    test('Phase IV-03C Fantastic Four and cosmic profiles',phase_iv_03c_cosmic_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
