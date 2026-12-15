@@ -225,6 +225,22 @@ with sync_playwright() as pw:
         assert page.evaluate("window.NEXUS_ROUTES['doomsday-disney'].length")==16
         assert page.locator('#n3-plan-list article').count()>0
     test('O2 Disney-based viewing route and source list',seo_disney_route)
+    def secret_wars_growth():
+        go('/movies/avengers-secret-wars/')
+        assert page.locator('#secret-wars-viewing a[href="/watch-planner/?route=secret-wars-core"]').count()==1
+        go('/watch-planner/?route=secret-wars-core')
+        assert page.locator('#n3-plan').input_value()=='secret-wars-core'
+        assert page.evaluate("window.NEXUS_ROUTES['secret-wars-core'].length")==8
+        assert page.locator('#n3-plan-list article').count()>0
+        assert 'not official prerequisites' in page.locator('#n38-route-note').inner_text()
+        go('/encyclopedia/incursions/')
+        assert page.locator('#compare-reality-crises article').count()==4
+        go('/daily-nexus/')
+        assert page.locator('#practice-reading article').count()==4
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==70
+        go('/explained/')
+        assert page.locator('#crossover-answers article').count()==3
+    test('V-05–08 crossover discovery, learning and planner',secret_wars_growth)
     def seo_contextual_links():
         for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
             go(source)
