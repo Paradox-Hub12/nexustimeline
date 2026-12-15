@@ -9,6 +9,7 @@ on:
       - 'docs/**'
       - '.github/workflows/nexus-pages.yml'
       - 'scripts/**'
+      - 'audit/**'
 
 concurrency:
   group: nexus-pages
@@ -80,6 +81,9 @@ jobs:
           python3 scripts/audit_encyclopedia_context.py
           python3 scripts/audit_encyclopedia_archive.py
           python3 scripts/audit_seo_growth.py
+          python3 scripts/audit_secret_wars.py
+          python3 scripts/test_knowledge_maintenance.py
+          python3 scripts/audit_knowledge_maintenance.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
