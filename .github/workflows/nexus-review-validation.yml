@@ -13,6 +13,7 @@ on:
       - 'review/phase-iii-doomsday-launch'
       - 'review/phase-iii-02-viewing'
       - 'review/phase-iii-03-sony-archive'
+      - 'review/phase-iii-04-eternals'
 
 permissions:
   contents: read

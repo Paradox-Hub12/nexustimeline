@@ -507,6 +507,22 @@ with sync_playwright() as pw:
         assert links==['/movies/venom/','/movies/venom-let-there-be-carnage/','/movies/venom-the-last-dance/']
         assert page.locator('#sony-viewing-routes').is_visible()
     test('Phase III-03 Sony title profiles and trilogy viewing order',phase_iii_03_sony_archive)
+    def phase_iii_04_eternals_profiles():
+        for slug,count in [('kingo',4),('thena',3),('ajak',3),('ikaris',4),('sersi',5)]:
+            go('/characters/'+slug+'/')
+            assert page.locator('#eternals-character-context').count()==1
+            assert page.locator('.ctl-row').count()==count,slug
+            assert page.locator('#eternals-character-context a[href*="d23.com"]').count()==1
+            assert page.locator('#eternals-character-context').is_visible()
+        go('/characters/kingo/')
+        assert 'Taken by Arishem' in page.locator('.open-archive-status').text_content()
+        go('/encyclopedia/eternals/#eternals-roster')
+        assert page.locator('#eternals-roster tbody tr').count()==10
+        assert page.locator('#eternals-roster tbody a').count()==5
+        go('/movies/eternals/')
+        assert page.locator('#eternals-story-context').is_visible()
+        assert page.locator('a[href="/encyclopedia/eternals/#eternals-roster"]').count()==1
+    test('Phase III-04 Eternals character profiles and ten-member roster',phase_iii_04_eternals_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

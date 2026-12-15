@@ -1,0 +1,142 @@
+{
+  "batch": "Phase III-04",
+  "date": "2026-12-15",
+  "base_commit": "917457f02fe4d827d4a3291d76aa33662ce41890",
+  "previous_validation": {
+    "run": 49469956966,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 33,
+    "short_profile_candidates": 385
+  },
+  "scope": "Five existing Eternals profiles, team dossier and film context. Replace vague and overconfident current-status labels with last-seen evidence, expand life-stage timelines and link ten-member roster. No new URLs.",
+  "profiles": [
+    {
+      "slug": "kingo",
+      "old_status": "Active",
+      "revised_status": "Taken by Arishem with Sersi and Phastos at the end of Eternals; subsequent fate unresolved.",
+      "moments": 4,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "https://www.digitalspy.com/movies/a38120880/eternals-ending-explained-marvel-mcu/",
+        "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/"
+      ]
+    },
+    {
+      "slug": "thena",
+      "old_status": "Active — in space",
+      "revised_status": "Last seen traveling with Makkari and Druig aboard the Domo; their search for the missing Eternals remains unresolved in the film.",
+      "moments": 3,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "https://www.inverse.com/entertainment/eternals-ending-explained",
+        "https://www.radiotimes.com/movies/eternals-ending-explained-marvel-spoilers/"
+      ]
+    },
+    {
+      "slug": "ajak",
+      "old_status": "Died (2024)",
+      "revised_status": "Killed before the team reunites in Eternals; Ikaris is responsible for her death.",
+      "moments": 3,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/",
+        "https://www.digitalspy.com/movies/a38120880/eternals-ending-explained-marvel-mcu/"
+      ]
+    },
+    {
+      "slug": "ikaris",
+      "old_status": "Died (2024)",
+      "revised_status": "Last seen flying into the Sun at the end of Eternals; no return is established by the film.",
+      "moments": 4,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/",
+        "https://www.radiotimes.com/movies/eternals-ending-explained-marvel-spoilers/"
+      ]
+    },
+    {
+      "slug": "sersi",
+      "old_status": "Taken by Arishem",
+      "revised_status": "Taken by Arishem with Kingo and Phastos after stopping the Emergence; their judgment remains unresolved at the end of Eternals.",
+      "moments": 5,
+      "sources": [
+        "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/",
+        "https://www.radiotimes.com/movies/eternals-ending-explained-marvel-spoilers/",
+        "https://www.digitalspy.com/movies/a38120880/eternals-ending-explained-marvel-mcu/"
+      ]
+    }
+  ],
+  "roster": [
+    {
+      "name": "Ajak",
+      "actor": "Salma Hayek",
+      "power": "Healing; communication with Celestials",
+      "profile": "ajak"
+    },
+    {
+      "name": "Sersi",
+      "actor": "Gemma Chan",
+      "power": "Matter transformation",
+      "profile": "sersi"
+    },
+    {
+      "name": "Ikaris",
+      "actor": "Richard Madden",
+      "power": "Flight and energy beams",
+      "profile": "ikaris"
+    },
+    {
+      "name": "Kingo",
+      "actor": "Kumail Nanjiani",
+      "power": "Energy blasts",
+      "profile": "kingo"
+    },
+    {
+      "name": "Thena",
+      "actor": "Angelina Jolie",
+      "power": "Energy weapons",
+      "profile": "thena"
+    },
+    {
+      "name": "Gilgamesh",
+      "actor": "Don Lee",
+      "power": "Strength and energy-enhanced fists",
+      "profile": null
+    },
+    {
+      "name": "Makkari",
+      "actor": "Lauren Ridloff",
+      "power": "Speed",
+      "profile": null
+    },
+    {
+      "name": "Phastos",
+      "actor": "Brian Tyree Henry",
+      "power": "Technology and invention",
+      "profile": null
+    },
+    {
+      "name": "Sprite",
+      "actor": "Lia McHugh",
+      "power": "Illusions",
+      "profile": null
+    },
+    {
+      "name": "Druig",
+      "actor": "Barry Keoghan",
+      "power": "Mind control",
+      "profile": null
+    }
+  ],
+  "sources": [
+    "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+    "https://d23.com/a-to-z/eternals-film/",
+    "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/",
+    "https://www.radiotimes.com/movies/eternals-ending-explained-marvel-spoilers/",
+    "https://www.inverse.com/entertainment/eternals-ending-explained",
+    "https://www.digitalspy.com/movies/a38120880/eternals-ending-explained-marvel-mcu/"
+  ],
+  "limits": "Official introductory article read; ending accounts reviewed through indexed extracts. No full film screening or current appearance audit; no later-return claims. Remaining five team members have roster entries, not standalone pages. Existing catalogue/film year fields unchanged. Review only; validation pending."
+}
