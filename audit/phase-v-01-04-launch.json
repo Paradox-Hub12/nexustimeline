@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "batch": "V-01–04",
+  "date": "2026-12-15",
+  "base_commit": "3df990c4deb40773f09efc246d188bac1aa55f56",
+  "production_baseline": "0b50b1da3022b33cff73c4f94b12533e1c8b017a",
+  "release_gate": {
+    "required": [
+      "full cumulative review success for candidate SHA",
+      "main remains at inspected baseline or reconcile new commits",
+      "fast-forward only",
+      "production deployment workflow success",
+      "public route and interaction checks"
+    ],
+    "rollback": "Revert release through reviewed Git commit; do not force-reset main.",
+    "status": "pending"
+  },
+  "sources": [
+    {
+      "url": "https://www.reuters.com/lifestyle/avengers-doomsday-brings-reunions-reinvention-marvel-2026-12-15/",
+      "date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "access": "indexed extract reviewed",
+      "supports": "Premiere and attributed sequel context, not plot outcomes"
+    },
+    {
+      "url": "https://ksa.voxcinemas.com/movies/avengers-doomsday",
+      "access": "indexed cinema listing reviewed",
+      "supports": "Saudi Arabia scheduled theatrical date 2026-12-16"
+    },
+    {
+      "url": "https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here",
+      "access": "indexed official extract reviewed",
+      "supports": "UK scheduled date 2026-12-16"
+    },
+    {
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "access": "indexed official extract reviewed",
+      "supports": "US scheduled date 2026-12-18"
+    }
+  ],
+  "integration": [
+    {
+      "target": "doom-identity",
+      "routes": [
+        "/doctor-doom-explained/",
+        "/movies/avengers-doomsday/",
+        "/doomsday-character-guide/"
+      ]
+    },
+    {
+      "target": "character-fates",
+      "routes": [
+        "/doomsday-character-guide/",
+        "/characters/",
+        "/character-journeys/",
+        "/relationship-explorer/"
+      ]
+    },
+    {
+      "target": "world-crossings",
+      "routes": [
+        "/multiverse-map/",
+        "/multiverse-earth-numbers/",
+        "/road-to-doomsday/"
+      ]
+    },
+    {
+      "target": "incursion-mechanics",
+      "routes": [
+        "/encyclopedia/incursions/",
+        "/encyclopedia/time-variance-authority/",
+        "/marvel-events/"
+      ]
+    },
+    {
+      "target": "artifacts-locations",
+      "routes": [
+        "/artifacts/",
+        "/places/",
+        "/encyclopedia/"
+      ]
+    },
+    {
+      "target": "ending",
+      "routes": [
+        "/movies/avengers-doomsday/",
+        "/avengers-doomsday-guide/",
+        "/marvel-events/"
+      ]
+    },
+    {
+      "target": "credits",
+      "routes": [
+        "/doomsday-post-credit-scenes/",
+        "/multiverse-saga-post-credit-scenes/"
+      ]
+    },
+    {
+      "target": "secret-wars",
+      "routes": [
+        "/movies/avengers-secret-wars/",
+        "/avengers-doomsday-guide/"
+      ]
+    },
+    {
+      "target": "predictions",
+      "routes": [
+        "/fan-theories/"
+      ]
+    }
+  ],
+  "rules": [
+    "Use IV-02 evidence register and IV-08 structural claim gate before updating facts.",
+    "Keep premiere, regional opening and review dates distinct.",
+    "When new screen facts are verified, update all affected routes and related search/graph data where warranted, retaining continuity boundaries.",
+    "Do not alter character status, chronology or credits count without specific evidence.",
+    "Do not place new-film spoilers in headlines, metadata, default summaries or social previews."
+  ],
+  "approved_new_plot_claims": [],
+  "limitations": [
+    "No new film scene independently verified in this batch.",
+    "Live web retrieval is a textual baseline, not browser certification.",
+    "Regional date cards are schedules, not a claim of actual availability."
+  ]
+}
