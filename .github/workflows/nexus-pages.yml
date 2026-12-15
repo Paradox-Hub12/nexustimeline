@@ -84,6 +84,7 @@ jobs:
           python3 scripts/audit_secret_wars.py
           python3 scripts/test_knowledge_maintenance.py
           python3 scripts/audit_knowledge_maintenance.py
+          python3 scripts/audit_launch_handoff.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
