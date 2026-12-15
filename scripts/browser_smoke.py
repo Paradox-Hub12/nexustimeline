@@ -475,6 +475,24 @@ with sync_playwright() as pw:
         assert 'second Nicolas Cage Ghost Rider film' in page.locator('main').inner_text()
         assert 'Made before Marvel Studios existed' not in page.locator('main').inner_text()
     test('P5D editorial evidence and chronology rendering',p5d_editorial_rendering)
+    def phase3_viewing_routes():
+        go('/avengers-doomsday-guide/')
+        page.locator('a.chip[href="#after-viewing"]').click()
+        section=page.locator('#after-viewing')
+        assert section.is_visible()
+        assert section.locator('a.enc-card').count()==4
+        assert 'does not reveal the new film' in section.inner_text()
+        assert 'not verified the finished film' in section.inner_text()
+        go('/doomsday-post-credit-scenes/')
+        assert 'not the credits-scene count for Avengers: Doomsday' in page.locator('main').inner_text()
+        assert page.locator('article.n17-scene').count()==6
+        go('/movies/avengers-doomsday/')
+        assert page.locator('a[href="/avengers-doomsday-guide/#after-viewing"]').is_visible()
+        for slug in ['howard-the-duck','the-punisher-1989','captain-america','the-punisher-2004','man-thing','punisher-war-zone']:
+            go('/movies/'+slug+'/')
+            assert 'Made before Marvel Studios existed' not in page.locator('main').inner_text()
+            assert page.locator('meta[name="description"]').get_attribute('content').find('Made before Marvel Studios existed')==-1
+    test('Phase III after-viewing navigation and legacy film descriptions',phase3_viewing_routes)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
