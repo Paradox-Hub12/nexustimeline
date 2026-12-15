@@ -262,6 +262,26 @@ with sync_playwright() as pw:
         assert page.evaluate("window.NEXUS_DAILY.questions.slice(70).every(q=>q.length===8 && q[1].length===4 && q[2]>=0 && q[2]<4)")
         assert '76 questions available' in page.locator('#n8-available').inner_text()
     test('VI-01–04 film depth, relationships, map evidence and expanded practice',depth_and_evidence_lab)
+    def quality_and_reference():
+        go('/movies/the-wolverine/')
+        assert page.evaluate("typeof window.NEXUS_DAILY")=='undefined', 'Unused daily data still loaded on reviewed movie page'
+        assert page.locator('main').get_attribute('tabindex')=='-1'
+        page.locator('a.skip').focus()
+        page.keyboard.press('Enter')
+        assert page.locator('main').evaluate("(el)=>el===document.activeElement")
+        go('/daily-nexus/')
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==76
+        go('/encyclopedia/incursions/')
+        figure=page.locator('#reality-crises-reference')
+        assert figure.count()==1
+        img=figure.locator('img')
+        img.scroll_into_view_if_needed()
+        page.wait_for_function("document.querySelector('#reality-crises-reference img').naturalWidth > 0")
+        assert img.get_attribute('width')=='1200'
+        assert img.get_attribute('height')=='1200'
+        assert img.get_attribute('alt')
+        assert page.locator('a[download="nexus-reality-crises.svg"]').count()==1
+    test('VI-05–08 unused payload, keyboard skip and reference graphic',quality_and_reference)
     def seo_contextual_links():
         for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
             go(source)
