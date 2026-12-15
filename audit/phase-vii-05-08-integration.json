@@ -1,0 +1,50 @@
+{
+  "batch": "VII-05–08",
+  "date": "2026-12-15",
+  "profiles": [
+    {
+      "route": "/characters/angel-2006/",
+      "film": "/movies/x-men-the-last-stand/",
+      "comparison": "/characters/angel-2016/"
+    },
+    {
+      "route": "/characters/yukio-deadpool/",
+      "film": "/movies/deadpool-2/",
+      "comparison": "/characters/yukio-2013/"
+    }
+  ],
+  "corrected": "/characters/wolverine/",
+  "sources": [
+    {
+      "url": "https://www.rogerebert.com/reviews/x-men-the-last-stand-2006",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710712/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt5463162/characters/nm3101617/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://comicbook.com/marvel/news/deadpool-2-credits-scenes/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.metacritic.com/movie/deadpool-2/credits/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://comicbook.com/movies/news/deadpool-and-wolverine-anchor-being-mcu-iron-man-robert-downey-jr-kevin-feige/",
+      "access": "indexed extract reviewed"
+    }
+  ],
+  "visual": "/assets/art/guides/phoenix-continuities.svg",
+  "academy": "/daily-nexus/#continuity-lab",
+  "scope": "Selected earlier screen context; cross-portrayal links are comparison only. No new Doomsday plot claims. Later Yukio appearances remain pending independent verification."
+}
