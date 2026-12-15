@@ -7,6 +7,7 @@ on:
       - 'review/p5c-doomsday-readiness'
       - 'review/p5c-02-character-evidence'
       - 'review/p5c-03-encyclopedia-evidence'
+      - 'review/p5c-04-chronology'
 
 permissions:
   contents: read
