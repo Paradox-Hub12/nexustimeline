@@ -32,6 +32,7 @@ on:
       - 'review/phase-iv-05-seo-growth'
       - 'review/phase-iv-06-engagement'
       - 'review/phase-iv-07-secret-wars'
+      - 'review/phase-iv-08-maintenance'
 
 permissions:
   contents: read
@@ -96,6 +97,8 @@ jobs:
           python3 scripts/audit_encyclopedia_archive.py
           python3 scripts/audit_seo_growth.py
           python3 scripts/audit_secret_wars.py
+          python3 scripts/test_knowledge_maintenance.py
+          python3 scripts/audit_knowledge_maintenance.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
