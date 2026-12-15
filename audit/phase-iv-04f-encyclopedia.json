@@ -1,0 +1,111 @@
+{
+  "batch": "IV-04F",
+  "date": "2026-12-15",
+  "base_commit": "4b59a9c25e926668f8be006e441fc17b30a3b2e9",
+  "entries": [
+    {
+      "id": "encyclopedia/incursions",
+      "title": "Warnings, causes and unresolved thresholds",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "characters/clea/",
+        "encyclopedia/dreamwalking/",
+        "encyclopedia/anchor-beings/",
+        "encyclopedia/cross-universe-portals/"
+      ],
+      "sources": [
+        "incursion",
+        "clea"
+      ]
+    },
+    {
+      "id": "encyclopedia/anchor-beings",
+      "title": "A world-specific claim, not an identity checklist",
+      "links": [
+        "movies/deadpool-and-wolverine/",
+        "encyclopedia/time-ripper/",
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/incursions/",
+        "characters/mr-paradox/"
+      ],
+      "sources": [
+        "anchor"
+      ]
+    },
+    {
+      "id": "encyclopedia/canon-events",
+      "title": "A theory challenged within the story",
+      "links": [
+        "movies/spider-man-across-the-spider-verse/",
+        "encyclopedia/spider-society/",
+        "characters/spider-man-2099/",
+        "characters/miles-morales-animated/",
+        "encyclopedia/anchor-beings/"
+      ],
+      "sources": [
+        "canon",
+        "canon2"
+      ]
+    },
+    {
+      "id": "encyclopedia/consciousness-time-travel",
+      "title": "Changing a history through an earlier body",
+      "links": [
+        "movies/x-men-days-of-future-past/",
+        "characters/kitty-pryde/",
+        "characters/wolverine/",
+        "encyclopedia/sentinel-dystopia/",
+        "encyclopedia/time-heist/"
+      ],
+      "sources": [
+        "xmen",
+        "xmen2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "incursion",
+      "url": "https://www.thewrap.com/doctor-strange-2-multiverse-of-madness-ending-explained/",
+      "title": "TheWrap · Multiverse of Madness ending",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "clea",
+      "url": "https://ew.com/movies/doctor-strange-multiverse-madness-end-credits-scenes-explained/",
+      "title": "Entertainment Weekly · Clea's warning",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "anchor",
+      "url": "https://www.thewrap.com/deadpool-and-wolverine-ending-explained/",
+      "title": "TheWrap · Deadpool & Wolverine ending",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "canon",
+      "url": "https://time.com/6284128/spider-man-across-the-spider-verse-ending/",
+      "title": "TIME · Across the Spider-Verse ending",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "canon2",
+      "url": "https://www.gamesradar.com/spider-man-across-the-spider-verse-ending-explained/",
+      "title": "GamesRadar+ · Canon events and Miles",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "xmen",
+      "url": "https://ew.com/movies/2019/06/06/x-men-timeline-explained/",
+      "title": "Entertainment Weekly · X-Men timeline",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "xmen2",
+      "url": "https://ew.com/x-men-evolution-of-wolverine-11771461",
+      "title": "Entertainment Weekly · Wolverine's screen history",
+      "access": "indexed source extract reviewed 2026-12-15"
+    }
+  ],
+  "limits": "Scoped summaries based on selected extracts and existing dossiers; external link strings recorded, no exhaustive scene audit or new-film plot."
+}

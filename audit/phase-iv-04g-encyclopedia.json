@@ -1,0 +1,106 @@
+{
+  "batch": "IV-04G",
+  "date": "2026-12-15",
+  "base_commit": "4b59a9c25e926668f8be006e441fc17b30a3b2e9",
+  "entries": [
+    {
+      "id": "encyclopedia/planet-zero",
+      "title": "The destination and the transformations",
+      "links": [
+        "movies/fantastic-four-2015/",
+        "encyclopedia/baxter-foundation/",
+        "encyclopedia/quantum-gate-2015/",
+        "encyclopedia/cosmic-ray-exposure/",
+        "movies/the-fantastic-four-first-steps/"
+      ],
+      "sources": [
+        "planet",
+        "planet2"
+      ]
+    },
+    {
+      "id": "encyclopedia/quantum-gate-2015",
+      "title": "Research institution, apparatus and destination",
+      "links": [
+        "movies/fantastic-four-2015/",
+        "encyclopedia/baxter-foundation/",
+        "encyclopedia/planet-zero/",
+        "encyclopedia/quantum-technology/",
+        "places/quantum-realm/"
+      ],
+      "sources": [
+        "planet",
+        "planet2"
+      ]
+    },
+    {
+      "id": "encyclopedia/symbiote-codex",
+      "title": "The bond and the reason for the pursuit",
+      "links": [
+        "movies/venom-the-last-dance/",
+        "characters/venom/",
+        "encyclopedia/symbiotes/",
+        "encyclopedia/knull/",
+        "encyclopedia/xenophages/"
+      ],
+      "sources": [
+        "codex",
+        "codex2"
+      ]
+    },
+    {
+      "id": "encyclopedia/light-power-entanglement",
+      "title": "A temporary link between different abilities",
+      "links": [
+        "movies/the-marvels/",
+        "encyclopedia/quantum-bands/",
+        "characters/captain-marvel/",
+        "characters/monica-rambeau/",
+        "characters/ms-marvel/"
+      ],
+      "sources": [
+        "marvels",
+        "marvels2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "planet",
+      "url": "https://www.rogerebert.com/reviews/fantastic-four-2015",
+      "title": "RogerEbert.com · Fantastic Four (2015)",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "planet2",
+      "url": "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+      "title": "Fantastic Four (2015) · plot reference",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "codex",
+      "url": "https://thedirect.com/article/venom-die-the-last-dance-ending",
+      "title": "The Direct · Codex explanation",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "codex2",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/venom-the-last-dance-director-talks-her-beautiful-memory-of-filming-the-ending-everybody-was-super-emotional/",
+      "title": "GamesRadar+ · Director on Venom's sacrifice",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "marvels",
+      "url": "https://www.gamesradar.com/the-marvels-ending-explained-dar-benn-hala-sun-monica-rambeau/",
+      "title": "GamesRadar+ · The Marvels ending",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "marvels2",
+      "url": "https://www.gamesradar.com/marvel-phase-5-release-dates-new-mcu-movies-shows-lineup/",
+      "title": "GamesRadar+ · Phase 5 story recap",
+      "access": "indexed source extract reviewed 2026-12-15"
+    }
+  ],
+  "limits": "Scoped summaries based on selected extracts and existing dossiers; external link strings recorded, no exhaustive scene audit or new-film plot."
+}

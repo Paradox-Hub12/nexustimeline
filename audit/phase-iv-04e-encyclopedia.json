@@ -1,0 +1,107 @@
+{
+  "batch": "IV-04E",
+  "date": "2026-12-15",
+  "base_commit": "4b59a9c25e926668f8be006e441fc17b30a3b2e9",
+  "entries": [
+    {
+      "id": "encyclopedia/battle-of-new-york",
+      "title": "From individual heroes to a public team",
+      "links": [
+        "movies/the-avengers/",
+        "movies/captain-america-civil-war/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/time-heist/",
+        "encyclopedia/tesseract/"
+      ],
+      "sources": [
+        "civil",
+        "timetravel"
+      ]
+    },
+    {
+      "id": "encyclopedia/battle-of-sokovia",
+      "title": "Why Ultron's defeat does not end the conflict",
+      "links": [
+        "movies/avengers-age-of-ultron/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/avengers-civil-war/",
+        "characters/ultron/",
+        "places/sokovia/"
+      ],
+      "sources": [
+        "ultron",
+        "civil"
+      ]
+    },
+    {
+      "id": "encyclopedia/avengers-civil-war",
+      "title": "Political division and a personal rupture",
+      "links": [
+        "movies/captain-america-civil-war/",
+        "encyclopedia/sokovia-accords/",
+        "encyclopedia/battle-of-sokovia/",
+        "characters/winter-soldier/",
+        "movies/avengers-infinity-war/"
+      ],
+      "sources": [
+        "civil",
+        "civilfilm"
+      ]
+    },
+    {
+      "id": "encyclopedia/time-heist",
+      "title": "Borrowing stones rather than undoing the past",
+      "links": [
+        "movies/avengers-endgame/",
+        "encyclopedia/the-snap/",
+        "encyclopedia/blip/",
+        "shows/loki-season-1/",
+        "places/quantum-realm/"
+      ],
+      "sources": [
+        "endgame",
+        "timetravel",
+        "branch"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "civil",
+      "url": "https://d23.com/captain-america-civil-war-what-you-need-to-know-before-you-see-it/",
+      "title": "D23 · Avengers history before Civil War",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "ultron",
+      "url": "https://d23.com/a-to-z/avengers-age-of-ultron-film/",
+      "title": "D23 · Age of Ultron",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "civilfilm",
+      "url": "https://d23.com/a-to-z/captain-america-civil-war-film/",
+      "title": "D23 · Civil War",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "endgame",
+      "url": "https://d23.com/a-to-z/avengers-endgame-film/",
+      "title": "D23 · Endgame",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "timetravel",
+      "url": "https://time.com/5576656/avengers-endgame-time-travel/",
+      "title": "TIME · Endgame time travel",
+      "access": "indexed source extract reviewed 2026-12-15"
+    },
+    {
+      "id": "branch",
+      "url": "https://www.gamespot.com/articles/avengers-endgames-time-travel-is-badly-explained-h/1100-6466567/",
+      "title": "GameSpot · Endgame branch rules",
+      "access": "indexed source extract reviewed 2026-12-15"
+    }
+  ],
+  "limits": "Scoped summaries based on selected extracts and existing dossiers; external link strings recorded, no exhaustive scene audit or new-film plot."
+}
