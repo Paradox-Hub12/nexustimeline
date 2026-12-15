@@ -67,6 +67,9 @@ jobs:
       - name: Milestone 29 site-wide content and technical audit
         run: python3 scripts/audit_site.py
 
+      - name: Editorial near-duplicate and short-profile review
+        run: python3 scripts/audit_editorial_quality.py
+
       - name: M39 search ranking and interactive data integrity
         run: |
           node scripts/test_search.cjs
