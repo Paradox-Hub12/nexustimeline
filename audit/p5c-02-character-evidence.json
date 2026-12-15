@@ -1,0 +1,285 @@
+{
+  "batch": "P5C-02",
+  "review_date": "2026-12-15",
+  "scope": "Doomsday roster classification and priority continuity corrections; not an exhaustive factual rewatch of all earlier productions",
+  "base_commit": "ed518d8896952cdf94267a2e097200379b39b503",
+  "prior_validation_run": 49400461318,
+  "roster": {
+    "total": 36,
+    "official": 33,
+    "teaser": 1,
+    "story_context": 2,
+    "comparison": "Exact actor set match against manually transcribed December 7 Disney UK billing; accents normalized",
+    "missing": [],
+    "extra": [],
+    "entries": [
+      {
+        "id": "recap-doom",
+        "name": "Victor von Doom / Doctor Doom",
+        "actor": "Robert Downey Jr.",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-steve",
+        "name": "Steve Rogers / Captain America",
+        "actor": "Chris Evans",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-thor",
+        "name": "Thor",
+        "actor": "Chris Hemsworth",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-sam",
+        "name": "Sam Wilson / Captain America",
+        "actor": "Anthony Mackie",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-scott",
+        "name": "Scott Lang / Ant-Man",
+        "actor": "Paul Rudd",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-reed",
+        "name": "Reed Richards / Mister Fantastic",
+        "actor": "Pedro Pascal",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-sue",
+        "name": "Sue Storm / Invisible Woman",
+        "actor": "Vanessa Kirby",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-johnny",
+        "name": "Johnny Storm / Human Torch",
+        "actor": "Joseph Quinn",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-ben",
+        "name": "Ben Grimm / The Thing",
+        "actor": "Ebon Moss-Bachrach",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-charles",
+        "name": "Charles Xavier / Professor X",
+        "actor": "Patrick Stewart",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-erik",
+        "name": "Erik Lehnsherr / Magneto",
+        "actor": "Ian McKellen",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-cyclops",
+        "name": "Scott Summers / Cyclops",
+        "actor": "James Marsden",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-beast",
+        "name": "Hank McCoy / Beast",
+        "actor": "Kelsey Grammer",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-nightcrawler",
+        "name": "Kurt Wagner / Nightcrawler",
+        "actor": "Alan Cumming",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-mystique",
+        "name": "Raven Darkholme / Mystique",
+        "actor": "Rebecca Romijn",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-gambit",
+        "name": "Remy LeBeau / Gambit",
+        "actor": "Channing Tatum",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-yelena",
+        "name": "Yelena Belova",
+        "actor": "Florence Pugh",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-bucky",
+        "name": "Bucky Barnes / Winter Soldier",
+        "actor": "Sebastian Stan",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-walker",
+        "name": "John Walker / U.S. Agent",
+        "actor": "Wyatt Russell",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-alexei",
+        "name": "Alexei Shostakov / Red Guardian",
+        "actor": "David Harbour",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-ghost",
+        "name": "Ava Starr / Ghost",
+        "actor": "Hannah John-Kamen",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-bob",
+        "name": "Bob Reynolds / Sentry",
+        "actor": "Lewis Pullman",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-shuri",
+        "name": "Shuri / Black Panther",
+        "actor": "Letitia Wright",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-mbaku",
+        "name": "M’Baku",
+        "actor": "Winston Duke",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-namor",
+        "name": "Namor",
+        "actor": "Tenoch Huerta Mejía",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-namora",
+        "name": "Namora",
+        "actor": "Mabel Cadena",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-attuma",
+        "name": "Attuma",
+        "actor": "Alex Livinalli",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-loki",
+        "name": "Loki",
+        "actor": "Tom Hiddleston",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-shang",
+        "name": "Shang-Chi",
+        "actor": "Simu Liu",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-peggy",
+        "name": "Peggy Carter",
+        "actor": "Hayley Atwell",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-joaquin",
+        "name": "Joaquin Torres / Falcon",
+        "actor": "Danny Ramirez",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-cassie",
+        "name": "Cassie Lang",
+        "actor": "Kathryn Newton",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-kate",
+        "name": "Kate Bishop / Hawkeye",
+        "actor": "Hailee Steinfeld",
+        "classification": "Official cast"
+      },
+      {
+        "id": "recap-love",
+        "name": "Love",
+        "actor": "India Rose Hemsworth",
+        "classification": "Official teaser appearance"
+      },
+      {
+        "id": "recap-monica",
+        "name": "Monica Rambeau",
+        "actor": "Teyonah Parris",
+        "classification": "Story context · not principal billing"
+      },
+      {
+        "id": "recap-banner",
+        "name": "Bruce Banner / Hulk",
+        "actor": "Mark Ruffalo",
+        "classification": "Story context · not principal billing"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://press.disney.co.uk/news/cast-and-filmmakers-of-marvel-studios-avengers-doomsday-assemble-in-london-for-epic-uk-fan-event",
+      "date": "2026-12-07",
+      "role": "33-name billing, not complete film credits"
+    },
+    {
+      "url": "https://press.disney.co.uk/press-kit/avengers-doomsday-press-kit",
+      "role": "Alternative official billing omits Steinfeld"
+    },
+    {
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "date": "2026-12-02",
+      "role": "Actor-character mapping for named guide entries"
+    },
+    {
+      "url": "https://au.variety.com/2026/film/news/hailee-steinfeld-avengers-doomsday-kate-bishop-42838/",
+      "date": "2026-11-23",
+      "role": "Steinfeld confirmed Kate Bishop return"
+    },
+    {
+      "url": "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+      "date": "2026-09-29",
+      "role": "Encore setup and incomplete cast disclosure"
+    },
+    {
+      "url": "https://ew.com/thor-avengers-doomsday-teaser-chris-hemsworth-daughter-love-11877294",
+      "role": "Love teaser identification"
+    },
+    {
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "role": "US rating and official media list"
+    },
+    {
+      "url": "https://video.disney.com/watch/avengers-doomsday-official-clip-thor-and-steve-662121f4397f1deb74851fcd",
+      "date": "2026-12-07",
+      "role": "Official clip"
+    },
+    {
+      "url": "https://video.disney.com/watch/avengers-doomsday-official-clip-we-ve-got-trust-issues-6623d2b242bc548631e50a15",
+      "date": "2026-12-08",
+      "role": "Official clip"
+    }
+  ],
+  "limitations": [
+    "Do not infer exact variants or in-film outcomes from casting.",
+    "No newly rumored cast or unverified premiere reactions added.",
+    "Some earlier-story claims remain to be checked against primary released material; no assertion of full historical certification.",
+    "No full browser certification until workflow completes."
+  ],
+  "targeted_checks": 45
+}
