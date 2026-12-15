@@ -8,7 +8,8 @@
     "audit/phase-iv-03*-profiles.json",
     "audit/phase-iv-04*-encyclopedia.json",
     "audit/phase-iv-07-secret-wars.json",
-    "audit/phase-vii-01-04-archive.json"
+    "audit/phase-vii-01-04-archive.json",
+    "audit/phase-vii-05-08-integration.json"
   ],
   "releases": [
     {
