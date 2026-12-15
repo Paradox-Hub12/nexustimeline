@@ -1,0 +1,346 @@
+{
+  "batch": "IV-03B",
+  "date": "2026-12-15",
+  "base_commit": "8286519660d01f776f97829982883e92c11e9933",
+  "previous_validation": 49504232441,
+  "scope": "12 existing Avengers and New Avengers profiles; selected history and identity context",
+  "profiles": [
+    {
+      "id": "yelena-belova",
+      "title": "From Red Room operative to a chosen team",
+      "links": [
+        "movies/black-widow/",
+        "shows/hawkeye/",
+        "movies/thunderbolts/",
+        "characters/black-widow/",
+        "characters/sentry/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "red-guardian",
+      "title": "The former symbol and the surrogate father",
+      "links": [
+        "movies/black-widow/",
+        "movies/thunderbolts/",
+        "characters/yelena-belova/",
+        "characters/black-widow/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        21,
+        4
+      ]
+    },
+    {
+      "id": "us-agent",
+      "title": "A title lost and a new identity",
+      "links": [
+        "shows/the-falcon-and-the-winter-soldier/",
+        "characters/captain-america-sam-wilson/",
+        "characters/valentina-allegra-de-fontaine/",
+        "movies/thunderbolts/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        8,
+        9,
+        3
+      ]
+    },
+    {
+      "id": "ghost",
+      "title": "Quantum instability and survival",
+      "links": [
+        "movies/ant-man-and-the-wasp/",
+        "characters/janet-van-dyne/",
+        "places/quantum-realm/",
+        "movies/thunderbolts/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        10,
+        11,
+        4
+      ]
+    },
+    {
+      "id": "sentry",
+      "title": "Bob, Sentry and the Void",
+      "links": [
+        "movies/thunderbolts/",
+        "characters/yelena-belova/",
+        "encyclopedia/new-avengers/",
+        "places/the-void/"
+      ],
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "valentina-allegra-de-fontaine",
+      "title": "From recruitment to public rebranding",
+      "links": [
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/black-widow/",
+        "movies/black-panther-wakanda-forever/",
+        "movies/thunderbolts/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        12,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "winter-soldier",
+      "title": "From coerced service to independent action",
+      "links": [
+        "shows/the-falcon-and-the-winter-soldier/",
+        "characters/captain-america-sam-wilson/",
+        "characters/valentina-allegra-de-fontaine/",
+        "movies/thunderbolts/",
+        "encyclopedia/new-avengers/"
+      ],
+      "sources": [
+        9,
+        7
+      ]
+    },
+    {
+      "id": "war-machine",
+      "title": "The real Rhodey and the impersonator",
+      "links": [
+        "movies/iron-man-2/",
+        "movies/captain-america-civil-war/",
+        "movies/avengers-endgame/",
+        "shows/secret-invasion/"
+      ],
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "title": "Grief, mentorship and accountability",
+      "links": [
+        "movies/avengers-endgame/",
+        "shows/hawkeye/",
+        "characters/kate-bishop/",
+        "characters/yelena-belova/",
+        "encyclopedia/ronin-period/"
+      ],
+      "sources": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "black-widow",
+      "title": "A family beyond the Red Room",
+      "links": [
+        "movies/black-widow/",
+        "movies/avengers-endgame/",
+        "shows/hawkeye/",
+        "characters/yelena-belova/",
+        "characters/hawkeye/"
+      ],
+      "sources": [
+        0,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "hulk",
+      "title": "A family development after Endgame",
+      "links": [
+        "shows/she-hulk-attorney-at-law/",
+        "characters/she-hulk/",
+        "places/sakaar/",
+        "movies/avengers-endgame/",
+        "doctor-doom-explained/"
+      ],
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "monica-rambeau",
+      "title": "Closing a breach and entering another reality",
+      "links": [
+        "movies/the-marvels/",
+        "shows/wandavision/",
+        "characters/beast/",
+        "characters/captain-marvel/",
+        "characters/ms-marvel/",
+        "multiverse-map/"
+      ],
+      "sources": [
+        19,
+        20
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 0,
+      "url": "https://d23.com/meet-the-characters-of-marvel-studios-black-widow/",
+      "title": "D23: Black Widow characters",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 1,
+      "url": "https://www.tvline.com/recaps/hawkeye-recap-finale-episode-6-1234768784/",
+      "title": "TVLine: Hawkeye finale",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 2,
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+      "title": "GamesRadar+: Thunderbolts* ending",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 3,
+      "url": "https://www.inverse.com/entertainment/thunderbolts-ending-explained-new-avengers",
+      "title": "Inverse: New Avengers formation",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 4,
+      "url": "https://www.tvline.com/news/thunderbolts-asterisk-explained-new-avengers-yelena-bucky-1235442821/",
+      "title": "TVLine: Thunderbolts* team",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 5,
+      "url": "https://time.com/7281383/thunderbolts-end-credits-scenes/",
+      "title": "TIME: Thunderbolts* credits",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 6,
+      "url": "https://www.techradar.com/streaming/entertainment/thunderbolts-ending-explained",
+      "title": "TechRadar: Thunderbolts* ending",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 7,
+      "url": "https://en.wikipedia.org/wiki/Thunderbolts%2A",
+      "title": "Thunderbolts* plot summary",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deseret.com/2021/4/23/22399168/tfatws-falcon-winter-soldier-finale-john-walker-us-agent/",
+      "title": "Deseret News: Walker's finale",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 9,
+      "url": "https://www.theringer.com/2021/04/23/marvel/falcon-winter-soldier-finale-recap-new-captain-america",
+      "title": "The Ringer: Falcon and Winter Soldier finale",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 10,
+      "url": "https://comicbook.com/marvel/news/ant-man-and-the-wasp-ending-explained/",
+      "title": "ComicBook: Ant-Man and the Wasp ending",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 11,
+      "url": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+      "title": "Ant-Man and the Wasp plot summary",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 12,
+      "url": "https://time.com/6230414/black-panther-wakanda-forever-valentina-thunderbolts/",
+      "title": "TIME: Valentina in Wakanda Forever",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 13,
+      "url": "https://www.tvline.com/lists/secret-invasion-finale-explained-director-rhodey-reveal-deleted-scenes/",
+      "title": "TVLine: Rhodey replacement director interview",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 14,
+      "url": "https://www.thepopverse.com/marvel-secret-invasion-ending-explained-explainer-plot-spoilers-disney-plus",
+      "title": "Popverse: Secret Invasion finale",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 15,
+      "url": "https://d23.com/what-to-know-before-you-watch-hawkeye/",
+      "title": "D23: Clint and Natasha's earlier history",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 16,
+      "url": "https://www.gamesradar.com/hawkeye-ending-explained-episode-6-kingpin-dead/",
+      "title": "GamesRadar+: Hawkeye ending",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 17,
+      "url": "https://www.tvline.com/casting-news/she-hulk-recap-season-1-finale-hulk-son-skaar-episode-9-1234886641/",
+      "title": "TVLine: She-Hulk finale",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 18,
+      "url": "https://comicbook.com/tv-shows/news/marvel-she-hulk-episode-9-recap-spoilers-finale-images-whose-show-is-this/",
+      "title": "ComicBook: She-Hulk family scene",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 19,
+      "url": "https://ew.com/movies/marvels-ending-post-credits-scene-explained/",
+      "title": "Entertainment Weekly: The Marvels ending",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 20,
+      "url": "https://www.thewrap.com/the-marvels-credits-scene-explained/",
+      "title": "TheWrap: The Marvels credits",
+      "access": "indexed source extract reviewed in this batch"
+    },
+    {
+      "id": 21,
+      "url": "https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29",
+      "title": "Black Widow plot summary",
+      "access": "indexed source extract reviewed in this batch"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "war-machine",
+      "from": "Fights Thanos&#x27;s army.",
+      "to": "Rhodey&#x27;s armored identity appears in the battle against Thanos; the substitution date remains unresolved."
+    },
+    {
+      "id": "war-machine",
+      "from": "Active — was secretly replaced by a Skrull",
+      "to": "Rescued from Skrull captivity in Secret Invasion; precise substitution date and subsequent status not established."
+    },
+    {
+      "id": "hawkeye",
+      "from": "Retired — passed the bow to Kate Bishop",
+      "to": "Returns home with Kate after the Hawkeye finale; permanent retirement is not established."
+    }
+  ],
+  "limits": "Selected source extracts and existing dossier context only; no complete scene or current appearance audit. No new Doomsday plot claims. No new pages or deployment."
+}

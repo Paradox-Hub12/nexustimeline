@@ -20,6 +20,7 @@ on:
       - 'review/phase-iii-08-release-quality'
       - 'review/phase-iv-02-doomsday-evidence'
       - 'review/phase-iv-03-mutant-profiles'
+      - 'review/phase-iv-03b-avengers-profiles'
 
 permissions:
   contents: read

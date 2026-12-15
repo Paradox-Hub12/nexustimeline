@@ -597,6 +597,19 @@ with sync_playwright() as pw:
             assert section.locator('a[target="_blank"]').count()==sources,route
             assert 'No new Doomsday plot claims' in section.text_content(),route
     test('Phase IV-03 mutant screen histories and continuity boundaries',phase_iv_03_mutant_profiles)
+    def phase_iv_03b_avengers_profiles():
+        for route,links,sources in [["/characters/yelena-belova/",6,3],["/characters/red-guardian/",5,2],["/characters/us-agent/",5,3],["/characters/ghost/",5,3],["/characters/sentry/",4,2],["/characters/valentina-allegra-de-fontaine/",5,3],["/characters/winter-soldier/",5,2],["/characters/war-machine/",4,2],["/characters/hawkeye/",5,2],["/characters/black-widow/",5,3],["/characters/hulk/",5,2],["/characters/monica-rambeau/",6,2]]:
+            go(route)
+            section=page.locator('#screen-history-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        go('/characters/war-machine/')
+        assert 'precise substitution date' in page.locator('.facts-grid').text_content()
+        go('/characters/hawkeye/')
+        assert 'permanent retirement is not established' in page.locator('.facts-grid').text_content()
+    test('Phase IV-03B Avengers screen histories and identity boundaries',phase_iv_03b_avengers_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
