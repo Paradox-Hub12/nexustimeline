@@ -6,6 +6,7 @@ on:
       - 'review/2026-12-15-doomsday-editorial'
       - 'review/p5c-doomsday-readiness'
       - 'review/p5c-02-character-evidence'
+      - 'review/p5c-03-encyclopedia-evidence'
 
 permissions:
   contents: read
