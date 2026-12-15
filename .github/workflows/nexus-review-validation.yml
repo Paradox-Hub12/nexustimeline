@@ -9,6 +9,7 @@ on:
       - 'review/p5c-03-encyclopedia-evidence'
       - 'review/p5c-04-chronology'
       - 'review/p5c-05-seo-quality'
+      - 'review/p5d-phase-ii-release'
 
 permissions:
   contents: read
