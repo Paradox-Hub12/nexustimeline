@@ -38,6 +38,7 @@ on:
       - 'review/phase-vi-01-04-depth'
       - 'review/phase-vi-05-08-quality'
       - 'review/phase-vii-01-04-archive'
+      - 'review/phase-vii-05-08-integration'
 
 permissions:
   contents: read
