@@ -45,7 +45,7 @@ def run():
         assert Counter(internal)==Counter("/"+x for x in row["links"]),(p,"link inventory differs")
         assert Counter(external)==Counter(refs[x] for x in row["sources"]),(p,"reference inventory differs")
         counts[batch]+=1;counts["internal_links"]+=len(internal);counts["external_reference_links"]+=len(external)
-    for b in ("IV-04A","IV-04B","IV-04C","IV-04D"):assert counts[b]==4,counts
+    for b in ("IV-04A","IV-04B","IV-04C","IV-04D","IV-04E","IV-04F","IV-04G"):assert counts[b]==4,counts
     report={"registered_dossiers":len(records),**dict(counts),"distinct_reference_urls":len(sources),"scope":"Static route, markup and source-URL inventory checks only; external reachability and claim accuracy are not certified."}
     out=Path("audit-results");out.mkdir(exist_ok=True)
     (out/"encyclopedia-context-quality.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")

@@ -1,0 +1,28 @@
+{
+  "batch": "IV-04H",
+  "date": "2026-12-15",
+  "base_commit": "baaa43355e51dc35f5ee0ddd1b71d63e5f433c5a",
+  "previous_validation": {
+    "run": 49521714936,
+    "result": "success"
+  },
+  "baseline": {
+    "encyclopedia_dossiers": 224,
+    "location_dossiers": 49,
+    "registered_enrichment_dossiers": 28,
+    "remaining_outside_current_enrichment": 245
+  },
+  "implementation": [
+    "Enforce complete directory, sitemap and search coverage across encyclopedia and atlas",
+    "Record metadata, legacy-link, source and remaining-enrichment triage",
+    "Extend registered enrichment audit to IV-04E-G",
+    "Add directory review scope and browser checks",
+    "Run both audits in review and production workflows"
+  ],
+  "limits": [
+    "Current CI pending.",
+    "Archive-wide structural coverage is not claim-by-claim verification.",
+    "External URLs inventoried rather than automatically certified.",
+    "No production deployment."
+  ]
+}

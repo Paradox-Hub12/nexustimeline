@@ -689,6 +689,21 @@ with sync_playwright() as pw:
         go('/places/mirror-dimension/')
         assert 'occupants can still be harmed' in page.locator('main').text_content()
     test('Phase IV-04A-D encyclopedia continuity, source and location checks',phase_iv_04abcd_encyclopedia)
+    def phase_iv_04efgh_encyclopedia():
+        for route,links,sources in [["/encyclopedia/battle-of-new-york/",5,2],["/encyclopedia/battle-of-sokovia/",5,2],["/encyclopedia/avengers-civil-war/",5,2],["/encyclopedia/time-heist/",5,3],["/encyclopedia/incursions/",5,2],["/encyclopedia/anchor-beings/",5,1],["/encyclopedia/canon-events/",5,2],["/encyclopedia/consciousness-time-travel/",5,2],["/encyclopedia/planet-zero/",5,2],["/encyclopedia/quantum-gate-2015/",5,2],["/encyclopedia/symbiote-codex/",5,2],["/encyclopedia/light-power-entanglement/",5,2]]:
+            go(route)
+            section=page.locator('#encyclopedia-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        go('/encyclopedia/')
+        assert page.locator('#encyclopedia-review-scope').is_visible()
+        assert page.locator('main a.enc-card').count()==224
+        go('/places/')
+        assert page.locator('#atlas-review-scope').is_visible()
+        assert page.locator('main a.pcard').count()==49
+    test('Phase IV-04E-H encyclopedia context and directory coverage',phase_iv_04efgh_encyclopedia)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

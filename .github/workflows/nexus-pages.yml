@@ -78,6 +78,7 @@ jobs:
           python3 scripts/audit_doomsday_evidence.py
           python3 scripts/audit_character_archive.py
           python3 scripts/audit_encyclopedia_context.py
+          python3 scripts/audit_encyclopedia_archive.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
