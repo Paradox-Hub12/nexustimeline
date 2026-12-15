@@ -2828,6 +2828,20 @@
       "id": "movies/the-wolverine/",
       "name": "The Wolverine",
       "type": "movies"
+    },
+    {
+      "id": "characters/angel-2006/",
+      "name": "Angel · 2006",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Separate Fox film portrayal"
+    },
+    {
+      "id": "characters/yukio-deadpool/",
+      "name": "Yukio · Deadpool films",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Separate Fox film portrayal"
     }
   ],
   "edges": [
@@ -12445,6 +12459,38 @@
       "kind": "editorial_related",
       "source_registers": [
         "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2006/",
+      "to": "movies/x-men-the-last-stand/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-05-08-integration.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2006/",
+      "to": "characters/angel-2016/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-05-08-integration.json"
+      ]
+    },
+    {
+      "from": "characters/yukio-deadpool/",
+      "to": "movies/deadpool-2/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-05-08-integration.json"
+      ]
+    },
+    {
+      "from": "characters/yukio-deadpool/",
+      "to": "characters/yukio-2013/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-05-08-integration.json"
       ]
     }
   ]
