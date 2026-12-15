@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://nexustimeline.com/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/mcu-timeline/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://nexustimeline.com/mcu-watch-order/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://nexustimeline.com/mcu-watch-order/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/release-calendar/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/characters/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/characters/iron-man/</loc></url>
@@ -35,7 +35,7 @@
 <url><loc>https://nexustimeline.com/characters/nick-fury/</loc></url>
 <url><loc>https://nexustimeline.com/characters/maria-hill/</loc></url>
 <url><loc>https://nexustimeline.com/characters/phil-coulson/</loc></url>
-<url><loc>https://nexustimeline.com/characters/peggy-carter/</loc></url>
+<url><loc>https://nexustimeline.com/characters/peggy-carter/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/characters/sharon-carter/</loc></url>
 <url><loc>https://nexustimeline.com/characters/everett-ross/</loc></url>
 <url><loc>https://nexustimeline.com/characters/happy-hogan/</loc></url>
@@ -287,7 +287,7 @@
 <url><loc>https://nexustimeline.com/places/nidavellir/</loc></url>
 <url><loc>https://nexustimeline.com/places/muspelheim/</loc></url>
 <url><loc>https://nexustimeline.com/places/niflheim/</loc></url>
-<url><loc>https://nexustimeline.com/places/xandar/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://nexustimeline.com/places/xandar/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/places/the-kyln/</loc></url>
 <url><loc>https://nexustimeline.com/places/morag/</loc></url>
 <url><loc>https://nexustimeline.com/places/knowhere/</loc></url>
@@ -311,7 +311,7 @@
 <url><loc>https://nexustimeline.com/places/wakanda/</loc></url>
 <url><loc>https://nexustimeline.com/places/talokan/</loc></url>
 <url><loc>https://nexustimeline.com/places/new-asgard/</loc></url>
-<url><loc>https://nexustimeline.com/places/sokovia/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://nexustimeline.com/places/sokovia/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/places/kamar-taj/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/places/madripoor/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://nexustimeline.com/places/celestial-island/</loc><lastmod>2026-12-15</lastmod></url>
@@ -329,7 +329,7 @@
 <url><loc>https://nexustimeline.com/places/witches-road/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/explore/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/watch-planner/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://nexustimeline.com/explained/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://nexustimeline.com/explained/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/infinity-stones/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://nexustimeline.com/marvel-events/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://nexustimeline.com/sacred-timeline-explained/</loc><lastmod>2026-12-14</lastmod></url>

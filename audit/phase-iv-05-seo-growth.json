@@ -1,0 +1,232 @@
+{
+  "batch": "IV-05A-D",
+  "date": "2026-12-15",
+  "base_commit": "d1d8fb732cf2b8467080930b7d0035954db43849",
+  "measurement": {
+    "status": "historical analysis summary recovered; original export unavailable; current measurements not verified",
+    "private_metrics": "Do not commit raw Search Console exports or private performance numbers.",
+    "analysis": "Inspect page/query and device/country dimensions; compare equivalent periods and indexing reports; do not infer cause from CTR alone.",
+    "next_measurement": "Obtain a fresh export after publication, with date range and search type; compare with matching previous period. Check indexing and URL Inspection separately."
+  },
+  "metadata": [
+    {
+      "route": "/places/sokovia/",
+      "intent": "location identity and consequences",
+      "title": "Sokovia in Marvel: Fictional Country, Battle & Accords | Nexus Timeline",
+      "description": "Sokovia is a fictional MCU country. Learn what happened in Age of Ultron, how Wanda and Zemo connect to it, and why the Sokovia Accords followed.",
+      "parent": "/places/",
+      "old_title": "Sokovia (Marvel) – Location, People &amp; Appearances | Nexus Timeline",
+      "old_description": "Sokovia is a fictional Eastern European country in the MCU, home to Wanda and Pietro Maximoff and Helmut Zemo. The disaster in its capital, Novi Grad, is the tu"
+    },
+    {
+      "route": "/places/xandar/",
+      "intent": "planet identity and screen events",
+      "title": "Xandar in Marvel: Nova Corps, Power Stone & Thanos | Nexus Timeline",
+      "description": "Explore Xandar in Guardians of the Galaxy, its Nova Corps and the Power Stone. Understand what is shown and what is reported about Thanos.",
+      "parent": "/places/",
+      "old_title": "Xandar (Marvel) – Location, People &amp; Appearances | Nexus Timeline",
+      "old_description": "Xandar is the planet protected by the Nova Corps in Guardians of the Galaxy (2014). The Guardians prevent Ronan from using the Power Stone against its populatio"
+    },
+    {
+      "route": "/characters/kingpin/",
+      "intent": "character history",
+      "title": "Wilson Fisk (Kingpin): Daredevil, Echo & Born Again | Nexus Timeline",
+      "description": "Follow Vincent D’Onofrio’s Wilson Fisk from Daredevil through Echo and Born Again, with his major relationships, political role and screen history.",
+      "parent": "/characters/",
+      "old_title": "Wilson Fisk (Kingpin) – MCU Timeline &amp; Profile | Nexus Timeline",
+      "old_description": "Wilson Fisk (Kingpin), played by Vincent D&#x27;Onofrio: powers, status and a timeline of every key MCU moment. Wilson Fisk, played by Vincent D’Onofrio, is a powerful New York crime boss whose struggle with Matt Murdock develops into a fight over political control of the city."
+    },
+    {
+      "route": "/characters/peggy-carter/",
+      "intent": "character and alternate identities",
+      "title": "Peggy Carter: Agent Carter, Captain Carter & MCU History | Nexus Timeline",
+      "description": "Explore Hayley Atwell’s Peggy Carter, her wartime and intelligence career, and how alternate Captain Carter stories differ from her main history.",
+      "parent": "/characters/",
+      "old_title": "Peggy Carter (Agent Carter) – MCU Timeline &amp; Profile | Nexus Timeline",
+      "old_description": "Peggy Carter (Agent Carter), played by Hayley Atwell: powers, status and a timeline of every key MCU moment. Steve Rogers&#x27;s great love and a founder of S.H.I.E.L.D. One of her variants took the serum and became Captain Carter."
+    },
+    {
+      "route": "/multiverse-earth-numbers/",
+      "intent": "reference and comparison",
+      "title": "Marvel Earth Numbers Explained: Earth-616, 838, 828 & More | Nexus Timeline",
+      "description": "Compare Marvel screen Earth numbers, including the MCU, Illuminati world, Fantastic Four and legacy universes. See evidence and continuity distinctions.",
+      "parent": null,
+      "old_title": "Marvel Multiverse Earth Numbers: 616, 838, 828 &amp; More | Nexus Timeline",
+      "old_description": "Compare selected Marvel screen universes and their Earth numbers, including Earth-616, Earth-838 and Earth-828. See how continuities and variants differ."
+    },
+    {
+      "route": "/mcu-watch-order/",
+      "intent": "release-order viewing",
+      "title": "MCU Watch Order: Marvel Movies & Shows in Release Order (2026) | Nexus Timeline",
+      "description": "Watch Marvel movies and shows in release order, organized by phase. Compare chronological order and choose a shorter Doomsday preparation route.",
+      "parent": null,
+      "old_title": "MCU Watch Order: Every Marvel Movie &amp; Show in Release Order (2026)",
+      "old_description": "The complete Marvel Cinematic Universe watch order by release date, phase by phase, with countdowns to Avengers: Doomsday, Your Friendly Neighborhood Spider-Man Season 2 and Secret Wars."
+    },
+    {
+      "route": "/mcu-timeline/",
+      "intent": "story-order viewing",
+      "title": "MCU Timeline: Marvel Movies & Shows in Chronological Order (2026) | Nexus Timeline",
+      "description": "Explore MCU movies and shows in chronological story order, with linked summaries and guidance for separate realities and upcoming titles.",
+      "parent": null,
+      "old_title": "MCU Timeline in Chronological Order (2026) | Nexus Timeline",
+      "old_description": "Every Marvel Cinematic Universe movie and Disney+ series in chronological story order, from Captain America in 1943 to Avengers: Doomsday, with summaries."
+    },
+    {
+      "route": "/encyclopedia/incursions/",
+      "intent": "concept explanation",
+      "title": "Marvel Incursions Explained: What Happens When Universes Collide | Nexus Timeline",
+      "description": "Understand incursions in Doctor Strange in the Multiverse of Madness, how they differ from timeline branches, and what remains unconfirmed.",
+      "parent": "/encyclopedia/",
+      "old_title": "Incursions | Nexus Timeline",
+      "old_description": "A destructive collision or overlap between universes."
+    },
+    {
+      "route": "/explained/",
+      "intent": "discovery hub",
+      "title": "Marvel Explained: Multiverse, Characters, Places & Story Guides | Nexus Timeline",
+      "description": "Find concise Marvel story guides, from Earth numbers and incursions to Sokovia, Xandar, character journeys and Avengers crossover context.",
+      "parent": null,
+      "old_title": "Marvel Explained | Nexus Timeline",
+      "old_description": "Visual guides to Infinity Stones, MCU events and the Sacred Timeline."
+    }
+  ],
+  "clusters": [
+    {
+      "route": "/explained/",
+      "heading": "Find a Marvel answer by topic",
+      "links": [
+        {
+          "href": "/places/sokovia/",
+          "label": "What is Sokovia in Marvel?"
+        },
+        {
+          "href": "/places/xandar/",
+          "label": "What happened to Xandar?"
+        },
+        {
+          "href": "/characters/kingpin/",
+          "label": "Wilson Fisk’s screen history"
+        },
+        {
+          "href": "/characters/peggy-carter/",
+          "label": "Peggy Carter and alternate Captain Carter"
+        },
+        {
+          "href": "/multiverse-earth-numbers/",
+          "label": "Marvel Earth numbers explained"
+        },
+        {
+          "href": "/encyclopedia/incursions/",
+          "label": "How incursions differ from branching timelines"
+        }
+      ]
+    },
+    {
+      "route": "/mcu-watch-order/",
+      "heading": "Choose the right viewing order",
+      "links": [
+        {
+          "href": "/mcu-timeline/",
+          "label": "Chronological MCU story order"
+        },
+        {
+          "href": "/road-to-doomsday/",
+          "label": "Avengers, X-Men and Fantastic Four recap"
+        },
+        {
+          "href": "/watch-planner/",
+          "label": "Build a personal watch plan"
+        }
+      ]
+    },
+    {
+      "route": "/mcu-timeline/",
+      "heading": "Explore other viewing routes",
+      "links": [
+        {
+          "href": "/mcu-watch-order/",
+          "label": "MCU release order by phase"
+        },
+        {
+          "href": "/multiverse-earth-numbers/",
+          "label": "Separate Earth numbers and continuities"
+        },
+        {
+          "href": "/x-men-timeline/",
+          "label": "X-Men film timeline"
+        }
+      ]
+    },
+    {
+      "route": "/multiverse-earth-numbers/",
+      "heading": "Compare the rules behind the realities",
+      "links": [
+        {
+          "href": "/encyclopedia/incursions/",
+          "label": "Incursions"
+        },
+        {
+          "href": "/encyclopedia/anchor-beings/",
+          "label": "Anchor beings"
+        },
+        {
+          "href": "/encyclopedia/canon-events/",
+          "label": "Canon events in Spider-Verse"
+        },
+        {
+          "href": "/encyclopedia/consciousness-time-travel/",
+          "label": "Consciousness time travel in X-Men"
+        },
+        {
+          "href": "/multiverse-map/",
+          "label": "Interactive multiverse map"
+        }
+      ]
+    },
+    {
+      "route": "/places/sokovia/",
+      "heading": "Follow the consequences of Sokovia",
+      "links": [
+        {
+          "href": "/encyclopedia/battle-of-sokovia/",
+          "label": "Battle of Sokovia"
+        },
+        {
+          "href": "/encyclopedia/sokovia-accords/",
+          "label": "Sokovia Accords"
+        },
+        {
+          "href": "/encyclopedia/avengers-civil-war/",
+          "label": "Avengers Civil War"
+        }
+      ]
+    },
+    {
+      "route": "/places/xandar/",
+      "heading": "Follow Xandar's cosmic connections",
+      "links": [
+        {
+          "href": "/encyclopedia/nova-corps/",
+          "label": "Nova Corps"
+        },
+        {
+          "href": "/encyclopedia/power-stone/",
+          "label": "Power Stone custody"
+        },
+        {
+          "href": "/movies/avengers-infinity-war/",
+          "label": "Infinity War"
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops/",
+    "https://developers.google.com/search/docs/essentials",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://developers.google.com/search/blog/2022/10/performance-data-deep-dive"
+  ],
+  "limits": "Review-only. Historical performance findings are not current rankings. No new indexed routes, fabricated search metrics, keyword stuffing, forced noindex, or promises of rich results."
+}

@@ -704,6 +704,17 @@ with sync_playwright() as pw:
         assert page.locator('#atlas-review-scope').is_visible()
         assert page.locator('main a.pcard').count()==49
     test('Phase IV-04E-H encyclopedia context and directory coverage',phase_iv_04efgh_encyclopedia)
+    def phase_iv_05_seo_growth():
+        for route,title,desc in [["/places/sokovia/","Sokovia in Marvel: Fictional Country, Battle & Accords | Nexus Timeline","Sokovia is a fictional MCU country. Learn what happened in Age of Ultron, how Wanda and Zemo connect to it, and why the Sokovia Accords followed."],["/places/xandar/","Xandar in Marvel: Nova Corps, Power Stone & Thanos | Nexus Timeline","Explore Xandar in Guardians of the Galaxy, its Nova Corps and the Power Stone. Understand what is shown and what is reported about Thanos."],["/characters/kingpin/","Wilson Fisk (Kingpin): Daredevil, Echo & Born Again | Nexus Timeline","Follow Vincent D’Onofrio’s Wilson Fisk from Daredevil through Echo and Born Again, with his major relationships, political role and screen history."],["/characters/peggy-carter/","Peggy Carter: Agent Carter, Captain Carter & MCU History | Nexus Timeline","Explore Hayley Atwell’s Peggy Carter, her wartime and intelligence career, and how alternate Captain Carter stories differ from her main history."],["/multiverse-earth-numbers/","Marvel Earth Numbers Explained: Earth-616, 838, 828 & More | Nexus Timeline","Compare Marvel screen Earth numbers, including the MCU, Illuminati world, Fantastic Four and legacy universes. See evidence and continuity distinctions."],["/mcu-watch-order/","MCU Watch Order: Marvel Movies & Shows in Release Order (2026) | Nexus Timeline","Watch Marvel movies and shows in release order, organized by phase. Compare chronological order and choose a shorter Doomsday preparation route."],["/mcu-timeline/","MCU Timeline: Marvel Movies & Shows in Chronological Order (2026) | Nexus Timeline","Explore MCU movies and shows in chronological story order, with linked summaries and guidance for separate realities and upcoming titles."],["/encyclopedia/incursions/","Marvel Incursions Explained: What Happens When Universes Collide | Nexus Timeline","Understand incursions in Doctor Strange in the Multiverse of Madness, how they differ from timeline branches, and what remains unconfirmed."],["/explained/","Marvel Explained: Multiverse, Characters, Places & Story Guides | Nexus Timeline","Find concise Marvel story guides, from Earth numbers and incursions to Sokovia, Xandar, character journeys and Avengers crossover context."]]:
+            go(route)
+            assert page.title()==title,route
+            assert page.locator('meta[name="description"]').get_attribute('content')==desc,route
+        for route,links in [["/explained/",6],["/mcu-watch-order/",3],["/mcu-timeline/",3],["/multiverse-earth-numbers/",5],["/places/sokovia/",3],["/places/xandar/",3]]:
+            go(route)
+            section=page.locator('#search-topic-paths')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('a').count()==links,route
+    test('Phase IV-05 search metadata and topic links',phase_iv_05_seo_growth)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
