@@ -1,0 +1,110 @@
+{
+  "batch": "IV-04B",
+  "date": "2026-12-15",
+  "base_commit": "eab15daff1c39431561225bbd41ff97e612b732f",
+  "entries": [
+    {
+      "id": "encyclopedia/captain-america-shield",
+      "title": "A physical artifact and a public responsibility",
+      "links": [
+        "movies/avengers-endgame/",
+        "shows/the-falcon-and-the-winter-soldier/",
+        "movies/captain-america-brave-new-world/",
+        "characters/captain-america-sam-wilson/",
+        "characters/us-agent/"
+      ],
+      "sources": [
+        "shield",
+        "shield2"
+      ]
+    },
+    {
+      "id": "encyclopedia/temporal-loom",
+      "title": "Processing timelines versus selecting them",
+      "links": [
+        "shows/loki-season-2/",
+        "characters/loki/",
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/time-slipping/"
+      ],
+      "sources": [
+        "loom",
+        "loom2"
+      ]
+    },
+    {
+      "id": "encyclopedia/tesseract",
+      "title": "Container, energy source and alternate custody",
+      "links": [
+        "encyclopedia/space-stone/",
+        "encyclopedia/project-pegasus/",
+        "movies/captain-marvel/",
+        "movies/avengers-infinity-war/",
+        "shows/loki-season-1/"
+      ],
+      "sources": [
+        "cube",
+        "cube2"
+      ]
+    },
+    {
+      "id": "encyclopedia/quantum-bands",
+      "title": "Travel network and unintended power entanglement",
+      "links": [
+        "movies/the-marvels/",
+        "encyclopedia/jump-points/",
+        "encyclopedia/light-power-entanglement/",
+        "characters/ms-marvel/",
+        "characters/monica-rambeau/"
+      ],
+      "sources": [
+        "bands"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "shield",
+      "url": "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+      "title": "D23 · Sam Wilson and the shield",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "shield2",
+      "url": "https://d23.com/the-falcon-and-the-winter-soldiers-mcu-origins-explained/",
+      "title": "D23 · Captain America history",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "loom",
+      "url": "https://www.tvinsider.com/1111345/loki-season-2-finale-questions-answered-god-season-3-citadel-sylvie-ravonna-alioth/",
+      "title": "TV Insider · Loki creative team interview",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "loom2",
+      "url": "https://www.tvline.com/recaps/loki-season-2-finale-episode-6-glorious-purpose-world-tree-1235077584/",
+      "title": "TVLine · Loki season-two finale",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "cube",
+      "url": "https://www.gamespot.com/gallery/mcus-tesseract-timeline-how-the-space-stone-went-f/2900-2622/",
+      "title": "GameSpot · Tesseract history",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "cube2",
+      "url": "https://www.abc.net.au/news/2019-04-21/marvel-movies-timeline-leading-up-to-avengers-endgame/10940424",
+      "title": "ABC News · Marvel timeline",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "bands",
+      "url": "https://www.gamesradar.com/the-marvels-ending-explained-dar-benn-hala-sun-monica-rambeau/",
+      "title": "GamesRadar+ · The Marvels ending",
+      "access": "indexed extract reviewed in current batch"
+    }
+  ],
+  "limits": "Selected source extracts and existing dossier context, not direct viewing or complete external-link verification. No new Doomsday plot claims."
+}

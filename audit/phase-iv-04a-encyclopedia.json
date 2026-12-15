@@ -1,0 +1,103 @@
+{
+  "batch": "IV-04A",
+  "date": "2026-12-15",
+  "base_commit": "eab15daff1c39431561225bbd41ff97e612b732f",
+  "entries": [
+    {
+      "id": "encyclopedia/oxe-group",
+      "title": "The company, the program and the public team",
+      "links": [
+        "encyclopedia/sentry-project/",
+        "encyclopedia/new-avengers/",
+        "characters/valentina-allegra-de-fontaine/",
+        "movies/thunderbolts/"
+      ],
+      "sources": [
+        "thunder",
+        "oxe"
+      ]
+    },
+    {
+      "id": "encyclopedia/sentry-project",
+      "title": "Separate the experiment from its subject",
+      "links": [
+        "encyclopedia/oxe-group/",
+        "characters/sentry/",
+        "characters/yelena-belova/",
+        "movies/thunderbolts/"
+      ],
+      "sources": [
+        "thunder",
+        "oxe"
+      ]
+    },
+    {
+      "id": "encyclopedia/sword",
+      "title": "An investigation becomes a weapons program",
+      "links": [
+        "shows/wandavision/",
+        "characters/monica-rambeau/",
+        "characters/vision/",
+        "encyclopedia/westview-hex/",
+        "encyclopedia/saber/"
+      ],
+      "sources": [
+        "wanda",
+        "wanda2"
+      ]
+    },
+    {
+      "id": "encyclopedia/damage-control",
+      "title": "Enforcement and institutional accountability",
+      "links": [
+        "movies/spider-man-brand-new-day/",
+        "characters/jean-grey-mcu/",
+        "characters/spider-man/",
+        "encyclopedia/mutants/"
+      ],
+      "sources": [
+        "brand",
+        "brand2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "thunder",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu/",
+      "title": "GamesRadar+ · Thunderbolts* recap",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "oxe",
+      "url": "https://comicbook.com/movies/news/thunderbolts-ending-explained-void-new-avengers-fantastic-four/",
+      "title": "ComicBook · O.X.E. and Sentry",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "wanda",
+      "url": "https://www.tvline.com/recaps/wandavision-recap-season-1-finale-episode-9-scarlet-witch-1234646595/",
+      "title": "TVLine · WandaVision finale",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "wanda2",
+      "url": "https://en.wikipedia.org/wiki/The_Series_Finale",
+      "title": "WandaVision finale plot reference",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "brand",
+      "url": "https://www.nme.com/news/film/spider-man-brand-new-day-ending-explained-peter-parker-3959873",
+      "title": "NME · Brand New Day ending",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "brand2",
+      "url": "https://tollbit.forbes.com/sites/danidiplacido/2026/07/30/the-ending-and-post-credits-scene-of-spider-man-brand-new-day-explained/",
+      "title": "Forbes · Brand New Day ending",
+      "access": "indexed extract reviewed in current batch"
+    }
+  ],
+  "limits": "Selected source extracts and existing dossier context, not direct viewing or complete external-link verification. No new Doomsday plot claims."
+}
