@@ -458,8 +458,14 @@ with sync_playwright() as pw:
         assert 'not principal billing' in page.locator('#recap-monica .dc-cast').inner_text()
         page.screenshot(path=str(OUT/'p5d-character-guide-desktop.png'))
         go('/multiverse-earth-numbers/')
-        assert page.locator('[data-world="828"] .n4-badge').inner_text()=='Screen designation'
+        earth828=page.locator('[data-world="828"]')
+        assert earth828.locator('.n4-badge').text_content().strip()=='Screen designation'
+        assert earth828.locator('.n4-badge').inner_text().strip().casefold()=='screen designation'
         assert page.locator('tr').filter(has_text='Earth-828').filter(has_text='Screen designation').count()==1
+        page.locator('[data-world-filter="Screen designation"]').click()
+        assert earth828.is_visible(), 'Earth-828 should appear in screen-designation results'
+        page.locator('[data-world-filter="Archive designation"]').click()
+        assert earth828.is_hidden(), 'Earth-828 should not appear in archive-designation results'
         go('/x-men-timeline/')
         assert page.locator('.tl-row').filter(has_text='The New Mutants').filter(has_text='Undated').count()==1
         go('/encyclopedia/latverian-witches/')
