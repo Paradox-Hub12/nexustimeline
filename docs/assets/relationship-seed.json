@@ -2788,6 +2788,46 @@
       "type": "characters",
       "category": "Character",
       "continuity": "Raimi Spider-Man films"
+    },
+    {
+      "id": "characters/jean-grey-fox/",
+      "name": "Jean Grey · Fox X-Men",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men film context"
+    },
+    {
+      "id": "characters/yukio-2013/",
+      "name": "Yukio · 2013",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men film context"
+    },
+    {
+      "id": "characters/mariko-yashida/",
+      "name": "Mariko Yashida",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men film context"
+    },
+    {
+      "id": "characters/psylocke-2016/",
+      "name": "Psylocke · 2016",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men film context"
+    },
+    {
+      "id": "characters/angel-2016/",
+      "name": "Angel · 2016",
+      "type": "characters",
+      "category": "Character",
+      "continuity": "Fox X-Men film context"
+    },
+    {
+      "id": "movies/the-wolverine/",
+      "name": "The Wolverine",
+      "type": "movies"
     }
   ],
   "edges": [
@@ -12189,6 +12229,222 @@
       "kind": "editorial_related",
       "source_registers": [
         "audit/phase-ii-batch-l.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/x-men/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/x2-x-men-united/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/x-men-the-last-stand/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/the-wolverine/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/x-men-days-of-future-past/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/x-men-apocalypse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "movies/dark-phoenix/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "characters/cyclops/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "characters/professor-x/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "characters/jean-grey-mcu/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/jean-grey-fox/",
+      "to": "encyclopedia/phoenix-manifestations/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/yukio-2013/",
+      "to": "movies/the-wolverine/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/yukio-2013/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/yukio-2013/",
+      "to": "characters/mariko-yashida/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/mariko-yashida/",
+      "to": "movies/the-wolverine/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/mariko-yashida/",
+      "to": "characters/wolverine/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/mariko-yashida/",
+      "to": "characters/yukio-2013/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/psylocke-2016/",
+      "to": "movies/x-men-apocalypse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/psylocke-2016/",
+      "to": "characters/apocalypse/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/psylocke-2016/",
+      "to": "characters/angel-2016/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/psylocke-2016/",
+      "to": "encyclopedia/four-horsemen/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2016/",
+      "to": "movies/x-men-apocalypse/",
+      "kind": "screen_context",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2016/",
+      "to": "characters/apocalypse/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2016/",
+      "to": "characters/nightcrawler/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2016/",
+      "to": "characters/psylocke-2016/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
+      ]
+    },
+    {
+      "from": "characters/angel-2016/",
+      "to": "encyclopedia/four-horsemen/",
+      "kind": "editorial_related",
+      "source_registers": [
+        "audit/phase-vii-01-04-archive.json"
       ]
     }
   ]
