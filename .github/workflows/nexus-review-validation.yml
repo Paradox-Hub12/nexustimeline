@@ -25,6 +25,7 @@ on:
       - 'review/phase-iv-03d-mystic-profiles'
       - 'review/phase-iv-03e-street-profiles'
       - 'review/phase-iv-03f-legacy-profiles'
+      - 'review/phase-iv-03g-secondary-profiles'
 
 permissions:
   contents: read

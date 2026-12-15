@@ -1,0 +1,331 @@
+{
+  "batch": "IV-03G",
+  "date": "2026-12-15",
+  "base_commit": "538a97913d29c70b99319d1fce8842720f365c98",
+  "profiles": [
+    {
+      "id": "rocket",
+      "title": "From Batch 89 to a chosen family",
+      "links": [
+        "movies/guardians-of-the-galaxy-vol-3/",
+        "characters/the-high-evolutionary/",
+        "characters/adam-warlock/",
+        "encyclopedia/guardians-of-the-galaxy/"
+      ],
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "gamora",
+      "title": "Two incarnations, different relationships",
+      "links": [
+        "movies/avengers-endgame/",
+        "movies/guardians-of-the-galaxy-vol-3/",
+        "characters/star-lord/",
+        "characters/nebula/",
+        "encyclopedia/ravagers/"
+      ],
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "nebula",
+      "title": "Changing allegiance and rebuilding Knowhere",
+      "links": [
+        "movies/avengers-endgame/",
+        "movies/guardians-of-the-galaxy-vol-3/",
+        "characters/gamora/",
+        "characters/drax/",
+        "places/knowhere/"
+      ],
+      "sources": [
+        4,
+        5,
+        2
+      ]
+    },
+    {
+      "id": "mantis",
+      "title": "Choosing an independent life",
+      "links": [
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "movies/guardians-of-the-galaxy-vol-3/",
+        "characters/drax/",
+        "characters/star-lord/"
+      ],
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "yondu-udonta",
+      "title": "Fatherhood and the Ravager legacy",
+      "links": [
+        "movies/guardians-of-the-galaxy-vol-2/",
+        "characters/star-lord/",
+        "encyclopedia/ravagers/"
+      ],
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "shuri",
+      "title": "Science, grief and the choice of restraint",
+      "links": [
+        "movies/black-panther-wakanda-forever/",
+        "characters/namor/",
+        "characters/mbaku/",
+        "encyclopedia/heart-shaped-herb/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "sources": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "namor",
+      "title": "Talokan’s security and an uneasy truce",
+      "links": [
+        "movies/black-panther-wakanda-forever/",
+        "characters/shuri/",
+        "places/talokan/",
+        "encyclopedia/wakanda-talokan-conflict/"
+      ],
+      "sources": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "title": "The protector of a displaced community",
+      "links": [
+        "movies/thor-ragnarok/",
+        "movies/thor-love-and-thunder/",
+        "movies/the-marvels/",
+        "places/new-asgard/",
+        "characters/captain-marvel/"
+      ],
+      "sources": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "jane-foster",
+      "title": "Mighty Thor and the cost of the transformation",
+      "links": [
+        "movies/thor-love-and-thunder/",
+        "characters/thor/",
+        "encyclopedia/mjolnir/",
+        "places/valhalla/"
+      ],
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "heimdall",
+      "title": "A legacy beyond the Bifrost",
+      "links": [
+        "movies/thor-ragnarok/",
+        "movies/avengers-infinity-war/",
+        "movies/thor-love-and-thunder/",
+        "places/valhalla/",
+        "encyclopedia/bifrost/"
+      ],
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "hela",
+      "title": "Power tied to Asgard and an uncertain endpoint",
+      "links": [
+        "movies/thor-ragnarok/",
+        "characters/odin/",
+        "characters/thor/",
+        "places/asgard/"
+      ],
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "gorr",
+      "title": "A final choice at Eternity",
+      "links": [
+        "movies/thor-love-and-thunder/",
+        "characters/thor/",
+        "characters/jane-foster/",
+        "encyclopedia/eternity/",
+        "encyclopedia/necrosword/"
+      ],
+      "sources": [
+        11,
+        16
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 0,
+      "url": "https://nerdist.com/article/what-guardians-of-the-galaxy-vol-3-revealed-about-rocket-raccoon-backstory-origins-with-the-high-evolutionary/",
+      "title": "Nerdist: Rocket’s backstory",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 1,
+      "url": "https://www.gamesradar.com/guardians-of-the-galaxy-3-ending-explained-rocket/",
+      "title": "GamesRadar+: Guardians Vol. 3 ending",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 2,
+      "url": "https://www.comingsoon.net/guides/features/1285844-guardians-of-the-galaxy-vol-3-ending-explained",
+      "title": "ComingSoon: Guardians Vol. 3 outcome",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 3,
+      "url": "https://www.inverse.com/entertainment/guardians-of-the-galaxy-ending-explained-who-lives-dies",
+      "title": "Inverse: Guardians team changes",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 4,
+      "url": "https://time.com/5576656/avengers-endgame-time-travel/",
+      "title": "TIME: Endgame time travel",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 5,
+      "url": "https://www.latimes.com/entertainment/movies/la-et-mn-avengers-endgame-spoilers-nebula-karen-gillan-20190510-story.html",
+      "title": "Los Angeles Times: Karen Gillan interview",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 6,
+      "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+      "title": "Guardians Vol. 2 plot reference",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 7,
+      "url": "https://reactormag.com/im-mary-poppins-yall-guardians-of-the-galaxy-vol-2/",
+      "title": "Reactor: Yondu’s legacy",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 8,
+      "url": "https://www.gamesradar.com/black-panther-wakanda-forever-ending-explained/",
+      "title": "GamesRadar+: Wakanda Forever",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 9,
+      "url": "https://www.etonline.com/black-panther-wakanda-forever-celebrates-the-circle-of-life-with-mid-credits-scene-194291",
+      "title": "Entertainment Tonight: Wakanda Forever ending",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 10,
+      "url": "https://www.syfy.com/syfy-wire/black-panther-wakanda-forever-ending-explained-namor-tchalla-son",
+      "title": "SYFY: Wakanda and Talokan",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 11,
+      "url": "https://www.gamesradar.com/thor-love-and-thunder-ending-explained/",
+      "title": "GamesRadar+: Love and Thunder ending",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 12,
+      "url": "https://www.gamespot.com/articles/thor-love-and-thunder-ending-and-post-credits-scenes-explained/1100-6505251/",
+      "title": "GameSpot: Love and Thunder credits",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 13,
+      "url": "https://www.dexerto.com/tv-movies/the-marvels-valkyries-cameo-explained-2379581/",
+      "title": "Dexerto: Valkyrie in The Marvels",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 14,
+      "url": "https://comicbook.com/marvel/news/hela-origin-thor-ragnarok-spoilers/",
+      "title": "ComicBook: Hela’s origins and defeat",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 15,
+      "url": "https://comicbook.com/marvel/news/thor-ragnarok-ending-spoilers-surtur-asgard/",
+      "title": "ComicBook: Ragnarok ending",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    },
+    {
+      "id": 16,
+      "url": "https://www.gamesradar.com/thor-love-and-thunder-deaths/",
+      "title": "GamesRadar+: Gorr’s final wish",
+      "access": "indexed search extract reviewed, not full article or direct viewing"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "nebula",
+      "from": "Kills her own past self during the time heist.",
+      "to": "Kills the alternate 2014 Nebula during the Endgame conflict.",
+      "count": 1
+    },
+    {
+      "id": "nebula",
+      "from": "Active — leading Knowhere",
+      "to": "Remains on Knowhere with Drax to help care for rescued children.",
+      "count": 1
+    },
+    {
+      "id": "valkyrie",
+      "from": "Active — King of New Asgard",
+      "to": "King of New Asgard; later helps evacuate Skrull refugees in The Marvels.",
+      "count": 1
+    },
+    {
+      "id": "heimdall",
+      "from": "Sees all",
+      "to": "Far-reaching sight",
+      "count": 1
+    },
+    {
+      "id": "heimdall",
+      "from": "Died (2018)",
+      "to": "Died in Infinity War; later shown in Valhalla.",
+      "count": 1
+    },
+    {
+      "id": "hela",
+      "from": "Shatters Mjolnir, then dies when Surtur destroys Asgard.",
+      "to": "Shatters Mjolnir; last seen confronting Surtur during Asgard’s destruction.",
+      "count": 1
+    },
+    {
+      "id": "hela",
+      "from": "Died (2017)",
+      "to": "Presumed dead after Ragnarok; subsequent fate not explicitly shown.",
+      "count": 1
+    }
+  ],
+  "limits": "Selected screen history enrichment, not exhaustive fact verification. No new Doomsday plot claims or deployment."
+}
