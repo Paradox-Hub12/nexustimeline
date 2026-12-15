@@ -10,6 +10,7 @@ on:
       - 'review/p5c-04-chronology'
       - 'review/p5c-05-seo-quality'
       - 'review/p5d-phase-ii-release'
+      - 'review/phase-iii-doomsday-launch'
 
 permissions:
   contents: read
