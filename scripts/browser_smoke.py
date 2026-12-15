@@ -237,10 +237,31 @@ with sync_playwright() as pw:
         assert page.locator('#compare-reality-crises article').count()==4
         go('/daily-nexus/')
         assert page.locator('#practice-reading article').count()==4
-        assert page.evaluate("window.NEXUS_DAILY.questions.length")==70
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==76
         go('/explained/')
         assert page.locator('#crossover-answers article').count()==3
     test('V-05–08 crossover discovery, learning and planner',secret_wars_growth)
+    def depth_and_evidence_lab():
+        for route in ('/movies/x-men-apocalypse/','/movies/the-wolverine/'):
+            go(route)
+            assert page.locator('#film-story-depth').count()==1
+        for route in ('/characters/apocalypse/','/characters/wolverine/'):
+            go(route)
+            assert page.locator('#film-relationship-context').count()==1
+            assert page.locator('#film-relationship-context a[href*="#film-story-depth"]').count()==1
+        go('/multiverse-map/')
+        lab=page.locator('#map-evidence-lab')
+        assert lab.locator('article').count()==3
+        disclosure=lab.locator('details').first
+        disclosure.locator('summary').click()
+        assert disclosure.get_attribute('open') is not None
+        go('/daily-nexus/')
+        assert page.evaluate("window.NEXUS_DAILY.dailyRotationCount")==70
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==76
+        assert page.evaluate("new Set(window.NEXUS_DAILY.questions.map(q=>q[0])).size")==76
+        assert page.evaluate("window.NEXUS_DAILY.questions.slice(70).every(q=>q.length===8 && q[1].length===4 && q[2]>=0 && q[2]<4)")
+        assert '76 questions available' in page.locator('#n8-available').inner_text()
+    test('VI-01–04 film depth, relationships, map evidence and expanded practice',depth_and_evidence_lab)
     def seo_contextual_links():
         for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
             go(source)
@@ -354,7 +375,7 @@ with sync_playwright() as pw:
         page.locator('#nux-discovery-today').click()
         assert page.locator('#nux-discovery-date').inner_text()==today
         assert cards.evaluate_all("nodes=>nodes.map(n=>n.dataset.dailyEntry)")==entries
-        assert page.evaluate("window.NEXUS_DAILY.questions.length")==70
+        assert page.evaluate("window.NEXUS_DAILY.questions.length")==76
         page.locator('#daily-discoveries').screenshot(path=str(OUT/'p3-daily-discoveries.png'))
         keys=['nexus-v8-review-v1','nexus-v8-practice-v1']
         original=page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",keys)
