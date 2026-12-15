@@ -544,6 +544,25 @@ with sync_playwright() as pw:
             assert section.locator('a[target="_blank"]').count()==source_count,route
             assert 'What remains unresolved:' in section.text_content(),route
     test('Phase III-06 released story evidence chains and continuity boundaries',phase_iii_06_story_connections)
+    def phase_iii_07_visual_starts():
+        for route,count in [["/multiverse-map/",9],["/relationship-explorer/",9],["/character-journeys/",4],["/artifact-histories/",3],["/marvel-events/",8],["/places/",7],["/road-to-doomsday/",7],["/explore/",7]]:
+            go(route)
+            box=page.locator('#visual-starts')
+            assert box.is_visible() and box.locator('a').count()==count,route
+        go('/multiverse-map/#world-828')
+        assert page.locator('#nx-world-select').input_value()=='828'
+        page.locator('#nx-world-select').select_option('10005')
+        assert page.locator('#world-10005').is_visible()
+        assert page.locator('#nx-world-jump').get_attribute('href')=='#world-10005'
+        page.locator('[data-map-choice="838"]').click()
+        assert page.locator('#nx-world-select').input_value()=='838'
+        page.locator('#nx-map-reset').click()
+        assert page.locator('#nx-world-select').input_value()=='616'
+        go('/character-journeys/?entry=characters%2Fprofessor-x%2F&compare=characters%2Fmagneto%2F')
+        page.wait_for_function("document.querySelector('#nj-primary').value==='characters/professor-x/' && document.querySelector('#nj-compare').value==='characters/magneto/'")
+        go('/artifact-histories/?entry=encyclopedia%2Fspace-stone%2F&compare=encyclopedia%2Ftesseract%2F')
+        page.wait_for_function("document.querySelector('#nj-primary').value==='encyclopedia/space-stone/' && document.querySelector('#nj-compare').value==='encyclopedia/tesseract/'")
+    test('Phase III-07 guided visual starts and synchronized world picker',phase_iii_07_visual_starts)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

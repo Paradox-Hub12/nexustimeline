@@ -1,0 +1,421 @@
+{
+  "batch": "Phase III-07",
+  "date": "2026-12-15",
+  "base_commit": "9bc116207d12e7793780912c9f7caa652174c5f4",
+  "baseline_validation": 49476639000,
+  "scope": "Guided visual entry points across eight existing pages; synchronized native world selector; no new canon claims or graph edges",
+  "pages": [
+    {
+      "route": "/multiverse-map/",
+      "title": "Choose a story route through the map",
+      "groups": [
+        [
+          "Cross-reality magic",
+          "Start with the Illuminati reality; distinguish displacement from incursions.",
+          [
+            [
+              "/multiverse-map/#world-838",
+              "Earth-838"
+            ],
+            [
+              "/movies/doctor-strange-in-the-multiverse-of-madness/#story-evidence-chain",
+              "Incursion warning"
+            ],
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Fincursions%2F",
+              "Registered links"
+            ]
+          ]
+        ],
+        [
+          "TVA and anchor beings",
+          "Follow branching timelines and the separate anchor-being crisis.",
+          [
+            [
+              "/multiverse-map/#world-tva",
+              "TVA"
+            ],
+            [
+              "/multiverse-map/#world-10005",
+              "Earth-10005"
+            ],
+            [
+              "/movies/deadpool-and-wolverine/#story-evidence-chain",
+              "Anchor-being evidence"
+            ]
+          ]
+        ],
+        [
+          "The First Family",
+          "The spacecraft clue does not establish the entire journey.",
+          [
+            [
+              "/multiverse-map/#world-828",
+              "Earth-828"
+            ],
+            [
+              "/movies/thunderbolts/#story-evidence-chain",
+              "Spacecraft clue"
+            ],
+            [
+              "/movies/the-fantastic-four-first-steps/#story-evidence-chain",
+              "First Steps"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/relationship-explorer/",
+      "title": "Start with a question, not a blank graph",
+      "groups": [
+        [
+          "Multiverse threats",
+          "Compare concepts without treating every edge as causal.",
+          [
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Fincursions%2F",
+              "Incursions"
+            ],
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Fanchor-beings%2F",
+              "Anchor beings"
+            ],
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Ftime-variance-authority%2F",
+              "TVA"
+            ]
+          ]
+        ],
+        [
+          "Crossover teams",
+          "Follow registered screen contexts.",
+          [
+            [
+              "/relationship-explorer/?entry=characters%2Fbeast%2F",
+              "Beast"
+            ],
+            [
+              "/relationship-explorer/?entry=movies%2Fthe-marvels%2F",
+              "The Marvels"
+            ],
+            [
+              "/relationship-explorer/?entry=movies%2Fthunderbolts%2F",
+              "Thunderbolts*"
+            ]
+          ]
+        ],
+        [
+          "After the Emergence",
+          "Follow the metal's related dossiers and continuity evidence.",
+          [
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Fadamantium%2F",
+              "Adamantium"
+            ],
+            [
+              "/places/celestial-island/#island-resource-history",
+              "Celestial Island"
+            ],
+            [
+              "/encyclopedia/adamantium/#adamantium-continuities",
+              "Compare continuities"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/character-journeys/",
+      "title": "Compare character journeys in one step",
+      "groups": [
+        [
+          "Two Captain Americas",
+          "See separately ordered milestones.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fcaptain-america-steve-rogers%2F&compare=characters%2Fcaptain-america-sam-wilson%2F",
+              "Steve and Sam"
+            ]
+          ]
+        ],
+        [
+          "Two mutant leaders",
+          "Follow separate journeys.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fprofessor-x%2F&compare=characters%2Fmagneto%2F",
+              "Xavier and Magneto"
+            ]
+          ]
+        ],
+        [
+          "Alternate Spider-Men",
+          "Compare distinct screen incarnations.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fspider-man%2F&compare=characters%2Fspider-man-tobey-maguire%2F",
+              "Holland and Maguire"
+            ],
+            [
+              "/character-journeys/?entry=characters%2Fspider-man%2F&compare=characters%2Fspider-man-andrew-garfield%2F",
+              "Holland and Garfield"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/artifact-histories/",
+      "title": "Compare objects without merging their histories",
+      "groups": [
+        [
+          "Stone and container",
+          "Connected but distinct records.",
+          [
+            [
+              "/artifact-histories/?entry=encyclopedia%2Fspace-stone%2F&compare=encyclopedia%2Ftesseract%2F",
+              "Space Stone and Tesseract"
+            ]
+          ]
+        ],
+        [
+          "Mystic objects",
+          "Explore separate histories.",
+          [
+            [
+              "/artifact-histories/?entry=encyclopedia%2Fdarkhold%2F&compare=encyclopedia%2Feye-of-agamotto%2F",
+              "Darkhold and Eye of Agamotto"
+            ]
+          ]
+        ],
+        [
+          "Mutant technology",
+          "Compare versions and contexts.",
+          [
+            [
+              "/artifact-histories/?entry=encyclopedia%2Fcerebro%2F&compare=encyclopedia%2Fstryker-cerebro%2F",
+              "Cerebro and Stryker's Cerebro"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/marvel-events/",
+      "title": "Follow a consequence across the event archive",
+      "groups": [
+        [
+          "Accountability and division",
+          "Explore Sokovia and the resulting conflict.",
+          [
+            [
+              "/marvel-events/?entry=encyclopedia%2Fbattle-of-sokovia%2F",
+              "Battle of Sokovia"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fsokovia-accords%2F",
+              "Sokovia Accords"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Favengers-civil-war%2F",
+              "Civil War"
+            ]
+          ]
+        ],
+        [
+          "Loss and restoration",
+          "Read the registered turning points separately.",
+          [
+            [
+              "/marvel-events/?entry=encyclopedia%2Fthe-snap%2F",
+              "The Snap"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Ftime-heist%2F",
+              "Time Heist"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fblip%2F",
+              "The Blip"
+            ]
+          ]
+        ],
+        [
+          "Separate team histories",
+          "These belong to distinct screen contexts.",
+          [
+            [
+              "/marvel-events/?entry=encyclopedia%2Fnew-avengers-formation%2F",
+              "New Avengers"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fgalactus-crisis-earth-828%2F",
+              "Earth-828 Galactus crisis"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/places/",
+      "title": "Travel through the atlas by story",
+      "groups": [
+        [
+          "Earth's political consequences",
+          "Locations connected to separate turning points.",
+          [
+            [
+              "/places/?entry=places%2Fsokovia%2F",
+              "Sokovia"
+            ],
+            [
+              "/places/?entry=places%2Fcelestial-island%2F",
+              "Celestial Island"
+            ]
+          ]
+        ],
+        [
+          "Magic and altered worlds",
+          "Location dossiers, not a geographic itinerary.",
+          [
+            [
+              "/places/?entry=places%2Fwestview%2F",
+              "Westview"
+            ],
+            [
+              "/places/?entry=places%2Fkamar-taj%2F",
+              "Kamar-Taj"
+            ]
+          ]
+        ],
+        [
+          "Outside ordinary time",
+          "Settings, not numbered Earths.",
+          [
+            [
+              "/places/?entry=places%2Ftva%2F",
+              "TVA"
+            ],
+            [
+              "/places/?entry=places%2Fthe-void%2F",
+              "The Void"
+            ],
+            [
+              "/multiverse-map/#world-tva",
+              "Multiverse map"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/road-to-doomsday/",
+      "title": "Explore the three stories visually",
+      "groups": [
+        [
+          "Avengers",
+          "Compare leadership and team formation.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fcaptain-america-steve-rogers%2F&compare=characters%2Fcaptain-america-sam-wilson%2F",
+              "Captain America journeys"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fnew-avengers-formation%2F",
+              "Team formation"
+            ]
+          ]
+        ],
+        [
+          "X-Men",
+          "Compare mutant leaders and explore the separate Fox context.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fprofessor-x%2F&compare=characters%2Fmagneto%2F",
+              "Mutant leaders"
+            ],
+            [
+              "/multiverse-map/#world-10005",
+              "Earth-10005"
+            ]
+          ]
+        ],
+        [
+          "Fantastic Four",
+          "Explore Earth-828, then the released spacecraft clue.",
+          [
+            [
+              "/multiverse-map/#world-828",
+              "Earth-828"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fgalactus-crisis-earth-828%2F",
+              "Galactus crisis"
+            ],
+            [
+              "/movies/thunderbolts/#story-evidence-chain",
+              "Spacecraft clue"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "route": "/explore/",
+      "title": "Choose a guided visual starting point",
+      "groups": [
+        [
+          "Understand the multiverse",
+          "Begin with a world or threat.",
+          [
+            [
+              "/multiverse-map/#world-838",
+              "Earth-838 map"
+            ],
+            [
+              "/relationship-explorer/?entry=encyclopedia%2Fincursions%2F",
+              "Incursion connections"
+            ]
+          ]
+        ],
+        [
+          "Compare people and objects",
+          "Open preselected comparisons.",
+          [
+            [
+              "/character-journeys/?entry=characters%2Fcaptain-america-steve-rogers%2F&compare=characters%2Fcaptain-america-sam-wilson%2F",
+              "Captain Americas"
+            ],
+            [
+              "/artifact-histories/?entry=encyclopedia%2Fspace-stone%2F&compare=encyclopedia%2Ftesseract%2F",
+              "Space Stone and Tesseract"
+            ]
+          ]
+        ],
+        [
+          "See where events unfold",
+          "Explore story-linked locations and consequences.",
+          [
+            [
+              "/places/?entry=places%2Fcelestial-island%2F",
+              "Celestial Island"
+            ],
+            [
+              "/marvel-events/?entry=encyclopedia%2Fnew-avengers-formation%2F",
+              "New Avengers formation"
+            ],
+            [
+              "/road-to-doomsday/#visual-starts",
+              "Three crossover routes"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "links_checked": 54,
+  "checks": "Canonical routes and query entry/compare IDs checked against source registries. Browser validation pending.",
+  "new_urls": 0,
+  "limits": "No new universe designations, crossings, or chronology claims; no production deployment."
+}
