@@ -1,0 +1,47 @@
+{
+  "batch": "Phase III-08",
+  "date": "2026-12-15",
+  "base_commit": "13073c05e105f01e86faaadf3bfca57ff54f3eeb",
+  "baseline": {
+    "run": 49488120127,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 37,
+    "browser_issues": 0,
+    "public_sitemap": 624,
+    "technical_audit_issues": 0,
+    "short_profile_candidates": 378,
+    "repeated_paragraph_groups": 81,
+    "near_duplicate_metadata_pairs": 1,
+    "search_checks": 11
+  },
+  "fixes": [
+    "Artifact archive count 30 to 35",
+    "Synchronize atlas summary, population and relevant connections with existing dossiers for Celestial Island, TVA and Witches' Road",
+    "Align Witches' Road Open Graph description with page description",
+    "Persistent static validation of scoped deep links, fragments, explorer selection IDs and public inventory counts",
+    "Browser regression for atlas consistency"
+  ],
+  "release_sources": [
+    {
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "verified": "US December 18, PG-13"
+    },
+    {
+      "url": "https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here",
+      "verified": "UK December 16; final trailer dated November 23"
+    },
+    {
+      "url": "https://ksa.voxcinemas.com/movies/avengers-doomsday",
+      "verified": "Saudi Arabia listed release December 16, PG15"
+    }
+  ],
+  "release_policy": "Review branch only. Production approval and post-deployment validation separate.",
+  "remaining": [
+    "378 short-profile candidates are heuristic editorial queue, not confirmed errors",
+    "81 repeated paragraph groups and one near-duplicate metadata pair require targeted editorial classification, not blanket deletion",
+    "No full claim-by-claim or external-link audit, field performance or Google index verification",
+    "Doomsday plot not inferred from promotional materials"
+  ],
+  "new_urls": 0
+}

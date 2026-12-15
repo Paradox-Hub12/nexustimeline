@@ -17,6 +17,7 @@ on:
       - 'review/phase-iii-05-cosmic-encyclopedia'
       - 'review/phase-iii-06-story-connections'
       - 'review/phase-iii-07-visual-storytelling'
+      - 'review/phase-iii-08-release-quality'
 
 permissions:
   contents: read
@@ -74,6 +75,7 @@ jobs:
         run: |
           node scripts/test_search.cjs
           python3 scripts/audit_interactive_data.py
+          python3 scripts/audit_phase_iii_release.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |

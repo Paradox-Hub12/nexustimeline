@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "scope": "Derived from existing Atlas, event and journey registers. Related settings and thematic chains do not assert that all events occurred at those places or every entity appeared. No future plot or exact fictional coordinates inferred.",
   "events": [
     {
@@ -1384,14 +1384,23 @@
       "name": "Celestial Island",
       "category": "earth",
       "type": "Island",
-      "summary": "The Indian Ocean.",
+      "summary": "Tiamut’s remains in the Indian Ocean; a contested adamantium resource site.",
       "scope": "mcu",
-      "inhabitants": "None",
-      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
-      "people": [],
-      "objects": [],
+      "inhabitants": "No permanent population established; the site attracts international interest.",
+      "evidence": "Aligned with the Celestial Island dossier and Phase III-05 screen context; no exact coordinates or permanent population established.",
+      "people": [
+        "characters/sersi/",
+        "characters/captain-america-sam-wilson/",
+        "characters/red-hulk/"
+      ],
+      "objects": [
+        "encyclopedia/adamantium/"
+      ],
       "events": [],
-      "related": [],
+      "related": [
+        "encyclopedia/celestials/",
+        "encyclopedia/eternals/"
+      ],
       "hasGraph": false
     },
     {
@@ -1560,10 +1569,10 @@
       "name": "The TVA",
       "category": "beyond",
       "type": "Bureaucracy outside time",
-      "summary": "Outside time, near the Citadel at the End of Time.",
+      "summary": "Headquarters outside ordinary time; its precise spatial relationship to the Citadel is not established.",
       "scope": "realm",
-      "inhabitants": "TVA agents, who are variants with their memories wiped",
-      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
+      "inhabitants": "TVA personnel, originally recruited as variants with altered memories.",
+      "evidence": "Aligned with the TVA location and organisation dossiers; institutional role and physical setting are distinct.",
       "people": [
         "characters/loki/"
       ],
@@ -1603,11 +1612,14 @@
       "name": "The Witches' Road",
       "category": "beyond",
       "type": "Mystic path",
-      "summary": "Opened by singing its ballad. Each trial along it tests a different witch.",
+      "summary": "The coven’s journey through a magical construct created by Billy; the legend and ballad predate that journey.",
       "scope": "realm",
-      "inhabitants": "None",
-      "evidence": "Existing Atlas summary; scope is an editorial browsing label, not an exclusive universe assignment.",
-      "people": [],
+      "inhabitants": "No permanent population established.",
+      "evidence": "Aligned with the Agatha All Along finale context in the location dossier; this is not a fixed geographic route.",
+      "people": [
+        "characters/agatha-harkness/",
+        "characters/wiccan/"
+      ],
       "objects": [],
       "events": [],
       "related": [
