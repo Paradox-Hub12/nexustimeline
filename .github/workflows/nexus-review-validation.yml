@@ -18,6 +18,7 @@ on:
       - 'review/phase-iii-06-story-connections'
       - 'review/phase-iii-07-visual-storytelling'
       - 'review/phase-iii-08-release-quality'
+      - 'review/phase-iv-02-doomsday-evidence'
 
 permissions:
   contents: read
@@ -76,6 +77,7 @@ jobs:
           node scripts/test_search.cjs
           python3 scripts/audit_interactive_data.py
           python3 scripts/audit_phase_iii_release.py
+          python3 scripts/audit_doomsday_evidence.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |

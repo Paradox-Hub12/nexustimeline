@@ -576,6 +576,18 @@ with sync_playwright() as pw:
         go('/places/witches-road/')
         assert page.locator('meta[name="description"]').get_attribute('content')==page.locator('meta[property="og:description"]').get_attribute('content')
     test('Phase III-08 atlas directory, explorer and dossier consistency',phase_iii_08_atlas_consistency)
+    def phase_iv_02_evidence_readiness():
+        go('/avengers-doomsday-guide/')
+        section=page.locator('#doomsday-evidence-status')
+        assert section.is_visible()
+        assert section.locator('a[href="#after-viewing"]').count()==1
+        assert section.locator('a[href="#facts"]').count()==1
+        assert section.locator('a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
+        go('/editorial-standards/#screen-evidence-policy')
+        assert page.locator('#screen-evidence-policy').is_visible()
+        go('/fan-theories/')
+        assert page.locator('a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
+    test('Phase IV-02 spoiler-safe evidence navigation',phase_iv_02_evidence_readiness)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

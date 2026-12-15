@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "batch": "IV-02A",
+  "as_of": "2026-12-15",
+  "film": "movies/avengers-doomsday/",
+  "scope": "Pre-release integration readiness only; no new-film plot facts approved.",
+  "sources": [
+    {
+      "id": "disney-us",
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "kind": "official schedule",
+      "access": "indexed source extract reviewed",
+      "supports": "US theatrical opening December 18, 2026"
+    },
+    {
+      "id": "abc-premiere",
+      "url": "https://abcnews.com/GMA/Culture/avengers-stars-attend-epic-doomsday-world-premiere/story?id=138917146",
+      "kind": "named report",
+      "access": "indexed article extract reviewed",
+      "supports": "December 14 world premiere coverage"
+    }
+  ],
+  "targets": [
+    {
+      "id": "doom-identity",
+      "topic": "Doom's identity and motives",
+      "routes": [
+        "/doctor-doom-explained/",
+        "/movies/avengers-doomsday/",
+        "/doomsday-character-guide/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "character-fates",
+      "topic": "Character appearances, variants and outcomes",
+      "routes": [
+        "/movies/avengers-doomsday/",
+        "/doomsday-character-guide/",
+        "/characters/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "world-crossings",
+      "topic": "Worlds visited and how the teams meet",
+      "routes": [
+        "/multiverse-map/",
+        "/road-to-doomsday/",
+        "/multiverse-earth-numbers/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "incursion-mechanics",
+      "topic": "Incursions, branching timelines and reality mechanics",
+      "routes": [
+        "/encyclopedia/incursions/",
+        "/encyclopedia/time-variance-authority/",
+        "/multiverse-map/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "artifacts-locations",
+      "topic": "Objects, settings and organisations shown",
+      "routes": [
+        "/artifacts/",
+        "/places/",
+        "/encyclopedia/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "ending",
+      "topic": "Ending and immediate consequences",
+      "routes": [
+        "/movies/avengers-doomsday/",
+        "/avengers-doomsday-guide/",
+        "/marvel-events/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "credits",
+      "topic": "Number and content of credits scenes",
+      "routes": [
+        "/doomsday-post-credit-scenes/",
+        "/multiverse-saga-post-credit-scenes/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "secret-wars",
+      "topic": "Explicit setup for Secret Wars",
+      "routes": [
+        "/movies/avengers-secret-wars/",
+        "/avengers-doomsday-guide/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    },
+    {
+      "id": "predictions",
+      "topic": "Resolution of pre-release predictions",
+      "routes": [
+        "/fan-theories/"
+      ],
+      "status": "pending_screen_verification",
+      "claims": []
+    }
+  ],
+  "claim_fields": [
+    "claim",
+    "screen_context",
+    "continuity",
+    "spoiler_level",
+    "source_urls",
+    "source_access",
+    "verification_status",
+    "review_date",
+    "affected_routes"
+  ],
+  "rules": [
+    "Do not promote a claim based solely on a release date, marketing, rumor or one social reaction.",
+    "Attribute reports; verify exact screen claims with direct viewing or independent specific accounts.",
+    "Keep new-film spoilers out of default summaries and metadata.",
+    "Preserve original prediction IDs and wording."
+  ]
+}

@@ -74,6 +74,8 @@ jobs:
         run: |
           node scripts/test_search.cjs
           python3 scripts/audit_interactive_data.py
+          python3 scripts/audit_phase_iii_release.py
+          python3 scripts/audit_doomsday_evidence.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
