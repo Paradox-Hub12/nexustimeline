@@ -1,0 +1,41 @@
+name: Nexus knowledge maintenance (report only)
+
+on:
+  schedule:
+    - cron: '15 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  maintenance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify evidence and generate review queue
+        run: |
+          python3 scripts/test_knowledge_maintenance.py
+          python3 scripts/audit_knowledge_maintenance.py
+          python3 scripts/audit_doomsday_evidence.py
+          python3 scripts/audit_secret_wars.py
+      - name: Summarize review queue
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=json.loads(Path('audit-results/phase-iv-08-maintenance.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Knowledge maintenance — '+r['as_of']+'\n\n')
+              f.write(str(r['unique_source_urls'])+' inventoried source URLs; '+str(r['registered_releases'])+' registered releases. External sources were not fetched.\n\n')
+              for row in r['review_queue']:
+                  f.write('- '+row['path']+': '+', '.join(row['reasons'])+' (due '+row['due']+')\n')
+              if not r['review_queue']: f.write('No scheduled source reviews due.\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nexus-maintenance-report
+          path: audit-results/
+          retention-days: 30
