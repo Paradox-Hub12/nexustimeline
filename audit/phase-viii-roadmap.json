@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
+  "production_run": 49643587452,
+  "batches": [
+    {
+      "id": "VIII-01",
+      "status": "candidate",
+      "evidence": [
+        "https://movies.disney.com/avengers-doomsday",
+        "https://video.disney.com/marvel"
+      ],
+      "next": "Full review CI and safe promotion; verify live deployment"
+    },
+    {
+      "id": "VIII-02",
+      "status": "blocked",
+      "pending": "Reliable specific finished-film evidence"
+    },
+    {
+      "id": "VIII-03",
+      "scope": "Character outcomes",
+      "status": "pending"
+    },
+    {
+      "id": "VIII-04",
+      "scope": "Multiverse consequences",
+      "status": "pending"
+    },
+    {
+      "id": "VIII-05",
+      "scope": "Credits and Secret Wars",
+      "status": "pending"
+    },
+    {
+      "id": "VIII-06",
+      "scope": "Interactive story explorer",
+      "status": "pending"
+    },
+    {
+      "id": "VIII-07",
+      "scope": "SEO and growth",
+      "status": "pending"
+    },
+    {
+      "id": "VIII-08",
+      "scope": "Quality review",
+      "status": "pending"
+    }
+  ]
+}
