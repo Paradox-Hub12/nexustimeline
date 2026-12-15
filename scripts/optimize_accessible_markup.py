@@ -11,10 +11,14 @@ OUT=Path('audit-results')
 class Inspect(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True);self.ids=set();self.labels=set();self.controls=[];self.main=0;self.skip=False;self.quick=0;self.v5_hooks=0;self.v5_scripts=0
-        self.label_depth=0
+        self.label_depth=0;self.daily_hooks=0;self.scripts=[];self.inline_executable=False
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if a.get('id'):self.ids.add(a['id'])
+        if a.get('id') in ('n6-quiz','n8-practice') or any(k in a for k in ('data-weekly-spotlight','data-daily-teaser','data-n6-stats')):self.daily_hooks+=1
+        if tag=='script':
+            if a.get('src'):self.scripts.append(a['src'])
+            elif a.get('type') not in ('application/ld+json','application/json'):self.inline_executable=True
         if tag=='label':
             if a.get('for'):self.labels.add(a['for'])
             self.label_depth+=1
@@ -29,8 +33,11 @@ class Inspect(HTMLParser):
         if tag=='label':self.label_depth=max(0,self.label_depth-1)
 def inspect(raw):
     p=Inspect();p.feed(raw);p.close();return p
+# Conservative allowlist: inspected scripts and plain data assignments only.
+# v4 must stay for offline/install and stats functionality; it tolerates absent quiz data.
+DAILY_SAFE={'/assets/'+x+'.js' for x in ('search-index','catalog','episode-data','app','nexus-v3','nexus-v4','nexus-v5','nexus-motion','comic-pop','daily-data')}
 def transform(root):
-    root=Path(root);report={'pages':0,'quick_view_pages':0,'v5_removed_pages':0,'v5_retained_pages':0,'skip_targets_enhanced':0,'static_form_label_candidates':[],'landmark_candidates':[]}
+    root=Path(root);report={'pages':0,'quick_view_pages':0,'v5_removed_pages':0,'v5_retained_pages':0,'daily_data_removed_pages':0,'daily_data_bytes_avoided_per_page':0,'skip_targets_enhanced':0,'static_form_label_candidates':[],'landmark_candidates':[]}
     for page in sorted(root.rglob('*.html')):
         raw=page.read_text(encoding='utf-8');p=inspect(raw);route='/'+page.relative_to(root).as_posix().removesuffix('index.html')
         report['pages']+=1
@@ -42,6 +49,12 @@ def transform(root):
             if n==p.v5_scripts:raw=new;report['v5_removed_pages']+=1
             else:report['v5_retained_pages']+=1
         elif p.v5_scripts:report['v5_retained_pages']+=1
+        # Do not remove data on uninspected script combinations or executable inline code.
+        # This reduces unnecessary payload without touching quiz, practice or spotlight pages.
+        daily='/assets/daily-data.js'
+        if daily in p.scripts and not p.daily_hooks and not p.inline_executable and set(p.scripts)<=DAILY_SAFE:
+            raw,n=re.subn(r'<script src="/assets/daily-data\.js"(?: defer)?>\s*</script>\s*','',raw)
+            if n:report['daily_data_removed_pages']+=1
         if p.skip and p.main==1:
             raw,n=re.subn(r'<main id="main">','<main id="main" tabindex="-1">',raw,count=1)
             report['skip_targets_enhanced']+=n
@@ -51,6 +64,8 @@ def transform(root):
             name=bool(a.get('aria-label','').strip() or (refs and all(x in p.ids for x in refs)) or nested or a.get('id') in p.labels or a.get('title','').strip())
             if not name:report['static_form_label_candidates'].append({'page':route,'tag':tag,'id':a.get('id',''),'line':line})
         if raw!=page.read_text(encoding='utf-8'):page.write_text(raw,encoding='utf-8')
+    bank=root/'assets/daily-data.js'
+    report['daily_data_bytes_avoided_per_page']=bank.stat().st_size if bank.is_file() and report['daily_data_removed_pages'] else 0
     return report
 if __name__=='__main__':
     r=transform(ROOT);OUT.mkdir(exist_ok=True)
