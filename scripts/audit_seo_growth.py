@@ -12,12 +12,13 @@ ORIGIN="https://nexustimeline.com"
 class Page(HTMLParser):
     def __init__(self,text):
         super().__init__(convert_charrefs=True)
-        self.title=[];self.in_title=False;self.meta={};self.canon=[];self.ids=Counter()
+        self.title=[];self.in_title=False;self.in_head=False;self.meta={};self.canon=[];self.ids=Counter()
         self.main=False;self.stack=[];self.cluster=[];self.in_json=False;self.buf=[];self.schemas=[]
         self.feed(text);self.close()
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
-        if tag=="title":self.in_title=True
+        if tag=="head":self.in_head=True
+        if tag=="title" and self.in_head:self.in_title=True
         if tag=="meta" and (a.get("name") or a.get("property")):self.meta[a.get("name") or a.get("property")]=a.get("content","")
         if tag=="link" and a.get("rel")=="canonical":self.canon.append(a.get("href",""))
         if a.get("id"):self.ids[a["id"]]+=1
@@ -26,6 +27,7 @@ class Page(HTMLParser):
         if tag=="a" and self.main and "search-topic-paths" in self.stack and a.get("href"):self.cluster.append(a["href"])
         if tag=="script" and a.get("type")=="application/ld+json":self.in_json=True;self.buf=[]
     def handle_endtag(self,tag):
+        if tag=="head":self.in_head=False
         if tag=="title":self.in_title=False
         if tag=="main":self.main=False
         if tag=="section" and self.stack:self.stack.pop()
@@ -36,6 +38,8 @@ class Page(HTMLParser):
         if self.in_json:self.buf.append(s)
 
 def run():
+    sample=Page('<html><head><title>Page &amp; metadata</title></head><body><svg><title>Map label</title></svg></body></html>')
+    assert "".join(sample.title)=="Page & metadata","HTML title must exclude SVG labels"
     urls=[el.text for el in ET.parse(ROOT/"sitemap.xml").getroot().iter() if el.tag.split("}")[-1]=="loc" and el.text]
     assert len(urls)==len(set(urls)),"Duplicate sitemap URLs"
     pages={};flags=[];titles=defaultdict(list);descs=defaultdict(list);schema_count=0

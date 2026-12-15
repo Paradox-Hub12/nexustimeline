@@ -715,6 +715,46 @@ with sync_playwright() as pw:
             assert section.count()==1 and section.is_visible(),route
             assert section.locator('a').count()==links,route
     test('Phase IV-05 search metadata and topic links',phase_iv_05_seo_growth)
+    def phase_iv_06_daily_checkpoint():
+        go('/daily-nexus/')
+        keys=['nexus-v4-trivia-v1','nexus-timeline-challenge-v1','nexus-character-challenge-v1']
+        original=page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",keys)
+        try:
+            page.evaluate("keys=>keys.forEach(k=>localStorage.removeItem(k))",keys)
+            go('/daily-nexus/')
+            assert '0 of 3' in page.locator('[data-nux-daily-status]').text_content()
+            page.locator('#n6-answers button').first.click()
+            assert '1 of 3' in page.locator('[data-nux-daily-status]').text_content()
+            go('/timeline-challenge/')
+            page.locator('#n13-check').click()
+            go('/character-challenge/')
+            page.locator('#n14-reveal').click()
+            go('/my-nexus/')
+            assert '3 of 3' in page.locator('[data-nux-daily-status]').text_content()
+            assert page.locator('[data-nux-daily][data-completed="true"]').count()==3
+            go('/')
+            assert '3 of 3' in page.locator('[data-nux-daily-status]').text_content()
+            page.evaluate("localStorage.setItem('nexus-timeline-challenge-v1','broken');document.dispatchEvent(new Event('nexus:daily-change'))")
+            assert 'Some local records are unavailable' in page.locator('[data-nux-daily-status]').text_content()
+        finally:
+            page.evaluate("([keys,vals])=>keys.forEach((k,i)=>vals[i]===null?localStorage.removeItem(k):localStorage.setItem(k,vals[i]))",[keys,original])
+    test('Phase IV-06 daily checkpoint shares actual local challenge records',phase_iv_06_daily_checkpoint)
+    def phase_iv_06_planner_progress():
+        go('/watch-planner/?route=release')
+        key='nexus-v3-watch-v1'
+        original=page.evaluate("k=>localStorage.getItem(k)",key)
+        try:
+            page.evaluate("k=>localStorage.setItem(k,JSON.stringify({watched:['movies/iron-man/'],saved:[],episodes:{}}))",key)
+            go('/watch-planner/?route=release')
+            assert page.locator('#nux-route-progress').evaluate("e=>e.value")==1
+            assert '1 of ' in page.locator('#nux-route-progress-text').text_content()
+            page.select_option('#n3-plan','saved-only')
+            assert '0 released saved titles' in page.locator('#nux-route-progress-text').text_content()
+            go('/explore/')
+            assert page.locator('#explore-start-here a').count()==4
+        finally:
+            page.evaluate("([k,v])=>v===null?localStorage.removeItem(k):localStorage.setItem(k,v)",[key,original])
+    test('Phase IV-06 planner completion and visitor start paths',phase_iv_06_planner_progress)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

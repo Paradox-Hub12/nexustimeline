@@ -1,0 +1,19 @@
+{
+  "batch": "IV-06A-D",
+  "date": "2026-12-15",
+  "base_commit": "ab68e0df1263df6e13f21608685aa3a4c1560596",
+  "previous_validation": {
+    "run": 49554997894,
+    "result": "failure",
+    "reason": "SEO audit included SVG titles in HTML metadata title",
+    "fix": "Read HTML head title only; synthetic regression assertion preserves exact title comparison."
+  },
+  "features": {
+    "A": "Four direct Explore starting paths; home daily checkpoint",
+    "B": "Selected-route title progress from existing planner state, explicit watchlist and backup links",
+    "C": "Three daily activities integrated through existing records; distinct scores and UTC dates",
+    "D": "Daily checkpoint on home, My Nexus and daily page; same-tab updates and cross-tab refresh; existing achievement and share mechanisms retained"
+  },
+  "privacy": "Read-only aggregation; no new storage keys, account, analytics, network transmissions or leaderboard. My Nexus retains its existing noindex directive and sitemap exclusion.",
+  "limitations": "No new question bank or game, no cross-device synchronization, no claim of increased retention. CI and actual production usage pending."
+}
