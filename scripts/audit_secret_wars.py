@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 from collections import Counter
 import json
+from screen_evidence import validate_claim
 
 root = Path("docs")
 ledger = json.loads(Path("audit/phase-iv-07-secret-wars.json").read_text())
@@ -28,8 +29,10 @@ path = root / "movies/avengers-secret-wars/index.html"
 page = Page(path)
 for section in ledger["sections"]:
     assert page.ids[section] == 1, section
-assert not ledger["approved_new_film_screen_claims"]
-assert len(ledger["pending"]) >= 7
+for claim in ledger["approved_new_film_screen_claims"]:
+    validate_claim(claim, root)
+    assert claim["verification_status"] == "verified_screen_event", claim
+assert isinstance(ledger["pending"], list) and len(set(ledger["pending"])) == len(ledger["pending"])
 assert all(s["supports"] and s["access"] for s in ledger["sources"])
 for source in ledger["sources"]:
     assert source["url"] in page.links, source["url"]
