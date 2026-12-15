@@ -444,6 +444,31 @@ with sync_playwright() as pw:
         assert search.is_hidden()
         assert page.locator('[data-search-open]').evaluate('e=>e===document.activeElement')
     test('P5B keyboard modal, focus return and search navigation',p5b_keyboard_navigation)
+    def p5d_editorial_rendering():
+        go('/avengers-doomsday-guide/')
+        main=page.locator('main')
+        assert 'VOX Saudi Arabia' in main.inner_text()
+        assert 'previous Marvel viewing is optional' in main.inner_text()
+        assert page.locator('#watch').is_visible()
+        page.screenshot(path=str(OUT/'p5d-doomsday-guide-desktop.png'))
+        go('/doomsday-character-guide/')
+        assert page.locator('article.dc-character').count()==36
+        assert page.locator('#recap-kate .dc-cast').inner_text()=='Official cast'
+        assert page.locator('#recap-love .dc-cast').inner_text()=='Official teaser appearance'
+        assert 'not principal billing' in page.locator('#recap-monica .dc-cast').inner_text()
+        page.screenshot(path=str(OUT/'p5d-character-guide-desktop.png'))
+        go('/multiverse-earth-numbers/')
+        assert page.locator('[data-world="828"] .n4-badge').inner_text()=='Screen designation'
+        assert page.locator('tr').filter(has_text='Earth-828').filter(has_text='Screen designation').count()==1
+        go('/x-men-timeline/')
+        assert page.locator('.tl-row').filter(has_text='The New Mutants').filter(has_text='Undated').count()==1
+        go('/encyclopedia/latverian-witches/')
+        assert 'Haazareth' in page.locator('main').inner_text()
+        assert 'official attraction material' in page.locator('main').inner_text()
+        go('/movies/ghost-rider-spirit-of-vengeance/')
+        assert 'second Nicolas Cage Ghost Rider film' in page.locator('main').inner_text()
+        assert 'Made before Marvel Studios existed' not in page.locator('main').inner_text()
+    test('P5D editorial evidence and chronology rendering',p5d_editorial_rendering)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
@@ -556,6 +581,16 @@ with sync_playwright() as pw:
     except Exception as e:
         checks.append({'test':'N1 mobile navigation and compact discovery','pass':False,'detail':str(e)[:500] or traceback.format_exc()[-900:]})
     m.set_viewport_size({'width':390,'height':844})
+    try:
+        for route, name in [('/avengers-doomsday-guide/','doomsday-guide'),('/doomsday-character-guide/','character-guide'),('/multiverse-earth-numbers/','earth-numbers'),('/encyclopedia/baxter-foundation/','baxter-foundation')]:
+            mobile_current[0]=route
+            m.goto(base+route,wait_until='load')
+            assert m.locator('main').is_visible()
+            assert not m.evaluate('document.documentElement.scrollWidth > innerWidth+4'), route
+            m.screenshot(path=str(OUT/f'p5d-{name}-mobile.png'))
+        checks.append({'test':'P5D priority editorial pages mobile rendering','pass':True})
+    except Exception as e:
+        checks.append({'test':'P5D priority editorial pages mobile rendering','pass':False,'detail':str(e)[:500] or traceback.format_exc()[-900:]})
     browser.close()
 report={'desktop_routes':len(routes),'mobile_samples':len(routes),'issues':issues,'interactions':checks,'scope':'Local Chromium smoke test; not exhaustive visual, accessibility or factual review. External requests blocked.'}
 (OUT/'browser-smoke.json').write_text(json.dumps(report,indent=2))
