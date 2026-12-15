@@ -647,6 +647,17 @@ with sync_playwright() as pw:
             go(route)
             assert expected in page.locator('dl.facts').text_content(),route
     test('Phase IV-03E street-level histories and first appearances',phase_iv_03e_street_profiles)
+    def phase_iv_03f_legacy_profiles():
+        for route,links,sources in [["/characters/spider-man-tobey-maguire/",6,4],["/characters/spider-man-andrew-garfield/",5,3],["/characters/green-goblin/",4,3],["/characters/doctor-octopus/",4,3],["/characters/lizard-curt-connors/",3,3],["/characters/electro-max-dillon/",4,3],["/characters/sandman-flint-marko/",3,3],["/characters/venom/",6,3],["/characters/blade/",6,2],["/characters/elektra/",5,3],["/characters/ghost-rider-johnny-blaze/",4,3],["/characters/blackheart/",3,1]]:
+            go(route)
+            section=page.locator('#screen-history-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        go('/characters/venom/')
+        assert 'Eddie survives The Last Dance' in page.locator('dl.facts').text_content()
+    test('Phase IV-03F legacy and Sony character boundaries',phase_iv_03f_legacy_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

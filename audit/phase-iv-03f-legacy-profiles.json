@@ -1,0 +1,339 @@
+{
+  "batch": "IV-03F",
+  "date": "2026-12-15",
+  "base_commit": "4704afe339c01cd15d5fb108590fe61b50587256",
+  "profiles": [
+    {
+      "id": "spider-man-tobey-maguire",
+      "title": "Responsibility, forgiveness and a later crossover",
+      "links": [
+        "movies/spider-man/",
+        "movies/spider-man-2/",
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/",
+        "characters/green-goblin/",
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        0,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "id": "spider-man-andrew-garfield",
+      "title": "Loss, recovery and the rescue of MJ",
+      "links": [
+        "movies/the-amazing-spider-man/",
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-tobey-maguire/",
+        "characters/electro-max-dillon/"
+      ],
+      "sources": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "green-goblin",
+      "title": "Norman Osborn and a different possible outcome",
+      "links": [
+        "movies/spider-man/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-tobey-maguire/",
+        "characters/spider-man/"
+      ],
+      "sources": [
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "doctor-octopus",
+      "title": "Scientific ambition and restored agency",
+      "links": [
+        "movies/spider-man-2/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-tobey-maguire/",
+        "characters/green-goblin/"
+      ],
+      "sources": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "lizard-curt-connors",
+      "title": "Regeneration and its unintended consequences",
+      "links": [
+        "movies/the-amazing-spider-man/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-andrew-garfield/"
+      ],
+      "sources": [
+        3,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "electro-max-dillon",
+      "title": "Recognition, power and the crossover cure",
+      "links": [
+        "movies/the-amazing-spider-man-2/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-andrew-garfield/",
+        "characters/doctor-octopus/"
+      ],
+      "sources": [
+        4,
+        10,
+        8
+      ]
+    },
+    {
+      "id": "sandman-flint-marko",
+      "title": "An old grievance and a different choice",
+      "links": [
+        "movies/spider-man-3/",
+        "movies/spider-man-no-way-home/",
+        "characters/spider-man-tobey-maguire/"
+      ],
+      "sources": [
+        2,
+        11,
+        6
+      ]
+    },
+    {
+      "id": "venom",
+      "title": "Eddie Brock and the symbiote's separate fates",
+      "links": [
+        "movies/venom/",
+        "movies/venom-let-there-be-carnage/",
+        "movies/spider-man-no-way-home/",
+        "movies/venom-the-last-dance/",
+        "encyclopedia/symbiotes/",
+        "encyclopedia/symbiote-codex/"
+      ],
+      "sources": [
+        6,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "blade",
+      "title": "The legacy vampire hunter and the Void",
+      "links": [
+        "movies/blade/",
+        "movies/blade-ii/",
+        "movies/blade-trinity/",
+        "movies/deadpool-and-wolverine/",
+        "places/the-void/",
+        "characters/cassandra-nova/"
+      ],
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "elektra",
+      "title": "The earlier film heroine and the resistance",
+      "links": [
+        "movies/daredevil/",
+        "movies/elektra/",
+        "movies/deadpool-and-wolverine/",
+        "places/the-void/",
+        "characters/blade/"
+      ],
+      "sources": [
+        16,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "ghost-rider-johnny-blaze",
+      "title": "The bargain, the curse and its later use",
+      "links": [
+        "movies/ghost-rider/",
+        "movies/ghost-rider-spirit-of-vengeance/",
+        "characters/blackheart/",
+        "encyclopedia/san-venganza-contract/"
+      ],
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "blackheart",
+      "title": "The San Venganza conflict",
+      "links": [
+        "movies/ghost-rider/",
+        "characters/ghost-rider-johnny-blaze/",
+        "encyclopedia/san-venganza-contract/"
+      ],
+      "sources": [
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 0,
+      "url": "https://www.sonypictures.com/movies/spiderman",
+      "title": "Sony Pictures: Spider-Man",
+      "access": "indexed extract"
+    },
+    {
+      "id": 1,
+      "url": "https://www.sonypictures.com/movies/spiderman2",
+      "title": "Sony Pictures: Spider-Man 2",
+      "access": "indexed extract"
+    },
+    {
+      "id": 2,
+      "url": "https://www.sonypictures.com/movies/spiderman3",
+      "title": "Sony Pictures: Spider-Man 3",
+      "access": "indexed extract"
+    },
+    {
+      "id": 3,
+      "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+      "title": "Sony Pictures: The Amazing Spider-Man",
+      "access": "indexed extract"
+    },
+    {
+      "id": 4,
+      "url": "https://www.sonypictures.com/movies/theamazingspiderman2",
+      "title": "Sony Pictures: The Amazing Spider-Man 2",
+      "access": "indexed extract"
+    },
+    {
+      "id": 5,
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+      "title": "Sony Pictures: No Way Home",
+      "access": "indexed extract"
+    },
+    {
+      "id": 6,
+      "url": "https://www.gamesradar.com/spider-man-no-way-home-ending-explained-tobey-maguire-andrew-garfield/",
+      "title": "GamesRadar+: No Way Home ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 7,
+      "url": "https://www.thewrap.com/spider-man-no-way-home-ending-explained/",
+      "title": "TheWrap: No Way Home ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 8,
+      "url": "https://www.digitalspy.com/movies/a38512236/spider-man-no-way-home-ending-explained/",
+      "title": "Digital Spy: No Way Home ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 9,
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_%28film%29",
+      "title": "The Amazing Spider-Man plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 10,
+      "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2",
+      "title": "The Amazing Spider-Man 2 plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 11,
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_3",
+      "title": "Spider-Man 3 plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 12,
+      "url": "https://www.gamespot.com/articles/venom-the-last-dance-director-explains-the-films-ending/1100-6527403/",
+      "title": "GameSpot: Kelly Marcel on The Last Dance ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 13,
+      "url": "https://ew.com/venom-the-last-dance-ending-explained-knull-andy-serkis-future-movies-8730882",
+      "title": "Entertainment Weekly: The Last Dance ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 14,
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/deadpool-and-wolverine-ending-explained/",
+      "title": "GamesRadar+: Void resistance and ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 15,
+      "url": "https://www.looper.com/1629371/deadpool-and-wolverine-movie-ending-explained/",
+      "title": "Looper: Void resistance recap",
+      "access": "indexed extract"
+    },
+    {
+      "id": 16,
+      "url": "https://www.disneyplus.com/en-sa/browse/entity-7b72f10b-85ae-41bb-bb4b-53930414c490",
+      "title": "Disney+: Elektra film description",
+      "access": "indexed extract"
+    },
+    {
+      "id": 17,
+      "url": "https://en.wikipedia.org/wiki/Ghost_Rider_%282007_film%29",
+      "title": "Ghost Rider plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 18,
+      "url": "https://en.wikipedia.org/wiki/Ghost_Rider%3A_Spirit_of_Vengeance",
+      "title": "Spirit of Vengeance plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 19,
+      "url": "https://www.pluggedin.com/movie-reviews/ghost-rider-spirit-of-vengeance/",
+      "title": "Plugged In: Spirit of Vengeance",
+      "access": "indexed extract"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "venom",
+      "from": "Sony&#x27;s Venom, who spent a few minutes in an MCU bar.",
+      "to": "Eddie Brock and the Sony-film Venom symbiote, whose partnership spans a trilogy and a brief crossover.",
+      "count": 3
+    },
+    {
+      "id": "venom",
+      "from": "<div class=\"archive-story-content\">Returned home</div>",
+      "to": "<div class=\"archive-story-content\">Eddie survives The Last Dance; the symbiote sacrifices itself, and a reunion is unconfirmed.</div>",
+      "count": 1
+    },
+    {
+      "id": "blade",
+      "from": "<div class=\"archive-story-content\">Fate unknown</div>",
+      "to": "<div class=\"archive-story-content\">Last seen in the Void resistance; later fate unresolved.</div>",
+      "count": 1
+    },
+    {
+      "id": "elektra",
+      "from": "<div class=\"archive-story-content\">Fate unknown</div>",
+      "to": "<div class=\"archive-story-content\">Last seen in the Void resistance; later fate unresolved.</div>",
+      "count": 1
+    }
+  ],
+  "limits": "Indexed extracts inspected; full article access and direct viewing not claimed. Separate adaptation histories; no new Doomsday plot claims or deployment."
+}
