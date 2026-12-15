@@ -298,6 +298,37 @@ with sync_playwright() as pw:
         go('/movies/dark-phoenix/')
         assert page.locator('#film-story-depth a[href="/characters/jean-grey-fox/"]').count()==1
     test('VII-01–04 new Fox profiles, continuity and graph discovery',fox_archive_expansion)
+    def continuity_integration():
+        go('/characters/')
+        for slug in ('angel-2006','yukio-deadpool'):
+            assert page.locator('a.who[href="/characters/'+slug+'/"]').count()==1
+        go('/characters/wolverine/')
+        assert 'made him the anchor being' not in page.locator('main').inner_text()
+        assert page.locator('main a[href="/movies/the-wolverine/"]').count()>=1
+        go('/relationship-explorer/?entry=characters/angel-2006/')
+        page.locator('#nx-focus[data-nx-selected="characters/angel-2006/"]').wait_for(timeout=10000)
+        go('/encyclopedia/phoenix-manifestations/')
+        img=page.locator('#phoenix-reference img')
+        img.scroll_into_view_if_needed()
+        page.wait_for_function("document.querySelector('#phoenix-reference img').naturalWidth > 0")
+        assert img.get_attribute('alt')
+        go('/daily-nexus/')
+        lab=page.locator('#continuity-lab')
+        lab.locator('[data-cl-start]').click()
+        seen=set()
+        for i in range(6):
+            question=lab.locator('[data-cl-question]').inner_text()
+            assert question not in seen
+            seen.add(question)
+            assert lab.locator('[data-cl-choices] button').count()==3
+            lab.locator('[data-cl-choices] button').first.click()
+            assert lab.locator('[data-cl-feedback] a').count()==1
+            assert lab.locator('[data-result="correct"]').count()==1
+            lab.locator('[data-cl-next]').click()
+        assert 'Round complete' in lab.locator('[data-cl-status]').inner_text()
+        lab.locator('[data-cl-start]').click()
+        assert 'Case 1 of 6' in lab.locator('[data-cl-status]').inner_text()
+    test('VII-05–08 variant accuracy, reference graphic and continuity lab',continuity_integration)
     def seo_contextual_links():
         for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
             go(source)
@@ -745,7 +776,7 @@ with sync_playwright() as pw:
     def phase_iv_03h_character_directory():
         go('/characters/')
         assert page.locator('#character-review-scope').is_visible()
-        assert page.locator('a.who').count()==184
+        assert page.locator('a.who').count()==186
         assert 'Coverage varies by character' in page.locator('main').text_content()
         assert page.locator('#character-review-scope a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
     test('Phase IV-03H character directory coverage and review scope',phase_iv_03h_character_directory)
