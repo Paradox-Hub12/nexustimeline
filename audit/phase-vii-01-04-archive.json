@@ -1,0 +1,124 @@
+{
+  "batch": "VII-01–04",
+  "date": "2026-12-15",
+  "profiles": [
+    {
+      "route": "/characters/jean-grey-fox/",
+      "name": "Jean Grey · Fox X-Men",
+      "films": [
+        "/movies/x-men/",
+        "/movies/x2-x-men-united/",
+        "/movies/x-men-the-last-stand/",
+        "/movies/the-wolverine/",
+        "/movies/x-men-days-of-future-past/",
+        "/movies/x-men-apocalypse/",
+        "/movies/dark-phoenix/"
+      ],
+      "related": [
+        "/characters/cyclops/",
+        "/characters/wolverine/",
+        "/characters/professor-x/",
+        "/characters/jean-grey-mcu/",
+        "/encyclopedia/phoenix-manifestations/"
+      ]
+    },
+    {
+      "route": "/characters/yukio-2013/",
+      "name": "Yukio · 2013",
+      "films": [
+        "/movies/the-wolverine/"
+      ],
+      "related": [
+        "/characters/wolverine/",
+        "/characters/mariko-yashida/"
+      ]
+    },
+    {
+      "route": "/characters/mariko-yashida/",
+      "name": "Mariko Yashida",
+      "films": [
+        "/movies/the-wolverine/"
+      ],
+      "related": [
+        "/characters/wolverine/",
+        "/characters/yukio-2013/"
+      ]
+    },
+    {
+      "route": "/characters/psylocke-2016/",
+      "name": "Psylocke · 2016",
+      "films": [
+        "/movies/x-men-apocalypse/"
+      ],
+      "related": [
+        "/characters/apocalypse/",
+        "/characters/angel-2016/",
+        "/encyclopedia/four-horsemen/"
+      ]
+    },
+    {
+      "route": "/characters/angel-2016/",
+      "name": "Angel · 2016",
+      "films": [
+        "/movies/x-men-apocalypse/"
+      ],
+      "related": [
+        "/characters/apocalypse/",
+        "/characters/nightcrawler/",
+        "/characters/psylocke-2016/",
+        "/encyclopedia/four-horsemen/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.20thcenturystudios.com/movies/dark-phoenix",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jean_Grey_%28X-Men_film_series%29",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/X2_%28film%29",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.tatlerasia.com/lifestyle/entertainment/who-is-jean-grey-famke-janssen-sadie-sink",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1430132/plotsummary/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.rogerebert.com/reviews/the-wolverine-2013",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Wolverine_%28film%29",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.motionpictures.org/2016/05/x-men-apocalypse-spoiler-free-review/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://comicbook.com/comicbook/news/x-men-apocalypse-background-plot-details-revealed/",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt3385516/plotsummary/",
+      "access": "indexed extract reviewed"
+    }
+  ],
+  "scope": "Selected screen appearances and relationship context. No direct viewing or complete cast audit. The Wolverine Jean appearance is a vision context; variant comparison links are editorial_related, not shared identity.",
+  "remaining": [
+    "Ben Foster's Angel and Deadpool-era Yukio require independent dossiers.",
+    "Verify all legacy cross-continuity links separately."
+  ]
+}
