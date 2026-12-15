@@ -1,0 +1,124 @@
+{
+  "batch": "IV-04D",
+  "date": "2026-12-15",
+  "base_commit": "c36fcc700609fee97569550c90822b31d4153cb4",
+  "entries": [
+    {
+      "id": "places/quantum-realm",
+      "title": "Different time experiences and a populated world",
+      "links": [
+        "movies/ant-man-and-the-wasp/",
+        "movies/avengers-endgame/",
+        "movies/ant-man-and-the-wasp-quantumania/",
+        "characters/janet-van-dyne/",
+        "encyclopedia/time-heist/",
+        "places/tva/"
+      ],
+      "sources": [
+        "quantum",
+        "quantum2"
+      ]
+    },
+    {
+      "id": "places/dark-dimension",
+      "title": "Dormammu's domain and the introduction of time",
+      "links": [
+        "movies/doctor-strange/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "encyclopedia/dormammu/",
+        "encyclopedia/time-stone/",
+        "characters/clea/",
+        "encyclopedia/incursions/"
+      ],
+      "sources": [
+        "strange",
+        "mom"
+      ]
+    },
+    {
+      "id": "places/mirror-dimension",
+      "title": "A magical space with its own geometry",
+      "links": [
+        "movies/doctor-strange/",
+        "movies/spider-man-no-way-home/",
+        "encyclopedia/astral-projection/",
+        "encyclopedia/sling-rings/",
+        "characters/spider-man/"
+      ],
+      "sources": [
+        "strange",
+        "nwh",
+        "nwh2"
+      ]
+    },
+    {
+      "id": "places/kamar-taj",
+      "title": "Training sanctuary and responsibility for its defense",
+      "links": [
+        "movies/doctor-strange/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "characters/wong/",
+        "characters/america-chavez/",
+        "encyclopedia/masters-of-the-mystic-arts/",
+        "encyclopedia/sanctum-sanctorum/"
+      ],
+      "sources": [
+        "strange",
+        "mom"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mom",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+      "title": "Multiverse of Madness · plot reference",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "strange",
+      "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+      "title": "D23 · Doctor Strange's screen history",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "nwh",
+      "url": "https://www.thewrap.com/creative-content/movies/spider-man-no-way-home-recap-what-happens-before-brand-new-day/",
+      "title": "TheWrap · No Way Home recap",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "nwh2",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+      "title": "No Way Home · plot reference",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "quantum",
+      "url": "https://d23.com/7-things-to-know-about-ant-man-and-the-wasp-quantumania/",
+      "title": "D23 · Quantumania filmmaker and cast context",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "quantum2",
+      "url": "https://news.disney.com/ant-man-and-the-wasp-quantumania",
+      "title": "Disney · Quantum Realm and the Pym family",
+      "access": "indexed extract reviewed in current batch"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "places/quantum-realm",
+      "from": "Janet was trapped here for 30 years, and Scott for five. Scott&#x27;s escape gave the Avengers the idea for the time heist.",
+      "to": "Janet was missing for 30 years. Scott returns after five years have passed outside, while experiencing about five hours himself; his escape inspires the Time Heist.",
+      "count": 3
+    },
+    {
+      "id": "places/mirror-dimension",
+      "from": "A reflection of the real world that sorcerers enter to fight without harming anything.",
+      "to": "A magical reflection of the physical world used for training and confrontation; occupants can still be harmed.",
+      "count": 2
+    }
+  ],
+  "limits": "Selected source extracts and inherited dossier context, not direct viewing or complete external-link verification. No new Doomsday plot claims."
+}

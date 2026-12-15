@@ -676,6 +676,19 @@ with sync_playwright() as pw:
         assert 'Coverage varies by character' in page.locator('main').text_content()
         assert page.locator('#character-review-scope a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
     test('Phase IV-03H character directory coverage and review scope',phase_iv_03h_character_directory)
+    def phase_iv_04abcd_encyclopedia():
+        for route,links,sources in [["/encyclopedia/oxe-group/",4,2],["/encyclopedia/sentry-project/",4,2],["/encyclopedia/sword/",5,2],["/encyclopedia/damage-control/",4,2],["/encyclopedia/captain-america-shield/",5,2],["/encyclopedia/temporal-loom/",4,2],["/encyclopedia/tesseract/",5,2],["/encyclopedia/quantum-bands/",5,1],["/encyclopedia/darkhold/",4,2],["/encyclopedia/book-of-vishanti/",4,1],["/encyclopedia/witchcraft-runes/",4,2],["/encyclopedia/astral-projection/",5,2],["/places/quantum-realm/",6,2],["/places/dark-dimension/",6,2],["/places/mirror-dimension/",5,3],["/places/kamar-taj/",6,2]]:
+            go(route)
+            section=page.locator('#encyclopedia-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        go('/places/quantum-realm/')
+        assert 'about five hours himself' in page.locator('main').text_content()
+        go('/places/mirror-dimension/')
+        assert 'occupants can still be harmed' in page.locator('main').text_content()
+    test('Phase IV-04A-D encyclopedia continuity, source and location checks',phase_iv_04abcd_encyclopedia)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

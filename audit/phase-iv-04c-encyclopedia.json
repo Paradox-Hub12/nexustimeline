@@ -1,0 +1,97 @@
+{
+  "batch": "IV-04C",
+  "date": "2026-12-15",
+  "base_commit": "c36fcc700609fee97569550c90822b31d4153cb4",
+  "entries": [
+    {
+      "id": "encyclopedia/darkhold",
+      "title": "Copies, source and dreamwalking",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "encyclopedia/dreamwalking/",
+        "encyclopedia/book-of-vishanti/",
+        "characters/scarlet-witch/"
+      ],
+      "sources": [
+        "mom",
+        "reactor"
+      ]
+    },
+    {
+      "id": "encyclopedia/book-of-vishanti",
+      "title": "An intended countermeasure, not a demonstrated victory",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "encyclopedia/darkhold/",
+        "encyclopedia/illuminati/",
+        "characters/america-chavez/"
+      ],
+      "sources": [
+        "mom"
+      ]
+    },
+    {
+      "id": "encyclopedia/witchcraft-runes",
+      "title": "A boundary-based magical restriction",
+      "links": [
+        "shows/wandavision/",
+        "encyclopedia/chaos-magic/",
+        "encyclopedia/westview-hex/",
+        "characters/agatha-harkness/"
+      ],
+      "sources": [
+        "wanda",
+        "wanda2"
+      ]
+    },
+    {
+      "id": "encyclopedia/astral-projection",
+      "title": "Consciousness separated from the body",
+      "links": [
+        "movies/doctor-strange/",
+        "places/astral-dimension/",
+        "places/mirror-dimension/",
+        "encyclopedia/dreamwalking/",
+        "characters/doctor-strange/"
+      ],
+      "sources": [
+        "strange",
+        "mom"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mom",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+      "title": "Multiverse of Madness · plot reference",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "reactor",
+      "url": "https://reactormag.com/the-pursuit-of-happiness-doctor-strange-in-the-multiverse-of-madness/",
+      "title": "Reactor · Multiverse of Madness retrospective",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "wanda",
+      "url": "https://en.wikipedia.org/wiki/WandaVision",
+      "title": "WandaVision · episode plot reference",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "wanda2",
+      "url": "https://www.tvinsider.com/990060/",
+      "title": "TV Insider · WandaVision finale",
+      "access": "indexed extract reviewed in current batch"
+    },
+    {
+      "id": "strange",
+      "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+      "title": "D23 · Doctor Strange's screen history",
+      "access": "indexed extract reviewed in current batch"
+    }
+  ],
+  "direct_corrections": [],
+  "limits": "Selected source extracts and inherited dossier context, not direct viewing or complete external-link verification. No new Doomsday plot claims."
+}
