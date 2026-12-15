@@ -1,0 +1,39 @@
+{
+  "batch": "Phase III-02",
+  "date": "2026-12-15",
+  "base_commit": "b6a663c909c78a67c8fe75679d8a162ff9d8fefa",
+  "previous_validation": {
+    "p5d": 49461862605,
+    "phase3": 49462008254,
+    "result": "success, 650 routes desktop/mobile, 31 interactions"
+  },
+  "scope": "Remove remaining six known legacy film descriptions; add earlier-story after-viewing route without claiming verified new-film plot.",
+  "pages": [
+    "howard-the-duck",
+    "the-punisher-1989",
+    "captain-america",
+    "the-punisher-2004",
+    "man-thing",
+    "punisher-war-zone",
+    "beyond-the-mcu",
+    "avengers-doomsday-guide",
+    "movies/avengers-doomsday",
+    "doomsday-post-credit-scenes"
+  ],
+  "sources": [
+    "https://www.lucasfilm.com/productions/howard-the-duck/",
+    "https://www.rottentomatoes.com/m/1030887-punisher",
+    "https://ew.com/how-to-watch-captain-america-movies-in-order-11679582",
+    "https://www.rottentomatoes.com/m/1131721-punisher",
+    "https://tv.apple.com/us/movie/man-thing/umc.cmc.2xw7dqqb0f6ze7jt5oj3owg43",
+    "https://tv.apple.com/us/movie/punisher-war-zone/umc.cmc.38u6wp2p3b09bruryaajufp78",
+    "https://movies.disney.com/avengers-doomsday"
+  ],
+  "targeted_checks": 94,
+  "limitations": [
+    "No completed-film ending or credits count verified.",
+    "No independent visual or factual certification of all legacy profiles.",
+    "Fresh full regression and editorial audit pending; zero remaining known legacy phrases is the target, not yet verified site-wide.",
+    "No new routes, no production deployment authorized."
+  ]
+}
