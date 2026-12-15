@@ -282,6 +282,22 @@ with sync_playwright() as pw:
         assert img.get_attribute('alt')
         assert page.locator('a[download="nexus-reality-crises.svg"]').count()==1
     test('VI-05–08 unused payload, keyboard skip and reference graphic',quality_and_reference)
+    def fox_archive_expansion():
+        go('/characters/')
+        for slug in ('jean-grey-fox','yukio-2013','mariko-yashida','psylocke-2016','angel-2016'):
+            assert page.locator('a.who[href="/characters/'+slug+'/"]').count()==1
+        go('/characters/wolverine/')
+        assert page.locator('main a[href="/characters/jean-grey-fox/"]').count()>=1
+        assert page.locator('main a[href="/characters/jean-grey-mcu/"]').count()==0
+        go('/relationship-explorer/?entry=characters/jean-grey-fox/')
+        page.locator('#nx-focus[data-nx-selected="characters/jean-grey-fox/"]').wait_for(timeout=10000)
+        assert page.locator('#nx-neighbors article').count()>0
+        go('/encyclopedia/four-horsemen/')
+        for slug in ('psylocke-2016','angel-2016'):
+            assert page.locator('main a[href="/characters/'+slug+'/"]').count()>=1
+        go('/movies/dark-phoenix/')
+        assert page.locator('#film-story-depth a[href="/characters/jean-grey-fox/"]').count()==1
+    test('VII-01–04 new Fox profiles, continuity and graph discovery',fox_archive_expansion)
     def seo_contextual_links():
         for source,target in json.loads('[["/movies/captain-america-the-first-avenger/","/characters/abraham-erskine/"],["/movies/captain-america-the-first-avenger/","/characters/howard-stark/"],["/movies/iron-man/","/characters/ho-yinsen/"],["/movies/x2-x-men-united/","/characters/cyclops/"],["/movies/x2-x-men-united/","/characters/nightcrawler/"],["/movies/deadpool/","/characters/colossus/"],["/movies/captain-america-brave-new-world/","/characters/isaiah-bradley/"],["/shows/moon-knight/","/characters/layla-el-faouly/"],["/movies/doctor-strange-in-the-multiverse-of-madness/","/encyclopedia/cross-universe-portals/"],["/movies/the-incredible-hulk/","/encyclopedia/gamma-enhancement/"],["/characters/invisible-woman/","/encyclopedia/invisibility-force-fields/"],["/movies/the-marvels/","/encyclopedia/light-power-entanglement/"],["/shows/cloak-and-dagger/","/encyclopedia/roxxon/"],["/movies/avengers-infinity-war/","/encyclopedia/stark-nanotechnology/"],["/shows/agents-of-shield/","/encyclopedia/terrigenesis/"],["/","/search/"],["/updates/","/weekly-nexus/2026-12-12/"]]'):
             go(source)
@@ -729,7 +745,7 @@ with sync_playwright() as pw:
     def phase_iv_03h_character_directory():
         go('/characters/')
         assert page.locator('#character-review-scope').is_visible()
-        assert page.locator('a.who').count()==179
+        assert page.locator('a.who').count()==184
         assert 'Coverage varies by character' in page.locator('main').text_content()
         assert page.locator('#character-review-scope a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
     test('Phase IV-03H character directory coverage and review scope',phase_iv_03h_character_directory)
