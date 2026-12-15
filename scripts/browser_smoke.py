@@ -493,6 +493,20 @@ with sync_playwright() as pw:
             assert 'Made before Marvel Studios existed' not in page.locator('main').inner_text()
             assert page.locator('meta[name="description"]').get_attribute('content').find('Made before Marvel Studios existed')==-1
     test('Phase III after-viewing navigation and legacy film descriptions',phase3_viewing_routes)
+    def phase_iii_03_sony_archive():
+        for slug in ('venom','venom-let-there-be-carnage','venom-the-last-dance','morbius','madame-web','kraven-the-hunter'):
+            go('/movies/'+slug+'/')
+            assert page.locator('#sony-viewing-context').count()==1
+            assert page.locator('main .plot').text_content().strip()
+            assert page.locator('#sony-viewing-context a[href*="sonypictures.com"]').count()>=1
+            assert 'Part of Sony' not in page.locator('main .plot').text_content()
+            assert page.locator('meta[name="description"]').get_attribute('content')==page.locator('meta[property="og:description"]').get_attribute('content')
+            assert page.locator('[data-watch="movies/'+slug+'/"]').count()==1
+        go('/beyond-the-mcu/#sony-viewing-routes')
+        links=page.locator('#sony-viewing-routes ol a').evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
+        assert links==['/movies/venom/','/movies/venom-let-there-be-carnage/','/movies/venom-the-last-dance/']
+        assert page.locator('#sony-viewing-routes').is_visible()
+    test('Phase III-03 Sony title profiles and trilogy viewing order',phase_iii_03_sony_archive)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

@@ -1,0 +1,64 @@
+{
+  "batch": "Phase III-03",
+  "date": "2026-12-15",
+  "base_commit": "9c2c808d6151088cc4c846756b91c7b27b93dc9c",
+  "baseline": {
+    "run": 49462727487,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 32,
+    "short_profile_candidates": 391,
+    "repeated_paragraphs": 77,
+    "near_duplicate_metadata": 1,
+    "legacy_studio_history_pages": 0
+  },
+  "scope": "Six Sony film profiles: replace generic premise, add original title-specific context, official source and related viewing links, aligned metadata; distinguish trilogy order from release-order catalogue on existing hub.",
+  "sources": [
+    {
+      "title": "Venom",
+      "url": "https://www.sonypictures.com/movies/venom",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Venom: Let There Be Carnage",
+      "url": "https://ceema.sonypictures.com/en/movies/venom-let-there-be-carnage",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Venom: The Last Dance",
+      "url": "https://www.sonypictures.com/movies/venomthelastdance",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Morbius",
+      "url": "https://www.sonypictures.com/movies/morbius",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Madame Web",
+      "url": "https://www.sonypictures.com/movies/madameweb",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Kraven the Hunter",
+      "url": "https://www.sonypictures.com/movies/kraventhehunter",
+      "access": "Official synopsis text reviewed"
+    },
+    {
+      "title": "Venom 3-Movie Collection",
+      "url": "https://www.sonypictures.com/movies/venom3moviecollection",
+      "access": "Official collection text reviewed"
+    }
+  ],
+  "pages": [
+    "docs/movies/venom/index.html",
+    "docs/movies/venom-let-there-be-carnage/index.html",
+    "docs/movies/venom-the-last-dance/index.html",
+    "docs/movies/morbius/index.html",
+    "docs/movies/madame-web/index.html",
+    "docs/movies/kraven-the-hunter/index.html",
+    "docs/beyond-the-mcu/index.html"
+  ],
+  "new_urls": 0,
+  "limitations": "Not a complete plot, credits or chronology review. No new cross-universe claim. Existing year-only catalogue date fields unchanged. Near-duplicate Alfheim/Niflheim metadata deferred until adequate screen evidence. No auto-noindex or padding to satisfy word-count heuristic. No production release authorized. Full browser verification pending."
+}

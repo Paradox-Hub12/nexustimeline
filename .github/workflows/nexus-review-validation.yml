@@ -12,6 +12,7 @@ on:
       - 'review/p5d-phase-ii-release'
       - 'review/phase-iii-doomsday-launch'
       - 'review/phase-iii-02-viewing'
+      - 'review/phase-iii-03-sony-archive'
 
 permissions:
   contents: read
