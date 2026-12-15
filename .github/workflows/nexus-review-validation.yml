@@ -8,6 +8,7 @@ on:
       - 'review/p5c-02-character-evidence'
       - 'review/p5c-03-encyclopedia-evidence'
       - 'review/p5c-04-chronology'
+      - 'review/p5c-05-seo-quality'
 
 permissions:
   contents: read
@@ -57,6 +58,9 @@ jobs:
 
       - name: Milestone 29 site-wide content and technical audit
         run: python3 scripts/audit_site.py
+
+      - name: Editorial near-duplicate and short-profile review
+        run: python3 scripts/audit_editorial_quality.py
 
       - name: M39 search ranking and interactive data integrity
         run: |
