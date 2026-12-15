@@ -1,0 +1,50 @@
+{
+  "batch": "VI-05–08",
+  "date": "2026-12-15",
+  "baseline_commit": "15ba2def95f0f559ca60d2cfaef5f6b01d379ad2",
+  "measurement": {
+    "status": "No fresh authenticated Search Console or field performance export available. No ranking or traffic change claimed.",
+    "property": "sc-domain:nexustimeline.com",
+    "search_type": "web",
+    "comparison": "Use complete, equal 28-day periods after rollout, with the same filters; also inspect weekly trends and launch-week demand separately.",
+    "dimensions": [
+      "date",
+      "page",
+      "query",
+      "device",
+      "country",
+      "search appearance",
+      "query + page if separately available"
+    ],
+    "metrics": [
+      "clicks",
+      "impressions",
+      "CTR",
+      "average position"
+    ],
+    "technical": [
+      "URL inspection of selected canonical pages",
+      "Page indexing exclusions",
+      "Core Web Vitals field data where available"
+    ],
+    "privacy": "Use scripts/analyze_search_console.py locally with private exports; do not commit raw data.",
+    "interpretation": "Investigate changes in demand, indexing and position separately; compare equivalent periods; avoid declaring that a particular deployment caused a change without adequate evidence."
+  },
+  "references": [
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+    "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+    "https://developers.google.com/search/blog/2025/12/weekly-monthly-views-search-console",
+    "https://web.dev/articles/browser-level-image-lazy-loading"
+  ],
+  "implementation": {
+    "performance": "Conservative build-time removal of unused daily-data script; keep unknown dependencies and all daily hooks. Retain offline runtime.",
+    "infographic": "/assets/art/guides/reality-crises-reference.svg",
+    "quality": "Static published-page, payload, image attribute, contextual link and film-character reciprocity inventory; correct metadata title parser."
+  },
+  "limits": [
+    "Field measurements and fresh search data pending.",
+    "Contextual links are not verified cast appearances; one-way links are review candidates only.",
+    "No blanket content deletion, noindex, asset pruning or lazy-loading of hero images."
+  ]
+}
