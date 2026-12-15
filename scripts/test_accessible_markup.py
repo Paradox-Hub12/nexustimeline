@@ -14,4 +14,18 @@ class TestMarkup(unittest.TestCase):
             self.assertEqual([x['id'] for x in report['static_form_label_candidates']],['b'])
             self.assertIn('tabindex="-1"',(r/'index.html').read_text())
             self.assertIn('nexus-v5.js',(r/'other.html').read_text())
+    def test_daily_data_conservative_pruning(self):
+        with tempfile.TemporaryDirectory() as d:
+            r=Path(d)
+            bank='<script src="/assets/daily-data.js"></script>'
+            runtime='<script src="/assets/nexus-v4.js" data-mode="prod"></script>'
+            variants={'plain':'','quiz':'<div id="n6-quiz"></div>','spot':'<div data-weekly-spotlight></div>','other':'<script src="/assets/unknown.js"></script>','inline':'<script>window.example=1</script>','practice':'<div id="n8-practice"></div>'}
+            for name,extra in variants.items():
+                (r/(name+'.html')).write_text('<main id="main">'+extra+'</main>'+bank+runtime)
+            report=transform(r)
+            self.assertEqual(report['daily_data_removed_pages'],1)
+            self.assertNotIn('daily-data.js',(r/'plain.html').read_text())
+            self.assertIn('nexus-v4.js',(r/'plain.html').read_text())
+            for name in variants:
+                if name!='plain':self.assertIn('daily-data.js',(r/(name+'.html')).read_text())
 if __name__=='__main__':unittest.main()
