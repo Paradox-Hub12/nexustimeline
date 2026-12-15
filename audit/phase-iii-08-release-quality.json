@@ -20,7 +20,8 @@
     "Synchronize atlas summary, population and relevant connections with existing dossiers for Celestial Island, TVA and Witches' Road",
     "Align Witches' Road Open Graph description with page description",
     "Persistent static validation of scoped deep links, fragments, explorer selection IDs and public inventory counts",
-    "Browser regression for atlas consistency"
+    "Browser regression for atlas consistency",
+    "Render registered population and inhabitants information in interactive atlas detail panels"
   ],
   "release_sources": [
     {
