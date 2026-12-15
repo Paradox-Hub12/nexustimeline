@@ -14,14 +14,15 @@ class Page(HTMLParser):
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
         self.ids=Counter(); self.links=[]; self.cards=[]; self.scoped=[]
-        self.meta={}; self.title_parts=[]; self.in_title=False
+        self.meta={}; self.title_parts=[]; self.in_title=False; self.in_head=False
         self.main=False; self.sections=[]; self.para=None; self.paragraphs=[]
         self.skip=0
         self.feed(text); self.close()
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if a.get("id"): self.ids[a["id"]]+=1
-        if tag=="title": self.in_title=True
+        if tag=="head": self.in_head=True
+        if tag=="title" and self.in_head: self.in_title=True
         if tag=="meta" and (a.get("name") or a.get("property")):
             self.meta[a.get("name") or a.get("property")]=a.get("content","")
         if tag=="link" and a.get("rel")=="canonical": self.meta["canonical"]=a.get("href","")
@@ -35,6 +36,7 @@ class Page(HTMLParser):
             if SECTION in self.sections: self.scoped.append(href)
     def handle_endtag(self,tag):
         if tag=="title": self.in_title=False
+        if tag=="head": self.in_head=False
         if tag=="section" and self.sections: self.sections.pop()
         if tag=="main": self.main=False
         if tag in ("svg","script","style","nav"): self.skip=max(0,self.skip-1)
