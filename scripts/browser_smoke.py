@@ -623,6 +623,18 @@ with sync_playwright() as pw:
         go('/characters/galactus/')
         assert 'death and exact destination not established' in page.locator('dl.facts').text_content()
     test('Phase IV-03C Fantastic Four and cosmic profiles',phase_iv_03c_cosmic_profiles)
+    def phase_iv_03d_mystic_profiles():
+        for route,links,sources in [["/characters/doctor-strange/",6,3],["/characters/scarlet-witch/",6,3],["/characters/wong/",5,3],["/characters/clea/",4,2],["/characters/america-chavez/",5,2],["/characters/loki/",5,2],["/characters/sylvie/",5,2],["/characters/kang/",5,3],["/characters/mobius-m-mobius/",5,2],["/characters/miss-minutes/",4,2],["/characters/agatha-harkness/",4,2],["/characters/wiccan/",6,3]]:
+            go(route)
+            section=page.locator('#screen-history-context')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('.enc-links a').count()==links,route
+            assert section.locator('a[target="_blank"]').count()==sources,route
+            assert 'No new Doomsday plot claims' in section.text_content(),route
+        for route,expected in [['/characters/clea/','Portal-opening demonstrated'],['/characters/mobius-m-mobius/','Steps away from the TVA'],['/characters/scarlet-witch/','Seen awakening after Doom addresses her']]:
+            go(route)
+            assert expected in page.locator('dl.facts').text_content(),route
+    test('Phase IV-03D mystic and multiverse character boundaries',phase_iv_03d_mystic_profiles)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

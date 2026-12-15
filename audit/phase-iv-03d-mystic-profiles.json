@@ -1,0 +1,369 @@
+{
+  "batch": "IV-03D",
+  "date": "2026-12-15",
+  "base_commit": "456944eec73763e432b187973831eeb9696b1d95",
+  "previous_validation": {
+    "run": 49518486834,
+    "result": "success"
+  },
+  "profiles": [
+    {
+      "id": "doctor-strange",
+      "title": "Responsibility and different kinds of multiverse danger",
+      "links": [
+        "movies/spider-man-no-way-home/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "characters/wong/",
+        "characters/clea/",
+        "encyclopedia/incursions/",
+        "movies/spider-man-brand-new-day/"
+      ],
+      "sources": [
+        0,
+        2,
+        15
+      ]
+    },
+    {
+      "id": "scarlet-witch",
+      "title": "Grief, chaos magic and the latest released clue",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "shows/wandavision/",
+        "shows/visionquest/",
+        "characters/doctor-doom/",
+        "encyclopedia/darkhold/",
+        "encyclopedia/chaos-magic/"
+      ],
+      "sources": [
+        3,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "wong",
+      "title": "The Sorcerer Supreme's responsibilities",
+      "links": [
+        "characters/doctor-strange/",
+        "movies/spider-man-no-way-home/",
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "places/kamar-taj/",
+        "encyclopedia/incursions/"
+      ],
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "clea",
+      "title": "An incursion warning, not a complete biography",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "characters/doctor-strange/",
+        "places/dark-dimension/",
+        "encyclopedia/incursions/"
+      ],
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "america-chavez",
+      "title": "Crossing realities and learning control",
+      "links": [
+        "movies/doctor-strange-in-the-multiverse-of-madness/",
+        "characters/scarlet-witch/",
+        "characters/doctor-strange/",
+        "places/kamar-taj/",
+        "multiverse-map/"
+      ],
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "loki",
+      "title": "The choice to sustain branching histories",
+      "links": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/temporal-loom/",
+        "encyclopedia/time-slipping/"
+      ],
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "sylvie",
+      "title": "Free will and the cost of breaking control",
+      "links": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "characters/loki/",
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/temporal-loom/"
+      ],
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "kang",
+      "title": "One variant is not every variant",
+      "links": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "movies/ant-man-and-the-wasp-quantumania/",
+        "encyclopedia/time-variance-authority/",
+        "encyclopedia/temporal-loom/"
+      ],
+      "sources": [
+        7,
+        8,
+        6
+      ]
+    },
+    {
+      "id": "mobius-m-mobius",
+      "title": "A life beyond the TVA",
+      "links": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "characters/loki/",
+        "characters/sylvie/",
+        "encyclopedia/time-variance-authority/"
+      ],
+      "sources": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "miss-minutes",
+      "title": "Artificial intelligence and accountability",
+      "links": [
+        "shows/loki-season-1/",
+        "shows/loki-season-2/",
+        "characters/kang/",
+        "encyclopedia/time-variance-authority/"
+      ],
+      "sources": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "agatha-harkness",
+      "title": "The legend, the real Road and a ghostly alliance",
+      "links": [
+        "shows/agatha-all-along/",
+        "shows/wandavision/",
+        "characters/wiccan/",
+        "places/witches-road/"
+      ],
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "wiccan",
+      "title": "A constructed realm and a family reunion",
+      "links": [
+        "shows/agatha-all-along/",
+        "shows/visionquest/",
+        "characters/tommy-maximoff/",
+        "characters/vision/",
+        "characters/agatha-harkness/",
+        "places/witches-road/"
+      ],
+      "sources": [
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 0,
+      "url": "https://d23.com/doctor-stranges-maddening-journey-through-the-mcu/",
+      "title": "D23: Strange's MCU history",
+      "access": "indexed extract"
+    },
+    {
+      "id": 1,
+      "url": "https://d23.com/meet-the-characters-of-doctor-strange-in-the-multiverse-of-madness/",
+      "title": "D23: character introductions",
+      "access": "article text"
+    },
+    {
+      "id": 2,
+      "url": "https://www.denofgeek.com/movies/doctor-strange-multiverse-of-madness-ending-mcu/",
+      "title": "Den of Geek: incursion and Clea",
+      "access": "article text"
+    },
+    {
+      "id": 3,
+      "url": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+      "title": "Multiverse of Madness plot reference",
+      "access": "indexed extract"
+    },
+    {
+      "id": 4,
+      "url": "https://www.tvline.com/recaps/loki-season-2-finale-episode-6-glorious-purpose-world-tree-1235077584/",
+      "title": "TVLine: Loki finale",
+      "access": "article text"
+    },
+    {
+      "id": 5,
+      "url": "https://www.thepopverse.com/loki-season-2-ending-explained-marvel-mcu-studios-disney-plus",
+      "title": "Popverse: Loki finale",
+      "access": "article text"
+    },
+    {
+      "id": 6,
+      "url": "https://comicbook.com/movies/news/loki-season-2-finale-recap-spoilers-mcu/",
+      "title": "ComicBook: Loki finale",
+      "access": "indexed extract"
+    },
+    {
+      "id": 7,
+      "url": "https://www.gamesradar.com/ant-man-and-the-wasp-quantumania-ending-explained-kang-dead/",
+      "title": "GamesRadar+: Quantumania ending",
+      "access": "indexed extract"
+    },
+    {
+      "id": 8,
+      "url": "https://ew.com/movies/ant-man-and-the-wasp-quantumania-post-credits-scenes-explained/",
+      "title": "Entertainment Weekly: Kang variants",
+      "access": "indexed extract"
+    },
+    {
+      "id": 9,
+      "url": "https://www.tvline.com/recaps/agatha-all-along-recap-season-1-finale-ending-explained-1235372397/",
+      "title": "TVLine: Agatha finale",
+      "access": "article text"
+    },
+    {
+      "id": 10,
+      "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/agatha-all-along-finale-explained-spoilers/",
+      "title": "GamesRadar+: Witches' Road and Nicholas",
+      "access": "article text"
+    },
+    {
+      "id": 11,
+      "url": "https://www.thewrap.com/creative-content/tv-shows/visionquest-episode-8-finale-billy-joe-locke-appearance-explained/",
+      "title": "TheWrap: VisionQuest cast and creator interview",
+      "access": "article text"
+    },
+    {
+      "id": 12,
+      "url": "https://www.tvline.com/2313041/visionquest-finale-recap-elizabeth-olsen-return-wanda-scarlet-witch/",
+      "title": "TVLine: VisionQuest finale",
+      "access": "article text"
+    },
+    {
+      "id": 13,
+      "url": "https://www.thewrap.com/creative-content/tv-shows/visionquest-finale-does-wanda-come-back-terry-matalas-interview/",
+      "title": "TheWrap: Wanda's finale scene",
+      "access": "article text"
+    },
+    {
+      "id": 14,
+      "url": "https://www.gamesradar.com/entertainment/marvel-tv-shows/ahead-of-avengers-doomsday-kevin-feige-finally-reveals-how-they-got-wanda-back-in-the-visionquest-finale/",
+      "title": "GamesRadar+: Feige interview, December 10",
+      "access": "article text"
+    },
+    {
+      "id": 15,
+      "url": "https://www.vulture.com/article/avengers-doomsday-hints-doctor-doom-credits-scenes.html",
+      "title": "Vulture: December 12 rerelease scene report",
+      "access": "article passage"
+    }
+  ],
+  "direct_corrections": [
+    {
+      "id": "doctor-strange",
+      "from": "An arrogant surgeon turned Sorcerer Supreme who sees the bigger picture, even when it costs him.",
+      "to": "A former surgeon and practitioner of the mystic arts; Wong holds the Sorcerer Supreme title in the later released films.",
+      "count": 3
+    },
+    {
+      "id": "doctor-strange",
+      "from": "His spell to make the world forget Peter breaks the multiverse.",
+      "to": "A disrupted identity-forgetting spell draws visitors from other realities.",
+      "count": 1
+    },
+    {
+      "id": "doctor-strange",
+      "from": "Active — dealing with an incursion",
+      "to": "Last established film mission involves an incursion; later rerelease footage reportedly shows a reunion with Wong.",
+      "count": 1
+    },
+    {
+      "id": "scarlet-witch",
+      "from": "Seen again in VisionQuest mid-credits; circumstances unresolved",
+      "to": "Seen awakening after Doom addresses her in VisionQuest’s credits; later fate unresolved.",
+      "count": 1
+    },
+    {
+      "id": "scarlet-witch",
+      "from": "Appears in a mid-credits scene; the circumstances of her return and her future role remain unclear.",
+      "to": "Awakens in the Wundagore rubble when Doom addresses her; later events are not established.",
+      "count": 1
+    },
+    {
+      "id": "clea",
+      "from": "A sorceress who drags Strange off to fix an incursion he caused.",
+      "to": "A sorceress who asks Strange to help address an incursion she attributes to him.",
+      "count": 3
+    },
+    {
+      "id": "clea",
+      "from": "Dark Dimension sorcery",
+      "to": "Portal-opening demonstrated; wider magical abilities not established",
+      "count": 1
+    },
+    {
+      "id": "sylvie",
+      "from": "Kills He Who Remains, which breaks the timeline.",
+      "to": "Kills He Who Remains; branching timelines proliferate.",
+      "count": 1
+    },
+    {
+      "id": "sylvie",
+      "from": "Active — living a quiet life",
+      "to": "Alive at the season-two ending; later residence and role unresolved.",
+      "count": 1
+    },
+    {
+      "id": "kang",
+      "from": "A man whose variants spread across the multiverse. Marvel later replaced him with Doctor Doom as the saga&#x27;s main villain.",
+      "to": "Multiple incarnations of a time-traveling figure, with different histories and outcomes across released stories.",
+      "count": 3
+    },
+    {
+      "id": "mobius-m-mobius",
+      "from": "<div class=\"archive-story-content\">Active</div>",
+      "to": "<div class=\"archive-story-content\">Steps away from the TVA in the season-two finale; later role unresolved.</div>",
+      "count": 1
+    },
+    {
+      "id": "miss-minutes",
+      "from": "Featured in both Loki seasons; see the series for her later role.",
+      "to": "Rebooted by Ouroboros in the season-two finale; long-term allegiance unresolved.",
+      "count": 1
+    }
+  ],
+  "limits": "Selected source passages and indexed extracts verified in this turn, not direct viewing or exhaustive claim audit. Brand New Day rerelease detail is a named report. No new Doomsday plot claims. No new pages or production deployment."
+}
