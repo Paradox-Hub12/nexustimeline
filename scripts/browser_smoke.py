@@ -523,6 +523,18 @@ with sync_playwright() as pw:
         assert page.locator('#eternals-story-context').is_visible()
         assert page.locator('a[href="/encyclopedia/eternals/#eternals-roster"]').count()==1
     test('Phase III-04 Eternals character profiles and ten-member roster',phase_iii_04_eternals_profiles)
+    def phase_iii_05_cosmic_chain():
+        for route,section in [["/encyclopedia/celestials/","cosmic-cycle"],["/encyclopedia/deviants/","deviant-history"],["/places/celestial-island/","island-resource-history"],["/encyclopedia/adamantium/","adamantium-continuities"],["/movies/captain-america-brave-new-world/","celestial-island-context"],["/encyclopedia/sam-wilson-captain-america/","sam-mantle-context"],["/encyclopedia/eternals/","eternals-legacy"]]:
+            go(route)
+            assert page.locator('#'+section).count()==1,route
+            assert page.locator('#'+section+' a[target="_blank"]').count()>=2,route
+            assert page.locator('#'+section).is_visible(),route
+        go('/encyclopedia/adamantium/')
+        assert page.locator('#adamantium-continuities tbody tr').count()==3
+        assert page.locator('#adamantium-continuities a[href="/encyclopedia/weapon-x/"]').count()==1
+        go('/places/celestial-island/')
+        assert 'No permanent population established' in page.locator('.facts-grid').text_content()
+    test('Phase III-05 connected Celestial history and adamantium continuity',phase_iii_05_cosmic_chain)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']

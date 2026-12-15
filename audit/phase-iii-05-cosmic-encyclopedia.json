@@ -1,0 +1,68 @@
+{
+  "batch": "Phase III-05",
+  "date": "2026-12-15",
+  "base_commit": "4e69092710f5bd0fd4e376f8827d5ca50d6e43c9",
+  "baseline": {
+    "run": 49474790909,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 34,
+    "short_profile_candidates": 379
+  },
+  "scope": "Seven existing pages, linked cosmic history and post-Emergence political consequences, separate MCU and Fox adamantium evidence, four aligned metadata pairs, location status and regression test.",
+  "sources": [
+    {
+      "id": "et",
+      "url": "https://www.radiotimes.com/movies/eternals-ending-explained-marvel-spoilers/",
+      "title": "Radio Times · Celestials, Deviants and the ending",
+      "access": "Search result text/extract reviewed"
+    },
+    {
+      "id": "gr",
+      "url": "https://www.gamesradar.com/eternals-ending-explained-harry-styles-blade-voice/",
+      "title": "GamesRadar+ · Emergence and Uni-Mind",
+      "access": "Search result text/extract reviewed"
+    },
+    {
+      "id": "rt",
+      "url": "https://editorial.rottentomatoes.com/article/7-ways-captain-america-brave-new-world-changes-the-future-of-the-mcu/",
+      "title": "Rotten Tomatoes · Adamantium and the treaty",
+      "access": "Search result text/extract reviewed"
+    },
+    {
+      "id": "direct",
+      "url": "https://thedirect.com/article/captain-america-brave-new-world-spoilers-plot-summary",
+      "title": "The Direct · Released film recap",
+      "access": "Search result text/extract reviewed"
+    },
+    {
+      "id": "d23",
+      "url": "https://d23.com/captain-america-brave-new-world-cast-reveals-how-the-marvel-studios-film-showcases-sam-wilsons-true-superpower/",
+      "title": "D23 · Cast and director interview",
+      "access": "Opened article text"
+    },
+    {
+      "id": "fox",
+      "url": "https://reactormag.com/weapon-blech-x-men-origins-wolverine/",
+      "title": "Reactor · X-Men Origins: Wolverine film recap",
+      "access": "Search result text/extract reviewed"
+    },
+    {
+      "id": "academic",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882630/",
+      "title": "Genetics in the X-Men film franchise · scholarly film analysis",
+      "access": "Search result text/extract reviewed"
+    }
+  ],
+  "pages": [
+    "encyclopedia/celestials",
+    "encyclopedia/deviants",
+    "places/celestial-island",
+    "encyclopedia/adamantium",
+    "movies/captain-america-brave-new-world",
+    "encyclopedia/sam-wilson-captain-america",
+    "encyclopedia/eternals"
+  ],
+  "new_urls": 0,
+  "limits": "Selected claim review using published film analysis and official interview; not a fresh screening, exhaustive source or appearance review. Exact location and future crossovers unconfirmed. No claim that all short-profile candidates need expansion. Review only; no deployment authorized."
+}

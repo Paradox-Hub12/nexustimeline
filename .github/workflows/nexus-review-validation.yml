@@ -14,6 +14,7 @@ on:
       - 'review/phase-iii-02-viewing'
       - 'review/phase-iii-03-sony-archive'
       - 'review/phase-iii-04-eternals'
+      - 'review/phase-iii-05-cosmic-encyclopedia'
 
 permissions:
   contents: read
