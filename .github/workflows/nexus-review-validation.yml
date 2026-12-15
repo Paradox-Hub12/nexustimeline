@@ -34,6 +34,7 @@ on:
       - 'review/phase-iv-07-secret-wars'
       - 'review/phase-iv-08-maintenance'
       - 'review/phase-v-01-04-launch'
+      - 'review/phase-v-05-08-growth'
 
 permissions:
   contents: read
