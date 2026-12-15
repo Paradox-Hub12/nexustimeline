@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "batch": "IV-08A-D",
+  "date": "2026-12-15",
+  "mode": "report and review; no automatic editorial publication",
+  "source_register_globs": [
+    "audit/phase-iv-02-doomsday-evidence.json",
+    "audit/phase-iv-03*-profiles.json",
+    "audit/phase-iv-04*-encyclopedia.json",
+    "audit/phase-iv-07-secret-wars.json"
+  ],
+  "releases": [
+    {
+      "path": "movies/avengers-doomsday/",
+      "title": "Avengers: Doomsday",
+      "region": "US",
+      "date": "2026-12-18",
+      "last_reviewed": "2026-12-15",
+      "review_interval_days": 1,
+      "evidence": "official",
+      "source": "https://movies.disney.com/avengers-doomsday",
+      "calendar": "calendar/f78c8bbdb3d9a4ef.ics",
+      "register": "audit/phase-iv-02-doomsday-evidence.json",
+      "related_routes": [
+        "/avengers-doomsday-guide/",
+        "/road-to-doomsday/",
+        "/doomsday-character-guide/",
+        "/doomsday-post-credit-scenes/",
+        "/movies/avengers-secret-wars/"
+      ]
+    },
+    {
+      "path": "movies/avengers-secret-wars/",
+      "title": "Avengers: Secret Wars",
+      "region": "US",
+      "date": "2027-12-17",
+      "last_reviewed": "2026-12-15",
+      "review_interval_days": 7,
+      "evidence": "reported",
+      "source": "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231",
+      "calendar": "calendar/3344fad8da2b155d.ics",
+      "register": "audit/phase-iv-07-secret-wars.json",
+      "related_routes": [
+        "/movies/avengers-doomsday/",
+        "/release-calendar/",
+        "/avengers-doomsday-guide/"
+      ]
+    }
+  ],
+  "rules": [
+    "Release-day arrival queues a review; never converts schedule or plot to verified.",
+    "A source review date records evidence actually inspected, not script execution time.",
+    "Monitor official and named reporting sources through existing editorial workflow; source inventory is not a live link or fact check.",
+    "A conflict between catalog, movie metadata, release card and calendar feeds blocks cumulative validation for registered releases.",
+    "Assess regional schedules separately; never silently replace US dates with another country's date.",
+    "Keep pending claims and contradictory accounts visible to editors; retain previous evidence and prediction wording."
+  ],
+  "limitations": [
+    "Only the two crossover releases have strict date consistency registration initially.",
+    "No new network polling service; existing scheduled Nexus updates remain the research mechanism.",
+    "Inventory covers registered source batches rather than every legacy claim."
+  ]
+}
