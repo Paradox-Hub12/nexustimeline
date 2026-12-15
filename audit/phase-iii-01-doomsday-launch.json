@@ -1,0 +1,36 @@
+{
+  "batch": "Phase III-01",
+  "date": "2026-12-15",
+  "base_commit": "3b668e2ccd4361b58c4e4c6f02cf53eed0d037c9",
+  "scope": "Spoiler-safe launch preparation; stacked on P5D release candidate, not independently released",
+  "verified": [
+    {
+      "event_date": "2026-12-14",
+      "publication_date": "2026-12-15",
+      "source": "https://www.goodmorningamerica.com/culture/story/avengers-stars-attend-epic-doomsday-world-premiere-138917146",
+      "finding": "World premiere took place at Intuit Dome, Inglewood, California. Attendance is not cast or plot confirmation."
+    },
+    {
+      "source": "https://press.disneyplus.com/news/tiktok-on-disney-plus-launches",
+      "finding": "Disney+ premiere coverage and promotional creator content are not film streaming."
+    },
+    {
+      "source": "https://movies.disney.com/avengers-doomsday",
+      "finding": "US theatrical date remains Dec 18."
+    }
+  ],
+  "strategy": {
+    "existing_hub": "/avengers-doomsday-guide/",
+    "decision": "Expand existing canonical guide instead of creating competing duplicate release hub.",
+    "before_viewing": "regional dates, optional catch-up, cast evidence, spoiler-safe links",
+    "after_viewing": "separate verified plot and ending coverage, spoiler warnings, source-level claims and explicit uncertainty",
+    "editorial_rules": [
+      "Do not infer cast from premiere attendance",
+      "Do not repeat leaked footage or unverified plot",
+      "Use event dates separately from publication dates",
+      "Keep prior weekly edition historical; do not claim complete current week",
+      "No new countdown or URL changes"
+    ]
+  },
+  "checks": 36
+}
