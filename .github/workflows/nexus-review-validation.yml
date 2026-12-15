@@ -36,6 +36,7 @@ on:
       - 'review/phase-v-01-04-launch'
       - 'review/phase-v-05-08-growth'
       - 'review/phase-vi-01-04-depth'
+      - 'review/phase-vi-05-08-quality'
 
 permissions:
   contents: read
@@ -103,6 +104,7 @@ jobs:
           python3 scripts/test_knowledge_maintenance.py
           python3 scripts/audit_knowledge_maintenance.py
           python3 scripts/audit_launch_handoff.py
+          python3 scripts/audit_archive_quality.py
 
       - name: Verify private SEO analysis using synthetic fixtures
         run: |
