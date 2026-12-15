@@ -1,0 +1,74 @@
+{
+  "batch": "VI-01–04",
+  "date": "2026-12-15",
+  "base": "1392fba6e19ce3f794cb9d6ff6f27a3ebbdfd5ce",
+  "film_recaps": [
+    "/movies/x-men-apocalypse/",
+    "/movies/the-wolverine/"
+  ],
+  "character_context": [
+    "/characters/apocalypse/",
+    "/characters/wolverine/"
+  ],
+  "map_lab": "/multiverse-map/#map-evidence-lab",
+  "practice": {
+    "previous": 70,
+    "added": 6,
+    "total": 76,
+    "daily_rotation": 70,
+    "policy": "Append only; preserve previous indices and existing daily cycle."
+  },
+  "sources": [
+    {
+      "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+      "scope": "Studio premise and recruitment",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://reactormag.com/apocalypse-not-now-x-men-apocalypse/",
+      "scope": "Selected film recap",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
+      "scope": "Xavier's telepathy and finale context",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.thewrap.com/wolverine-review-hugh-jackmans-bad-news-mutant-returns-fighting-form-105391/",
+      "scope": "Yashida's offer and Japan context",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://reactormag.com/big-in-japan-the-wolverine/",
+      "scope": "Mariko and Yukio outcomes",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Wolverine_%28film%29",
+      "scope": "Selected plot context",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1430132/plotsummary/",
+      "scope": "Original-history viewing context",
+      "access": "indexed extract reviewed"
+    },
+    {
+      "url": "https://ew.com/thunderbolts-post-credits-scene-avengers-doomsday-explained-11725457",
+      "scope": "Earlier credits-clue reference",
+      "access": "reused existing site reference"
+    },
+    {
+      "url": "https://www.thewrap.com/doctor-strange-2-multiverse-of-madness-ending-explained/",
+      "scope": "Earlier incursion reference",
+      "access": "reused existing site reference"
+    }
+  ],
+  "remaining": [
+    "Dedicated Fox Jean Grey profile absent; do not map to MCU Jean Grey by name alone.",
+    "Expand the rest of the underdeveloped film archive using scoped evidence.",
+    "Character relationships added as editorial context; not a complete graph or cast audit."
+  ],
+  "scope": "Selected source extracts and established archive evidence, not direct viewing or full archive certification."
+}
