@@ -1,0 +1,229 @@
+{
+  "batch": "Phase III-06",
+  "date": "2026-12-15",
+  "base_commit": "1c6b5eb2354285bf22f309a947a49e29dee68225",
+  "baseline": {
+    "run": 49475849862,
+    "desktop": 650,
+    "mobile": 650,
+    "interactions": 35,
+    "short_profile_candidates": 378
+  },
+  "scope": "Existing story pages and dossiers, causal links and unresolved boundaries, no additional URLs",
+  "pages": [
+    {
+      "route": "/shows/loki-season-2/",
+      "heading": "From pruning timelines to protecting them",
+      "links": [
+        "/encyclopedia/time-variance-authority/",
+        "/movies/deadpool-and-wolverine/",
+        "/encyclopedia/incursions/"
+      ],
+      "sources": [
+        "loki",
+        "anchor"
+      ]
+    },
+    {
+      "route": "/movies/deadpool-and-wolverine/",
+      "heading": "From Logan's death to a threatened timeline",
+      "links": [
+        "/movies/logan/",
+        "/shows/loki-season-2/",
+        "/encyclopedia/anchor-beings/",
+        "/encyclopedia/time-ripper/"
+      ],
+      "sources": [
+        "anchor",
+        "dead"
+      ]
+    },
+    {
+      "route": "/movies/spider-man-no-way-home/",
+      "heading": "The spell that brought three Spider-Men together",
+      "links": [
+        "/movies/doctor-strange-in-the-multiverse-of-madness/",
+        "/encyclopedia/cross-universe-portals/",
+        "/encyclopedia/incursions/"
+      ],
+      "sources": [
+        "spider",
+        "strange"
+      ]
+    },
+    {
+      "route": "/movies/doctor-strange-in-the-multiverse-of-madness/",
+      "heading": "From crossing realities to risking their survival",
+      "links": [
+        "/movies/spider-man-no-way-home/",
+        "/encyclopedia/incursions/",
+        "/encyclopedia/dreamwalking/",
+        "/characters/clea/"
+      ],
+      "sources": [
+        "strange",
+        "clea"
+      ]
+    },
+    {
+      "route": "/movies/the-marvels/",
+      "heading": "Monica's crossing and the mutant-world clue",
+      "links": [
+        "/characters/monica-rambeau/",
+        "/characters/beast/",
+        "/movies/doctor-strange-in-the-multiverse-of-madness/",
+        "/road-to-doomsday/"
+      ],
+      "sources": [
+        "monica",
+        "strange"
+      ]
+    },
+    {
+      "route": "/movies/thunderbolts/",
+      "heading": "Two Avengers legacies and a ship from another reality",
+      "links": [
+        "/encyclopedia/new-avengers/",
+        "/movies/the-fantastic-four-first-steps/",
+        "/encyclopedia/excelsior/",
+        "/road-to-doomsday/"
+      ],
+      "sources": [
+        "ship",
+        "director"
+      ]
+    },
+    {
+      "route": "/movies/the-fantastic-four-first-steps/",
+      "heading": "From Earth-828 to the crossover clues",
+      "links": [
+        "/movies/thunderbolts/",
+        "/encyclopedia/franklin-richards/",
+        "/encyclopedia/excelsior/",
+        "/doctor-doom-explained/"
+      ],
+      "sources": [
+        "doom",
+        "director"
+      ]
+    },
+    {
+      "route": "/encyclopedia/incursions/",
+      "heading": "Three different kinds of multiverse danger",
+      "links": [
+        "/movies/doctor-strange-in-the-multiverse-of-madness/",
+        "/movies/spider-man-no-way-home/",
+        "/shows/loki-season-2/",
+        "/encyclopedia/anchor-beings/"
+      ],
+      "sources": [
+        "strange",
+        "anchor",
+        "loki",
+        "spider"
+      ]
+    },
+    {
+      "route": "/encyclopedia/anchor-beings/",
+      "heading": "Why Wade's world survives the immediate crisis",
+      "links": [
+        "/movies/logan/",
+        "/movies/deadpool-and-wolverine/",
+        "/encyclopedia/incursions/",
+        "/encyclopedia/time-variance-authority/"
+      ],
+      "sources": [
+        "anchor",
+        "dead"
+      ]
+    },
+    {
+      "route": "/encyclopedia/time-variance-authority/",
+      "heading": "What changed between Loki and Deadpool & Wolverine",
+      "links": [
+        "/shows/loki-season-2/",
+        "/movies/deadpool-and-wolverine/",
+        "/encyclopedia/anchor-beings/",
+        "/places/tva/"
+      ],
+      "sources": [
+        "loki",
+        "anchor"
+      ]
+    },
+    {
+      "route": "/road-to-doomsday/",
+      "heading": "Follow the evidence, not just the release order",
+      "links": [
+        "/shows/loki-season-2/",
+        "/movies/deadpool-and-wolverine/",
+        "/movies/the-marvels/",
+        "/movies/doctor-strange-in-the-multiverse-of-madness/",
+        "/movies/thunderbolts/",
+        "/movies/the-fantastic-four-first-steps/"
+      ],
+      "sources": [
+        "loki",
+        "anchor",
+        "monica",
+        "strange",
+        "ship",
+        "doom"
+      ]
+    }
+  ],
+  "sources": {
+    "loki": {
+      "title": "TVLine · Loki finale recap",
+      "url": "https://www.tvline.com/recaps/loki-season-2-finale-episode-6-glorious-purpose-world-tree-1235077584/",
+      "access": "Search result text/extract reviewed"
+    },
+    "dead": {
+      "title": "GamesRadar+ · Deadpool & Wolverine ending",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/deadpool-and-wolverine-ending-explained/",
+      "access": "Search result text/extract reviewed"
+    },
+    "anchor": {
+      "title": "TheWrap · Anchor beings and the TVA",
+      "url": "https://www.thewrap.com/deadpool-and-wolverine-ending-explained/",
+      "access": "Search result text/extract reviewed"
+    },
+    "strange": {
+      "title": "TheWrap · Multiverse of Madness ending",
+      "url": "https://www.thewrap.com/doctor-strange-2-multiverse-of-madness-ending-explained/",
+      "access": "Search result text/extract reviewed"
+    },
+    "clea": {
+      "title": "SYFY · Clea and the incursion",
+      "url": "https://www.syfy.com/syfy-wire/doctor-strange-multiverse-madness-ending-explained-clea-post-credits",
+      "access": "Search result text/extract reviewed"
+    },
+    "spider": {
+      "title": "GameSpot · No Way Home ending",
+      "url": "https://www.gamespot.com/articles/spider-man-no-way-home-ending-and-post-credits-scenes-explained/1100-6499117/",
+      "access": "Search result text/extract reviewed"
+    },
+    "monica": {
+      "title": "Entertainment Weekly · The Marvels ending",
+      "url": "https://ew.com/movies/marvels-ending-post-credits-scene-explained/",
+      "access": "Search result text/extract reviewed"
+    },
+    "ship": {
+      "title": "TIME · Thunderbolts* credits",
+      "url": "https://time.com/7281383/thunderbolts-end-credits-scenes/",
+      "access": "Search result text/extract reviewed"
+    },
+    "director": {
+      "title": "CinemaBlend · First Steps director interview",
+      "url": "https://www.cinemablend.com/interviews/why-thunderbolts-end-credits-scene-doesnt-line-up-end-fantastic-four-first-steps",
+      "access": "Search result text/extract reviewed"
+    },
+    "doom": {
+      "title": "TheWrap · First Steps credits",
+      "url": "https://www.thewrap.com/fantastic-four-post-credits-scene-explained/",
+      "access": "Search result text/extract reviewed"
+    }
+  },
+  "new_urls": 0,
+  "limits": "Selected released-story evidence review, not a fresh screening or complete audit of all story connections. Future crossover developments not asserted. No production deployment."
+}

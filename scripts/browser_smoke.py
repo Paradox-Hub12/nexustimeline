@@ -535,6 +535,15 @@ with sync_playwright() as pw:
         go('/places/celestial-island/')
         assert 'No permanent population established' in page.locator('.facts-grid').text_content()
     test('Phase III-05 connected Celestial history and adamantium continuity',phase_iii_05_cosmic_chain)
+    def phase_iii_06_story_connections():
+        for route,link,source_count in [["/shows/loki-season-2/","/encyclopedia/time-variance-authority/",2],["/movies/deadpool-and-wolverine/","/movies/logan/",2],["/movies/spider-man-no-way-home/","/movies/doctor-strange-in-the-multiverse-of-madness/",2],["/movies/doctor-strange-in-the-multiverse-of-madness/","/movies/spider-man-no-way-home/",2],["/movies/the-marvels/","/characters/monica-rambeau/",2],["/movies/thunderbolts/","/encyclopedia/new-avengers/",2],["/movies/the-fantastic-four-first-steps/","/movies/thunderbolts/",2],["/encyclopedia/incursions/","/movies/doctor-strange-in-the-multiverse-of-madness/",4],["/encyclopedia/anchor-beings/","/movies/logan/",2],["/encyclopedia/time-variance-authority/","/shows/loki-season-2/",2],["/road-to-doomsday/","/shows/loki-season-2/",6]]:
+            go(route)
+            section=page.locator('#story-evidence-chain')
+            assert section.count()==1 and section.is_visible(),route
+            assert section.locator('a[href="'+link+'"]').count()==1,route
+            assert section.locator('a[target="_blank"]').count()==source_count,route
+            assert 'What remains unresolved:' in section.text_content(),route
+    test('Phase III-06 released story evidence chains and continuity boundaries',phase_iii_06_story_connections)
     mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block')
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) or r.request.url.startswith('data:') else r.abort())
     m=mobile.new_page(); mobile_current=['']
