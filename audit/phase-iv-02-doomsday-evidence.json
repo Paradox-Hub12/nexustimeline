@@ -3,7 +3,7 @@
   "batch": "IV-02A",
   "as_of": "2026-12-16",
   "film": "movies/avengers-doomsday/",
-  "scope": "Limited opening-story integration based on two independently published film reviews; ending and outcomes remain pending.",
+  "scope": "Corroborated opening-story details and proposed response only; full plot, individual outcomes, exact world identifiers, ending and credits remain pending.",
   "sources": [
     {
       "id": "disney-us",
@@ -32,6 +32,34 @@
       "kind": "named film review",
       "access": "article body reviewed",
       "supports": "Reed Richards seeks Victor von Doom's help in addressing the inter-universe collision crisis."
+    },
+    {
+      "id": "variety-review",
+      "url": "https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Three threatened worlds; proposed use of cannons to separate them."
+    },
+    {
+      "id": "timeout-review",
+      "url": "https://www.timeout.com/movies/avengers-doomsday-review-2026",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Three worlds threatened; proposed weapons intended to push them apart."
+    },
+    {
+      "id": "gizmodo-review",
+      "url": "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Early collision crisis and recruitment of heroes across realities."
+    },
+    {
+      "id": "ap-review",
+      "url": "https://apnews.com/article/avengers-doomsday-movie-review-81a8d982b517b92830a3c91a066eb752",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Three Earths threatened by an incursion."
     }
   ],
   "targets": [
@@ -94,8 +122,44 @@
         "/encyclopedia/time-variance-authority/",
         "/multiverse-map/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "The early story presents three Earths threatened by an impending collision.",
+          "screen_context": "Early incursion crisis, not final outcome.",
+          "continuity": "Avengers: Doomsday theatrical film; exact Earth identifiers not assigned.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.timeout.com/movies/avengers-doomsday-review-2026",
+            "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713",
+            "https://apnews.com/article/avengers-doomsday-movie-review-81a8d982b517b92830a3c91a066eb752"
+          ],
+          "source_access": "Independent review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Reed and Victor present a proposed intervention using weapons intended to push the threatened worlds apart.",
+          "screen_context": "Proposed response only; success and precise mechanism not established by this claim.",
+          "continuity": "Avengers: Doomsday theatrical film; exact Earth identifiers not assigned.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/",
+            "https://www.timeout.com/movies/avengers-doomsday-review-2026"
+          ],
+          "source_access": "Independent review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "artifacts-locations",
