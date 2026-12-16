@@ -692,6 +692,15 @@ with sync_playwright() as pw:
         go('/fan-theories/')
         assert page.locator('a[href="/editorial-standards/#screen-evidence-policy"]').count()==1
     test('Phase IV-02 spoiler-safe evidence navigation',phase_iv_02_evidence_readiness)
+    def phase_viii_02_story():
+        go('/movies/avengers-doomsday/')
+        section=page.locator('#reported-opening-story')
+        assert section.count()==1 and section.get_attribute('open') is None
+        section.locator('summary').click()
+        assert section.get_attribute('open') is not None
+        assert section.locator('a[target="_blank"]').count()==2
+        assert 'not direct viewing' in section.inner_text()
+    test('VIII-02 opt-in opening story evidence',phase_viii_02_story)
     def phase_iv_03_mutant_profiles():
         for route,links,sources in [["/characters/beast/",4,3],["/characters/cyclops/",3,3],["/characters/storm/",3,2],["/characters/nightcrawler/",3,2],["/characters/mystique/",4,2],["/characters/rogue/",5,3],["/characters/iceman/",4,3],["/characters/kitty-pryde/",3,2],["/characters/colossus/",4,3],["/characters/gambit/",3,2],["/characters/x-23/",4,2],["/characters/cassandra-nova/",4,2]]:
             go(route)
