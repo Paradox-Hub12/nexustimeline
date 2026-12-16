@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "batch": "VIII-07–08",
+  "baseline": "c5aaf7b69e0f80d2ba639806ddc15fb33649db72",
+  "metadata": [
+    {
+      "route": "/doomsday-post-credit-scenes/",
+      "title": "Doomsday Post-Credits Scenes & Screening Formats | Nexus Timeline",
+      "description": "Spoiler-free Avengers: Doomsday credits advice, reported Infinity Vision exclusivity, and six earlier Marvel story clues."
+    },
+    {
+      "route": "/avengers-doomsday-guide/",
+      "title": "Avengers: Doomsday Guide — Cast, Watch Order & Story | Nexus Timeline",
+      "description": "Prepare for Avengers: Doomsday with optional watch routes, cast, release dates and spoiler-safe links to verified story evidence."
+    },
+    {
+      "route": "/movies/avengers-doomsday/",
+      "title": "Avengers: Doomsday (2026) — Story, Cast & Credits | Nexus Timeline",
+      "description": "Avengers: Doomsday release dates, announced cast, optional sourced story details, screening-format credits guidance and Secret Wars connections."
+    }
+  ],
+  "release_links": [
+    "/movies/avengers-doomsday/#reported-opening-story",
+    "/doomsday-post-credit-scenes/#doomsday-credits-availability",
+    "/movies/avengers-secret-wars/#after-doomsday"
+  ],
+  "references": [
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  ],
+  "measurement": {
+    "status": "No new authenticated Search Console data used; no traffic or ranking impact claimed.",
+    "priority_pages": [
+      "/avengers-doomsday-guide/",
+      "/movies/avengers-doomsday/",
+      "/doomsday-post-credit-scenes/",
+      "/movies/avengers-secret-wars/"
+    ],
+    "windows": "Compare complete days across regional launch windows, then equal 28-day periods with same search type and filters; distinguish changing release demand from site improvements.",
+    "checks": [
+      "Page and query impressions, clicks and CTR",
+      "Device and country splits",
+      "URL Inspection, page indexing and field Core Web Vitals where available"
+    ],
+    "privacy": "Keep raw Search Console data local; use existing analyze_search_console.py."
+  },
+  "scope": "Technical and editorial consistency checks only; not source truth certification, Google indexing or traffic measurement."
+}
