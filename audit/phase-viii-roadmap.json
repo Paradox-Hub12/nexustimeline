@@ -1,22 +1,30 @@
 {
-  "version": 1,
+  "version": 2,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
   "batches": [
     {
       "id": "VIII-01",
-      "status": "candidate",
+      "status": "deployed",
       "evidence": [
         "https://movies.disney.com/avengers-doomsday",
         "https://video.disney.com/marvel"
       ],
-      "next": "Full review CI and safe promotion; verify live deployment"
+      "next": "Complete",
+      "commit": "8008b92d264c3470c362481f363726917e10f84a",
+      "validation_run": 49677151251,
+      "production_run": 49687543580
     },
     {
       "id": "VIII-02",
-      "status": "blocked",
-      "pending": "Reliable specific finished-film evidence"
+      "status": "partial_candidate",
+      "pending": "Full plot, ending and exact outcomes still need specific corroboration.",
+      "evidence": [
+        "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth"
+      ],
+      "next": "Validate limited spoiler-gated opening-story addition; continue VIII-02 when evidence supports further plot."
     },
     {
       "id": "VIII-03",
