@@ -43,6 +43,7 @@ on:
       - 'review/phase-viii-02-story'
       - 'review/phase-viii-02-crisis'
       - 'review/phase-viii-03-04-connections'
+      - 'review/phase-viii-05-06-credits-explorer'
 
 permissions:
   contents: read
