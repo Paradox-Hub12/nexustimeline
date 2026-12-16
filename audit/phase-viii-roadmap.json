@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -18,7 +18,7 @@
     },
     {
       "id": "VIII-02",
-      "status": "partial_promoted",
+      "status": "partially_deployed",
       "pending": "Full plot, ending, exact world identities, individual outcomes and credits require specific corroboration.",
       "evidence": [
         "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
@@ -38,7 +38,7 @@
         "commit": "42284242c64661469a46fb03ea9ae1731e648cdd",
         "validation_run": 49724201333,
         "production_run": 49727242469,
-        "production_status": "in_progress",
+        "production_status": "success",
         "scope": "Three corroborated opening-story claims."
       },
       "candidate_branch": "review/phase-viii-02-crisis",
@@ -47,41 +47,62 @@
     {
       "id": "VIII-03",
       "scope": "Character outcomes",
-      "status": "partial_candidate",
+      "status": "partially_deployed",
       "candidate_branch": "review/phase-viii-03-04-connections",
       "new_claims": 2,
-      "next": "Validate and promote the candidate; revisit unresolved claims when independently corroborated.",
+      "next": "Revisit unresolved claims when independently corroborated.",
       "pending": "Specific variants, complete cast and final character outcomes.",
       "evidence": [
         "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
         "https://geekculture.co/avengers-doomsday-review/",
         "https://au.rollingstone.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-104457/"
-      ]
+      ],
+      "deployed_checkpoint": {
+        "commit": "531e66a0579307329ed06d419e1e6d6ac3e297e1",
+        "validation_run": 49727385519,
+        "production_run": 49729643998
+      }
     },
     {
       "id": "VIII-04",
       "scope": "Multiverse consequences",
-      "status": "partial_candidate",
+      "status": "partially_deployed",
       "candidate_branch": "review/phase-viii-03-04-connections",
       "new_claims": 2,
-      "next": "Validate and promote the candidate; revisit unresolved claims when independently corroborated.",
+      "next": "Revisit unresolved claims when independently corroborated.",
       "pending": "Exact on-screen universe identifiers, actual crossing routes, mechanism and final consequences.",
       "evidence": [
         "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
         "https://geekculture.co/avengers-doomsday-review/",
         "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026",
         "https://thedirect.com/reviews-ratings/avengers-doomsday-review-marvels-latest-has-solid-fan-pleasing-moments-but-problems-remain"
-      ]
+      ],
+      "deployed_checkpoint": {
+        "commit": "531e66a0579307329ed06d419e1e6d6ac3e297e1",
+        "validation_run": 49727385519,
+        "production_run": 49729643998
+      }
     },
     {
       "id": "VIII-05",
       "scope": "Credits and Secret Wars",
-      "status": "pending"
+      "status": "partial_candidate",
+      "candidate_branch": "review/phase-viii-05-06-credits-explorer",
+      "pending": "Edition-specific scene content, exact count and explicit sequel events; original IGN report inaccessible.",
+      "evidence": [
+        "https://www.omelete.co/movies/avengers-doctor-doom-has-how-many-post-credits-scenes-and-how-many-are-exclusive-to-infinity-vision",
+        "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
+        "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
+        "https://explosionnetwork.com/does-avengers-doomsday-have-any-after-credits-scenes/"
+      ],
+      "next": "Validate the reported availability guide and return to scene content when corroborated."
     },
     {
       "id": "VIII-06",
-      "scope": "Interactive story explorer",
-      "status": "pending"
+      "scope": "Four-topic progressive-enhancement story filter inside closed film disclosure; original text remains readable without JavaScript.",
+      "status": "candidate",
+      "candidate_branch": "review/phase-viii-05-06-credits-explorer",
+      "next": "Validate filters and spoiler boundary; extend only when evidence supports additional topics."
     },
     {
       "id": "VIII-07",
