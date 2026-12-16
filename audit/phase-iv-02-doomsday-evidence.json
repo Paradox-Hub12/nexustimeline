@@ -3,7 +3,7 @@
   "batch": "IV-02A",
   "as_of": "2026-12-16",
   "film": "movies/avengers-doomsday/",
-  "scope": "Selected opening events, team encounters, threatened realities and attributed theatrical-edition credits reports; ending, exact labels, scene content and character fates remain pending.",
+  "scope": "Selected corroborated opening events, character encounters, family context, threatened realities and attributed theatrical credits reports; exact variants, endings and credits content remain pending.",
   "sources": [
     {
       "id": "disney-us",
@@ -123,6 +123,13 @@
       "kind": "named spoiler-free report",
       "access": "Article text reviewed",
       "supports": "Reports one after-credits scene exclusive to Infinity Vision and a hint about the sequel, without identifying scene content."
+    },
+    {
+      "id": "fnnews-review",
+      "url": "https://en.fnnews.com/news/202612160749011710",
+      "kind": "named film review",
+      "access": "English translated review body read in retrieved article; December 16, 2026",
+      "supports": "Opening encounter between Wolverine, Deadpool and Tobey Maguire's Spider-Man during a collision; Steve's post-Endgame family with Peggy and Loki's return."
     }
   ],
   "targets": [
@@ -193,6 +200,41 @@
             "https://geekculture.co/avengers-doomsday-review/"
           ],
           "source_access": "Published review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "The film's opening includes an encounter between Wolverine, Deadpool and Spider-Man portrayed by Tobey Maguire during an incursion.",
+          "screen_context": "Opening crossover; no winner, exact Earth identities or fate established.",
+          "continuity": "Avengers: Doomsday theatrical film; exact variant history and final outcomes not established.",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/",
+            "https://en.fnnews.com/news/202612160749011710"
+          ],
+          "source_access": "Financial News translated article body and independent review extracts retrieved 16 December 2026; direct article opens were unavailable during reconciliation. No direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Steve Rogers's story revisits his post-Endgame family life with Peggy Carter; Loki becomes involved.",
+          "screen_context": "Earlier family context resumed; precise time travel mechanism and resulting chronology unresolved.",
+          "continuity": "Avengers: Doomsday theatrical film; exact variant history and final outcomes not established.",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/",
+            "https://en.fnnews.com/news/202612160749011710",
+            "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133"
+          ],
+          "source_access": "Financial News translated article body and independent review extracts retrieved 16 December 2026; direct article opens were unavailable during reconciliation. No direct viewing.",
           "verification_status": "verified_screen_event",
           "verification_method": "independent_specific_accounts",
           "review_date": "2026-12-16",
