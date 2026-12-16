@@ -4,7 +4,7 @@
 const script=document.currentScript,base=new URL('../',script.src),preview=script.dataset.mode==='preview';
 const link=p=>new URL(p+(preview?'index.html':''),base).href;
 const rows=window.NEXUS_CATALOG||[], byPath=new Map(rows.map(x=>[x.path,x]));
-const today=new Date().toISOString().slice(0,10), released=x=>x.date.length===10?x.date<=today:parseInt(x.date,10)<new Date().getFullYear();
+const today=new Date().toISOString().slice(0,10), released=x=>{const d=x.first_release||x.date;return d.length===10?d<=today:parseInt(d,10)<new Date().getFullYear()};
 const mcu=rows.filter(x=>x.group==='MCU'&&released(x)), key='nexus-v3-watch-v1';
 const seasons=window.NEXUS_EPISODES||{};
 let state={watched:[],saved:[],marked:{},episodes:{}}, persistent=true;
