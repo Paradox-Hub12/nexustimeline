@@ -65,7 +65,7 @@ def migrate(s):
     s=s.replace('n11-spoiler-inner','archive-story-content')
     s=re.sub(r'\sdata-recap="[^"]*"','',s)
     return s,count
-EXPLAINED={'explained','infinity-stones','marvel-events','sacred-timeline-explained','road-to-doomsday','doctor-doom-explained','doomsday-character-guide','doomsday-post-credit-scenes','marvel-post-credit-scenes','multiverse-saga-post-credit-scenes','avengers-doomsday-guide','multiverse-earth-numbers'}
+EXPLAINED={'explained','comics','infinity-stones','marvel-events','sacred-timeline-explained','road-to-doomsday','doctor-doom-explained','doomsday-character-guide','doomsday-post-credit-scenes','marvel-post-credit-scenes','multiverse-saga-post-credit-scenes','avengers-doomsday-guide','multiverse-earth-numbers'}
 def section(rel):
     key=rel.split('/')[0]
     if rel=='index.html':return '/'
