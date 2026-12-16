@@ -40,6 +40,7 @@ on:
       - 'review/phase-vii-01-04-archive'
       - 'review/phase-vii-05-08-integration'
       - 'review/phase-viii-01-readiness'
+      - 'review/phase-viii-02-story'
 
 permissions:
   contents: read
