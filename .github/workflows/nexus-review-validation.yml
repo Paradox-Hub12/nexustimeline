@@ -45,6 +45,8 @@ on:
       - 'review/phase-viii-03-04-connections'
       - 'review/phase-viii-05-06-credits-explorer'
       - 'review/phase-viii-07-08-growth-quality'
+      - 'review/editorial-2026-12-16-opening'
+      - 'review/reconcile-2026-12-16'
 
 permissions:
   contents: read
