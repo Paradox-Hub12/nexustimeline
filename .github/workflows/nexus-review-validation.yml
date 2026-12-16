@@ -41,6 +41,7 @@ on:
       - 'review/phase-vii-05-08-integration'
       - 'review/phase-viii-01-readiness'
       - 'review/phase-viii-02-story'
+      - 'review/phase-viii-02-crisis'
 
 permissions:
   contents: read
