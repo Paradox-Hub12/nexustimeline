@@ -3,7 +3,7 @@
   "batch": "IV-02A",
   "as_of": "2026-12-16",
   "film": "movies/avengers-doomsday/",
-  "scope": "Selected corroborated opening events, team encounters and threatened realities; exact screen labels, character outcomes, ending and credits remain pending.",
+  "scope": "Selected opening events, team encounters, threatened realities and attributed theatrical-edition credits reports; ending, exact labels, scene content and character fates remain pending.",
   "sources": [
     {
       "id": "disney-us",
@@ -95,6 +95,34 @@
       "supports": "Review identifies Earth-616, Earth-828 and Earth-10005 as the threatened worlds.",
       "access": "Indexed review passage reviewed",
       "kind": "named film review"
+    },
+    {
+      "id": "omelete-credits",
+      "url": "https://www.omelete.co/movies/avengers-doctor-doom-has-how-many-post-credits-scenes-and-how-many-are-exclusive-to-infinity-vision",
+      "kind": "named publication reporting Disney confirmation",
+      "access": "Article body reviewed",
+      "supports": "Disney confirmed an exclusive end-of-credits moment for Infinity Vision; Omelete describes another moment before cast credits."
+    },
+    {
+      "id": "kotaku-credits",
+      "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
+      "kind": "secondary report citing Disney statement to IGN",
+      "access": "Article body reviewed; IGN direct access blocked",
+      "supports": "Reports Infinity Vision exclusivity of the post-credits scene."
+    },
+    {
+      "id": "slashfilm-credits",
+      "url": "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
+      "kind": "named spoiler-free report",
+      "access": "Article body reviewed",
+      "supports": "Describes a mid-credits moment and another at the end; does not resolve edition differences."
+    },
+    {
+      "id": "explosion-credits",
+      "url": "https://explosionnetwork.com/does-avengers-doomsday-have-any-after-credits-scenes/",
+      "kind": "named spoiler-free report",
+      "access": "Article text reviewed",
+      "supports": "Reports one after-credits scene exclusive to Infinity Vision and a hint about the sequel, without identifying scene content."
     }
   ],
   "targets": [
@@ -296,8 +324,45 @@
         "/doomsday-post-credit-scenes/",
         "/multiverse-saga-post-credit-scenes/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "reported_screen_detail",
+      "claims": [
+        {
+          "claim": "Disney reportedly confirmed that the additional scene after the full credits is exclusive to Infinity Vision screenings.",
+          "screen_context": "Theatrical presentation and availability; not a scene-content description.",
+          "continuity": "Avengers: Doomsday theatrical editions; local exhibitor availability may differ.",
+          "spoiler_level": "none",
+          "source_urls": [
+            "https://www.omelete.co/movies/avengers-doctor-doom-has-how-many-post-credits-scenes-and-how-many-are-exclusive-to-infinity-vision",
+            "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
+            "https://explosionnetwork.com/does-avengers-doomsday-have-any-after-credits-scenes/"
+          ],
+          "source_access": "Omelete, Kotaku and Explosion Network article text reviewed December 16; original IGN article inaccessible. Disney statement attributed through publications.",
+          "verification_status": "reported_screen_detail",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/",
+            "/doomsday-post-credit-scenes/",
+            "/multiverse-saga-post-credit-scenes/"
+          ]
+        },
+        {
+          "claim": "Published descriptions differ on whether an earlier credits-adjacent moment occurs before or during credits; total scene inventory and content remain unresolved.",
+          "screen_context": "Conflicting classification in spoiler-free coverage.",
+          "continuity": "Theatrical editions; no universal count asserted.",
+          "spoiler_level": "none",
+          "source_urls": [
+            "https://www.omelete.co/movies/avengers-doctor-doom-has-how-many-post-credits-scenes-and-how-many-are-exclusive-to-infinity-vision",
+            "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
+            "https://explosionnetwork.com/does-avengers-doomsday-have-any-after-credits-scenes/"
+          ],
+          "source_access": "Article texts reviewed December 16; no direct viewing.",
+          "verification_status": "reported_screen_detail",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/doomsday-post-credit-scenes/"
+          ]
+        }
+      ]
     },
     {
       "id": "secret-wars",
