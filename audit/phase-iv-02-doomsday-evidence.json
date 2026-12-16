@@ -3,7 +3,7 @@
   "batch": "IV-02A",
   "as_of": "2026-12-16",
   "film": "movies/avengers-doomsday/",
-  "scope": "Corroborated opening-story details and proposed response only; full plot, individual outcomes, exact world identifiers, ending and credits remain pending.",
+  "scope": "Selected corroborated opening events, team encounters and threatened realities; exact screen labels, character outcomes, ending and credits remain pending.",
   "sources": [
     {
       "id": "disney-us",
@@ -60,6 +60,41 @@
       "kind": "named film review",
       "access": "article body reviewed",
       "supports": "Three Earths threatened by an incursion."
+    },
+    {
+      "id": "abs-cbn-review",
+      "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+      "supports": "Review identifies the three team worlds and describes Gambit/Shang-Chi and Sam Wilson/Cyclops encounters.",
+      "access": "Article body reviewed",
+      "kind": "named film review"
+    },
+    {
+      "id": "geek-culture-review",
+      "url": "https://geekculture.co/avengers-doomsday-review/",
+      "supports": "Review identifies fights involving Gambit and Shang-Chi, Sam Wilson and Cyclops; three team worlds.",
+      "access": "Article body reviewed",
+      "kind": "named film review"
+    },
+    {
+      "id": "rolling-stone-review",
+      "url": "https://au.rollingstone.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-104457/",
+      "supports": "Review describes Gambit fighting Shang-Chi.",
+      "access": "Indexed review passage reviewed",
+      "kind": "named film review"
+    },
+    {
+      "id": "ebert-review",
+      "url": "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026",
+      "supports": "Review describes the first-act team-universe labels and incursion crisis.",
+      "access": "Indexed review passage reviewed",
+      "kind": "named film review"
+    },
+    {
+      "id": "direct-review",
+      "url": "https://thedirect.com/reviews-ratings/avengers-doomsday-review-marvels-latest-has-solid-fan-pleasing-moments-but-problems-remain",
+      "supports": "Review identifies Earth-616, Earth-828 and Earth-10005 as the threatened worlds.",
+      "access": "Indexed review passage reviewed",
+      "kind": "named film review"
     }
   ],
   "targets": [
@@ -100,8 +135,44 @@
         "/doomsday-character-guide/",
         "/characters/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "Gambit and Shang-Chi fight during a cross-team encounter.",
+          "screen_context": "Cross-team confrontation; no winner or later fate established.",
+          "continuity": "Avengers: Doomsday theatrical film; no variant biography or final outcome inferred.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+            "https://geekculture.co/avengers-doomsday-review/",
+            "https://au.rollingstone.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-104457/"
+          ],
+          "source_access": "Published review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Sam Wilson and Cyclops fight during a cross-team encounter.",
+          "screen_context": "Cross-team confrontation; no winner or later fate established.",
+          "continuity": "Avengers: Doomsday theatrical film; no variant biography or final outcome inferred.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+            "https://geekculture.co/avengers-doomsday-review/"
+          ],
+          "source_access": "Published review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "world-crossings",
@@ -111,8 +182,43 @@
         "/road-to-doomsday/",
         "/multiverse-earth-numbers/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "The opening crisis involves the worlds of the Avengers, X-Men and Fantastic Four.",
+          "screen_context": "Three team realities; no route, final fate or precise crossing mechanism established.",
+          "continuity": "Avengers: Doomsday theatrical film; no variant biography or final outcome inferred.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+            "https://geekculture.co/avengers-doomsday-review/",
+            "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026"
+          ],
+          "source_access": "Published review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Reviewers identify those worlds as Earth-616, Earth-10005 and Earth-828 respectively.",
+          "screen_context": "Attributed review identification, not confirmation that the exact numbers appear on screen.",
+          "continuity": "Avengers: Doomsday theatrical film; no variant biography or final outcome inferred.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+            "https://thedirect.com/reviews-ratings/avengers-doomsday-review-marvels-latest-has-solid-fan-pleasing-moments-but-problems-remain"
+          ],
+          "source_access": "Published review passages inspected 16 December 2026; no direct viewing.",
+          "verification_status": "reported_screen_detail",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "incursion-mechanics",
