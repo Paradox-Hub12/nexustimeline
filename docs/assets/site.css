@@ -536,3 +536,10 @@ section.block{padding-top:76px;gap:24px}.page{padding-top:52px}.page-head{gap:12
 
 /* M39 archive search: shared dialog and full page */
 .n39-facet{padding:8px 18px}.n39-facet select{width:100%;min-height:44px;padding:8px;border:1px solid #807a90;border-radius:6px;background:#fffdf4;color:#171721;font:inherit}.n39-more{padding:12px 18px}.n39-more a{display:inline-block;min-height:44px;padding:10px 0}.archive-search .search-head input{min-height:44px}.archive-search .search-head button{min-height:44px}.archive-search .search-result,.n39-page .search-result{min-width:0;overflow-wrap:anywhere}.n39-page .search-head{position:static;background:#fffdf4;color:#171721;border:2px solid #25243a;border-radius:12px}.n39-page .search-head input{color:#171721}.n39-page .search-results{border:1px solid #25243a;border-radius:12px;background:#fffdf4;color:#171721}.n39-page .search-result{color:#171721}.n39-page .search-result small,.n39-page .search-status{color:#42495a}.n39-page .result-kind{color:#44366e}.n39-page .search-result:hover,.n39-page .search-result:focus-visible{background:#eae9ff}.archive-search :focus-visible,.n39-page :focus-visible{outline:3px solid #bc5800;outline-offset:2px}.n39-page [hidden],.archive-search [hidden]{display:none!important}@media(max-width:480px){.search-result{grid-template-columns:minmax(0,1fr);gap:5px}.search-result .result-kind{text-align:left}.archive-search{max-height:85dvh}.search-head{padding:10px}.n39-facet{padding:8px 10px}}
+/* JustForge credit placement (Made by Paradox): position only */
+footer.foot{grid-template-columns:minmax(0,1fr) auto;column-gap:32px}
+footer.foot>*{grid-column:1}
+footer.foot>.foot-top{grid-column:1/-1}
+footer.foot>.fmark{grid-column:2;grid-row:2/span 3;justify-self:end;align-self:start;margin-top:4px}
+@media (max-width:899px){footer.foot{grid-template-columns:minmax(0,1fr)}footer.foot>.fmark{grid-column:1;grid-row:auto;justify-self:end;margin-top:10px}}
+@media (max-width:640px){footer.foot>.fmark{justify-self:start}}
