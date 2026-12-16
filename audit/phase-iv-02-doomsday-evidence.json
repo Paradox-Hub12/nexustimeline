@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "batch": "IV-02A",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "film": "movies/avengers-doomsday/",
-  "scope": "Pre-release integration readiness only; no new-film plot facts approved.",
+  "scope": "Limited opening-story integration based on two independently published film reviews; ending and outcomes remain pending.",
   "sources": [
     {
       "id": "disney-us",
@@ -18,6 +18,20 @@
       "kind": "named report",
       "access": "indexed article extract reviewed",
       "supports": "December 14 world premiere coverage"
+    },
+    {
+      "id": "guardian-review",
+      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Reed Richards seeks Victor von Doom's help in addressing the inter-universe collision crisis."
+    },
+    {
+      "id": "avclub-review",
+      "url": "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth",
+      "kind": "named film review",
+      "access": "article body reviewed",
+      "supports": "Reed Richards seeks Victor von Doom's help in addressing the inter-universe collision crisis."
     }
   ],
   "targets": [
@@ -29,8 +43,26 @@
         "/movies/avengers-doomsday/",
         "/doomsday-character-guide/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "Reed Richards seeks Victor von Doom's help in addressing the inter-universe collision crisis.",
+          "screen_context": "Early crisis response, before resolution; both reviewers describe Reed recruiting Victor.",
+          "continuity": "Avengers: Doomsday theatrical film; no exact Earth number inferred.",
+          "spoiler_level": "minor",
+          "source_urls": [
+            "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+            "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth"
+          ],
+          "source_access": "Both article bodies reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-16",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "character-fates",
