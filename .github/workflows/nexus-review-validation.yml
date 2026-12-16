@@ -42,6 +42,7 @@ on:
       - 'review/phase-viii-01-readiness'
       - 'review/phase-viii-02-story'
       - 'review/phase-viii-02-crisis'
+      - 'review/phase-viii-03-04-connections'
 
 permissions:
   contents: read
