@@ -711,6 +711,32 @@ with sync_playwright() as pw:
             go(route)
             assert page.locator('main a[href="/movies/avengers-doomsday/#reported-opening-story"]').count()==1
     test('VIII-02 opt-in opening story evidence',phase_viii_02_story)
+    def phase_viii_05_06():
+        go('/doomsday-post-credit-scenes/')
+        credits=page.locator('#doomsday-credits-availability')
+        assert credits.is_visible()
+        assert 'Infinity Vision' in credits.inner_text()
+        assert credits.locator('a[target="_blank"]').count()==4
+        assert page.locator('article.n17-scene').count()==6
+        go('/multiverse-saga-post-credit-scenes/')
+        assert page.locator('main a[href="/doomsday-post-credit-scenes/#doomsday-credits-availability"]').count()==1
+        go('/movies/avengers-secret-wars/')
+        assert page.locator('#after-doomsday a[href="/doomsday-post-credit-scenes/#doomsday-credits-availability"]').count()==1
+        go('/movies/avengers-doomsday/')
+        story=page.locator('#reported-opening-story')
+        assert story.get_attribute('open') is None
+        story.locator('summary').click()
+        filt=story.locator('[data-story-filter]')
+        filt.select_option('encounters')
+        assert story.locator('[data-story-topic="encounters"]').is_visible()
+        assert not story.locator('[data-story-topic="alliance"]').is_visible()
+        assert '1 of 4' in story.locator('[data-story-status]').inner_text()
+        filt.select_option('all')
+        assert all(s.is_visible() for s in story.locator('[data-story-topic]').all())
+        assert '4 of 4' in story.locator('[data-story-status]').inner_text()
+        story.locator('summary').click()
+        assert not filt.is_visible()
+    test('VIII-05–06 credits availability and spoiler-gated topic explorer',phase_viii_05_06)
     def phase_iv_03_mutant_profiles():
         for route,links,sources in [["/characters/beast/",4,3],["/characters/cyclops/",3,3],["/characters/storm/",3,2],["/characters/nightcrawler/",3,2],["/characters/mystique/",4,2],["/characters/rogue/",5,3],["/characters/iceman/",4,3],["/characters/kitty-pryde/",3,2],["/characters/colossus/",4,3],["/characters/gambit/",3,2],["/characters/x-23/",4,2],["/characters/cassandra-nova/",4,2]]:
             go(route)
