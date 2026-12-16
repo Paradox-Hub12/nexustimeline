@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -19,17 +19,29 @@
     {
       "id": "VIII-02",
       "status": "partial_candidate",
-      "pending": "Full plot, ending and exact outcomes still need specific corroboration.",
+      "pending": "Full plot, ending, exact world identities, individual outcomes and credits require specific corroboration.",
       "evidence": [
         "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-        "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth"
+        "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth",
+        "https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/",
+        "https://www.timeout.com/movies/avengers-doomsday-review-2026",
+        "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713",
+        "https://apnews.com/article/avengers-doomsday-movie-review-81a8d982b517b92830a3c91a066eb752"
       ],
-      "next": "Rerun full gate; verify opt-in disclosure remains closed and evidence is visible only on opening.",
+      "next": "Validate expanded opt-in opening recap; publish only after full gate and safe fast-forward. Continue VIII-02 when exact outcome evidence is available.",
       "failed_validation": {
         "run": 49695669314,
         "job": 153080158670,
         "reason": "Legacy disclosure normalization matched new spoiler summary; revised summary and retained visible warning."
-      }
+      },
+      "deployed_checkpoint": {
+        "commit": "a513909a58f68ea998107db24838bba8e15fdf16",
+        "validation_run": 49705408653,
+        "production_run": 49706415821,
+        "scope": "Initial corroborated opening detail; corrected disclosure gate."
+      },
+      "candidate_branch": "review/phase-viii-02-crisis",
+      "new_claims": 2
     },
     {
       "id": "VIII-03",
