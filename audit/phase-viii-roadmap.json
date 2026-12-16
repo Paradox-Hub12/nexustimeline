@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -24,7 +24,12 @@
         "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
         "https://www.avclub.com/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth"
       ],
-      "next": "Validate limited spoiler-gated opening-story addition; continue VIII-02 when evidence supports further plot."
+      "next": "Rerun full gate; verify opt-in disclosure remains closed and evidence is visible only on opening.",
+      "failed_validation": {
+        "run": 49695669314,
+        "job": 153080158670,
+        "reason": "Legacy disclosure normalization matched new spoiler summary; revised summary and retained visible warning."
+      }
     },
     {
       "id": "VIII-03",
