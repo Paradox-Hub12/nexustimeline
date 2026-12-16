@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -117,18 +117,44 @@
     {
       "id": "VIII-07",
       "scope": "Three release-period metadata updates, three internal reading paths and a search snippet exclusion for the opt-in spoiler section.",
-      "status": "candidate",
+      "status": "deployed",
       "candidate_branch": "review/phase-viii-07-08-growth-quality",
-      "next": "Validate and deploy; monitor Search Console when fresh authenticated data is available.",
-      "pending": "No fresh traffic, indexing or field performance export."
+      "next": "Measure when fresh authenticated Search Console data is available.",
+      "pending": "No fresh traffic, indexing or field performance export.",
+      "deployed_checkpoint": {
+        "commit": "4d8923f67d03584ac7ddf136cf596bf676b2adc5",
+        "validation_run": 49763429939,
+        "production_run": 49768585746
+      }
     },
     {
       "id": "VIII-08",
       "scope": "Release-period structural audit and existing cumulative site gates.",
-      "status": "candidate",
+      "status": "deployed",
       "candidate_branch": "review/phase-viii-07-08-growth-quality",
-      "next": "Validate and deploy candidate; preserve VIII-02–05 unresolved evidence and continue editorial monitoring after launch.",
-      "pending": "Full movie story, outcomes, universe labels, ending, credits content and exact edition counts remain evidence-dependent."
+      "next": "Maintain cumulative release checks; keep outstanding evidence explicit.",
+      "pending": "Full movie story, outcomes, universe labels, ending, credits content and exact edition counts remain evidence-dependent.",
+      "deployed_checkpoint": {
+        "commit": "4d8923f67d03584ac7ddf136cf596bf676b2adc5",
+        "validation_run": 49763429939,
+        "production_run": 49768585746
+      }
     }
-  ]
+  ],
+  "editorial_followup": {
+    "status": "candidate",
+    "branch": "review/editorial-2026-12-16-opening",
+    "date": "2026-12-16",
+    "scope": "Two independently corroborated character-story additions inside existing spoiler gate; no new public roster or metadata disclosures.",
+    "source": "https://en.fnnews.com/news/202612160749011710",
+    "pending": [
+      "Full chronological plot",
+      "Exact variant identities and character outcomes",
+      "Ending and resulting worlds",
+      "Credits content and edition-specific inventory",
+      "Explicit Secret Wars scene connections",
+      "Fresh search-performance measurements"
+    ],
+    "next": "Validate candidate, promote only if main is a safe ancestor, then continue evidence-dependent corrections and maintenance."
+  }
 }
