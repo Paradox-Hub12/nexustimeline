@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -18,7 +18,7 @@
     },
     {
       "id": "VIII-02",
-      "status": "partial_candidate",
+      "status": "partial_promoted",
       "pending": "Full plot, ending, exact world identities, individual outcomes and credits require specific corroboration.",
       "evidence": [
         "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
@@ -28,17 +28,18 @@
         "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713",
         "https://apnews.com/article/avengers-doomsday-movie-review-81a8d982b517b92830a3c91a066eb752"
       ],
-      "next": "Validate expanded opt-in opening recap; publish only after full gate and safe fast-forward. Continue VIII-02 when exact outcome evidence is available.",
+      "next": "Return to full story when specific evidence establishes remaining events and ending.",
       "failed_validation": {
         "run": 49695669314,
         "job": 153080158670,
         "reason": "Legacy disclosure normalization matched new spoiler summary; revised summary and retained visible warning."
       },
       "deployed_checkpoint": {
-        "commit": "a513909a58f68ea998107db24838bba8e15fdf16",
-        "validation_run": 49705408653,
-        "production_run": 49706415821,
-        "scope": "Initial corroborated opening detail; corrected disclosure gate."
+        "commit": "42284242c64661469a46fb03ea9ae1731e648cdd",
+        "validation_run": 49724201333,
+        "production_run": 49727242469,
+        "production_status": "in_progress",
+        "scope": "Three corroborated opening-story claims."
       },
       "candidate_branch": "review/phase-viii-02-crisis",
       "new_claims": 2
@@ -46,12 +47,31 @@
     {
       "id": "VIII-03",
       "scope": "Character outcomes",
-      "status": "pending"
+      "status": "partial_candidate",
+      "candidate_branch": "review/phase-viii-03-04-connections",
+      "new_claims": 2,
+      "next": "Validate and promote the candidate; revisit unresolved claims when independently corroborated.",
+      "pending": "Specific variants, complete cast and final character outcomes.",
+      "evidence": [
+        "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+        "https://geekculture.co/avengers-doomsday-review/",
+        "https://au.rollingstone.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-104457/"
+      ]
     },
     {
       "id": "VIII-04",
       "scope": "Multiverse consequences",
-      "status": "pending"
+      "status": "partial_candidate",
+      "candidate_branch": "review/phase-viii-03-04-connections",
+      "new_claims": 2,
+      "next": "Validate and promote the candidate; revisit unresolved claims when independently corroborated.",
+      "pending": "Exact on-screen universe identifiers, actual crossing routes, mechanism and final consequences.",
+      "evidence": [
+        "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/16/movie-review-avengers-doomsday-is-a-messy-marvelous-reunion-for-marvel-fans-1133",
+        "https://geekculture.co/avengers-doomsday-review/",
+        "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026",
+        "https://thedirect.com/reviews-ratings/avengers-doomsday-review-marvels-latest-has-solid-fan-pleasing-moments-but-problems-remain"
+      ]
     },
     {
       "id": "VIII-05",
