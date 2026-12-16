@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "date": "2026-12-16",
   "base": "1b0789f8396bf65c1070b31a6c8029aa3bfd33b2",
   "production_run": 49643587452,
@@ -86,7 +86,7 @@
     {
       "id": "VIII-05",
       "scope": "Credits and Secret Wars",
-      "status": "partial_candidate",
+      "status": "partially_deployed",
       "candidate_branch": "review/phase-viii-05-06-credits-explorer",
       "pending": "Edition-specific scene content, exact count and explicit sequel events; original IGN report inaccessible.",
       "evidence": [
@@ -95,24 +95,40 @@
         "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
         "https://explosionnetwork.com/does-avengers-doomsday-have-any-after-credits-scenes/"
       ],
-      "next": "Validate the reported availability guide and return to scene content when corroborated."
+      "next": "Revisit scene content and count when corroborated.",
+      "deployed_checkpoint": {
+        "commit": "c5aaf7b69e0f80d2ba639806ddc15fb33649db72",
+        "validation_run": 49736734881,
+        "production_run": 49757969029
+      }
     },
     {
       "id": "VIII-06",
       "scope": "Four-topic progressive-enhancement story filter inside closed film disclosure; original text remains readable without JavaScript.",
-      "status": "candidate",
+      "status": "deployed",
       "candidate_branch": "review/phase-viii-05-06-credits-explorer",
-      "next": "Validate filters and spoiler boundary; extend only when evidence supports additional topics."
+      "next": "Maintain existing explorer and extend only with corroborated evidence.",
+      "deployed_checkpoint": {
+        "commit": "c5aaf7b69e0f80d2ba639806ddc15fb33649db72",
+        "validation_run": 49736734881,
+        "production_run": 49757969029
+      }
     },
     {
       "id": "VIII-07",
-      "scope": "SEO and growth",
-      "status": "pending"
+      "scope": "Three release-period metadata updates, three internal reading paths and a search snippet exclusion for the opt-in spoiler section.",
+      "status": "candidate",
+      "candidate_branch": "review/phase-viii-07-08-growth-quality",
+      "next": "Validate and deploy; monitor Search Console when fresh authenticated data is available.",
+      "pending": "No fresh traffic, indexing or field performance export."
     },
     {
       "id": "VIII-08",
-      "scope": "Quality review",
-      "status": "pending"
+      "scope": "Release-period structural audit and existing cumulative site gates.",
+      "status": "candidate",
+      "candidate_branch": "review/phase-viii-07-08-growth-quality",
+      "next": "Validate and deploy candidate; preserve VIII-02–05 unresolved evidence and continue editorial monitoring after launch.",
+      "pending": "Full movie story, outcomes, universe labels, ending, credits content and exact edition counts remain evidence-dependent."
     }
   ]
 }
