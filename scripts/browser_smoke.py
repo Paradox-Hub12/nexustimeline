@@ -698,12 +698,18 @@ with sync_playwright() as pw:
         assert section.count()==1 and section.get_attribute('open') is None
         section.locator('summary').click()
         assert section.get_attribute('open') is not None
-        assert section.locator('a[target="_blank"]').count()==6
+        assert section.locator('a[target="_blank"]').count()==11
         assert 'not direct viewing' in section.inner_text()
+        assert section.locator('a[href="/characters/gambit/"]').count()==1
+        assert section.locator('a[href="/characters/cyclops/"]').count()==1
+        assert 'Three threatened realities' in section.inner_text()
         assert 'Early crisis and proposed response' in section.inner_text()
         section.locator('summary').click()
         assert section.get_attribute('open') is None
-        assert not section.locator('h3').is_visible()
+        assert not any(h.is_visible() for h in section.locator('h3').all())
+        for route in ['/doomsday-character-guide/','/multiverse-map/']:
+            go(route)
+            assert page.locator('main a[href="/movies/avengers-doomsday/#reported-opening-story"]').count()==1
     test('VIII-02 opt-in opening story evidence',phase_viii_02_story)
     def phase_iv_03_mutant_profiles():
         for route,links,sources in [["/characters/beast/",4,3],["/characters/cyclops/",3,3],["/characters/storm/",3,2],["/characters/nightcrawler/",3,2],["/characters/mystique/",4,2],["/characters/rogue/",5,3],["/characters/iceman/",4,3],["/characters/kitty-pryde/",3,2],["/characters/colossus/",4,3],["/characters/gambit/",3,2],["/characters/x-23/",4,2],["/characters/cassandra-nova/",4,2]]:
