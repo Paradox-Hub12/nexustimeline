@@ -71,6 +71,7 @@ OVERRIDES={
     'avengers-doomsday-guide/index.html':('Avengers: Doomsday','Everything to know before you watch.','EVENT GUIDE','#ff514c'),
     'road-to-doomsday/index.html':('Road to Doomsday','Avengers. X-Men. Fantastic Four.','STORY RECAP','#ffcf36'),
     'doctor-doom-explained/index.html':('Doctor Doom explained','The villain, the clues and the multiverse.','NEXUS EXPLAINED','#31dcac'),
+    'comics/battleworld/index.html':('Battleworld: the complete guide','All 41 Secret Wars domains and their people.','COMICS GUIDE','#8abaff'),
     'comics/how-doom-built-battleworld/index.html':('How Doom built Battleworld','The Secret Wars comics story, 1984 to today.','COMICS STORY','#31dcac'),
     'explained/index.html':('Marvel explained','Understand the connections.','NEXUS EXPLAINED','#8abaff'),
     'watch-planner/index.html':('Marvel watch planner','Build your own viewing schedule.','MY NEXUS','#ffcf36'),
