@@ -543,3 +543,9 @@ footer.foot>.foot-top{grid-column:1/-1}
 footer.foot>.fmark{grid-column:2;grid-row:2/span 3;justify-self:end;align-self:start;margin-top:4px}
 @media (max-width:899px){footer.foot{grid-template-columns:minmax(0,1fr)}footer.foot>.fmark{grid-column:1;grid-row:auto;justify-self:end;margin-top:10px}}
 @media (max-width:640px){footer.foot>.fmark{justify-self:start}}
+/* Closed new-film sections */
+[data-nosnippet]>details{margin:14px 0}
+[data-nosnippet]>details>summary{cursor:pointer;min-height:48px;padding:12px 16px;border:2px solid #171721;background:#fff0bd;color:#171721;font-weight:700;line-height:1.4}
+[data-nosnippet]>details>summary:hover,[data-nosnippet]>details>summary:focus-visible{background:#ffcf36}
+[data-nosnippet]>details>p,[data-nosnippet]>details>ul{max-width:74ch;line-height:1.65;margin:12px 0}
+[data-nosnippet]>details>h3{margin:24px 0 6px}

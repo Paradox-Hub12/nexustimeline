@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "batch": "IV-02A",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-22",
   "film": "movies/avengers-doomsday/",
-  "scope": "Selected corroborated opening events, character encounters, family context, threatened realities and attributed theatrical credits reports; exact variants, endings and credits content remain pending.",
+  "scope": "Opening events, plot, ending, character fates and credits scenes from agreeing published accounts. No direct viewing claimed.",
   "sources": [
     {
       "id": "disney-us",
@@ -130,6 +130,55 @@
       "kind": "named film review",
       "access": "English translated review body read in retrieved article; December 16, 2026",
       "supports": "Opening encounter between Wolverine, Deadpool and Tobey Maguire's Spider-Man during a collision; Steve's post-Endgame family with Peggy and Loki's return."
+    },
+    {
+      "id": "dec22-fc",
+      "url": "https://filmcolossus.com/avengers-doomsday-plot-summary/",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "Film Colossus · full plot summary"
+    },
+    {
+      "id": "dec22-gr",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "GamesRadar+ · ending explained"
+    },
+    {
+      "id": "dec22-fb",
+      "url": "https://www.forbes.com/sites/monicamercuri/2026/12/18/who-dies-in-avengers-doomsday-every-death-disappearance-and-survivor-explained/",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "Forbes · every death and survivor"
+    },
+    {
+      "id": "dec22-yh",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/dies-avengers-doomsday-makes-alive-040017240.html",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "Yahoo · who dies and who makes it out"
+    },
+    {
+      "id": "dec22-ye",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-post-credits-070000174.html",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "Yahoo · ending and credits scenes"
+    },
+    {
+      "id": "dec22-cb",
+      "url": "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "ComicBook.com · how the ending sets up Secret Wars"
+    },
+    {
+      "id": "dec22-ib",
+      "url": "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334",
+      "kind": "named explainer",
+      "access": "Article text reviewed December 22, 2026",
+      "supports": "IBTimes · ending and credits scenes"
     }
   ],
   "targets": [
@@ -158,6 +207,25 @@
           "review_date": "2026-12-16",
           "affected_routes": [
             "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Doom caused the collapse, blames Steve Rogers for the deaths of his wife and son, and has Tony Stark’s face under the mask.",
+          "screen_context": "Betrayal and final battle",
+          "continuity": "Avengers: Doomsday theatrical film",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+            "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334",
+            "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/"
+          ],
+          "source_access": "Article text reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-22",
+          "affected_routes": [
+            "/movies/avengers-doomsday/",
+            "/doctor-doom-explained/"
           ]
         }
       ]
@@ -240,6 +308,24 @@
           "review_date": "2026-12-16",
           "affected_routes": [
             "/movies/avengers-doomsday/"
+          ]
+        },
+        {
+          "claim": "Thor, Ant-Man, Loki, Beast, Nightcrawler and James Rogers die; other fates are separated into presumed, not shown and captured.",
+          "screen_context": "Whole film",
+          "continuity": "Avengers: Doomsday theatrical film",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://www.forbes.com/sites/monicamercuri/2026/12/18/who-dies-in-avengers-doomsday-every-death-disappearance-and-survivor-explained/",
+            "https://www.yahoo.com/entertainment/movies/articles/dies-avengers-doomsday-makes-alive-040017240.html"
+          ],
+          "source_access": "Article text reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-22",
+          "affected_routes": [
+            "/movies/avengers-doomsday/",
+            "/doomsday-character-guide/"
           ]
         }
       ]
@@ -345,8 +431,26 @@
         "/places/",
         "/encyclopedia/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "Doom takes the World Heart from Loki and keeps captured heroes in a vault under his tower.",
+          "screen_context": "Backstory and final act",
+          "continuity": "Avengers: Doomsday theatrical film",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+            "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334"
+          ],
+          "source_access": "Article text reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-22",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "ending",
@@ -356,8 +460,27 @@
         "/avengers-doomsday-guide/",
         "/marvel-events/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "Doom sacrifices James Rogers, the last Earths collide and Doom creates and rules Battleworld.",
+          "screen_context": "Ending",
+          "continuity": "Avengers: Doomsday theatrical film",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+            "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334",
+            "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/"
+          ],
+          "source_access": "Article text reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-22",
+          "affected_routes": [
+            "/movies/avengers-doomsday/"
+          ]
+        }
+      ]
     },
     {
       "id": "credits",
@@ -413,8 +536,26 @@
         "/movies/avengers-secret-wars/",
         "/avengers-doomsday-guide/"
       ],
-      "status": "pending_screen_verification",
-      "claims": []
+      "status": "verified_screen_event",
+      "claims": [
+        {
+          "claim": "Steve Rogers is an arena prisoner, the Fantastic Four serve Doom and another universe’s Tony Stark lands on Battleworld.",
+          "screen_context": "Epilogue",
+          "continuity": "Avengers: Doomsday theatrical film",
+          "spoiler_level": "major",
+          "source_urls": [
+            "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/",
+            "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334"
+          ],
+          "source_access": "Article text reviewed; no direct viewing claimed.",
+          "verification_status": "verified_screen_event",
+          "verification_method": "independent_specific_accounts",
+          "review_date": "2026-12-22",
+          "affected_routes": [
+            "/movies/avengers-secret-wars/"
+          ]
+        }
+      ]
     },
     {
       "id": "predictions",
